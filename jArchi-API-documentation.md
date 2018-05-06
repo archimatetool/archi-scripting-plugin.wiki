@@ -1,10 +1,8 @@
-# jArchi
+# jArchi API documentation
 *jArchi is the API used inside the Archi script plugin to access and manipulate ArchiMate models. jArchi has been inspired by jQuery* 
-
-## Documentation
 *Some script snippets assume that you run them on [Archisurance.archimate](https://raw.githubusercontent.com/archimatetool/ArchiModels/a9ea4bdf8b7f2fd853fc63f66a045eddaf0fc9b3/Archisurance/Archisurance.archimate).*
 
-### $()
+## $()
 
 This is the main selector method for jArchi. It returns an actionable collection
 of objects.
@@ -14,33 +12,33 @@ $(selector) // => collection
 $(collection) // => self
 ```
 
-### Selectors
+## Selectors
 
-#### Name Selector (".name")
+### Name Selector (".name")
 Select all objects with the given name.
 ````js
 $(".Phone") // => Collection containing all objects having the name 'phone'
 ````
 
-#### Object Selector ("type")
+### Object Selector ("type")
 Select all objects with the given type.
 ````js
 $("BusinessObject") // => collection containing all Business Objects
 ````
 
-#### ID Selector ("#id")
+### ID Selector ("#id")
 Select a single element with the given id.
 ````js
 $("#477") // => in Archisurance.archimate, 'Maintaining Customer Relations' Business Function
 ````
 
-#### All Selector ("*")
+### All Selector ("*")
 Select all objects.
 ````js
 $("*") // => in Archisurance.archimate, collection containing 313 objects
 ````
 
-### Collection Methods
+## Collection Methods
 
 These methods are available once you create a collection with `$()` and are called like so:
 
