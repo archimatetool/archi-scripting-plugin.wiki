@@ -1,0 +1,62 @@
+# jArchi
+*jArchi is the API used inside the Archi script plugin to access and manipulate ArchiMate models. jArchi has been inspired by jQuery* 
+
+## Documentation
+
+### $()
+
+This is the main selector method for jArchi. It returns an actionable collection
+of objects.
+
+```js
+$(selector) // => collection
+$(collection) // => self
+```
+
+### Selectors
+
+#### Name Selector (".name")
+Select all objects with the given name.
+````js
+$(".Phone") // => Collection containing all objects having the name 'phone'
+````
+
+#### Object Selector ("type")
+Select all objects with the given type.
+````js
+$("BusinessObject") // => Collection containing all Business Objects
+````
+
+#### ID Selector ("#id")
+Select a single element with the given id.
+````js
+$("#477") // => In Archisurance.archimate, 'Maintaining Customer Relations' Business Function
+````
+
+#### All Selector ("*")
+Select all objects.
+````js
+$("*")// => In Archisurance.archimate, collection containing 313 objects
+````
+
+### Collection Methods
+
+These methods are available once you create a collection with `$()` and are called like so:
+
+```js
+$(element).addClass(className) // => collection
+```
+
+| Attributes | Collection | Manipulation | Traversal |
+| ---------- | ---------- | ------------ | --------- |
+
+### Utilities
+
+| Type Checking | Utilities |
+| ------------- | --------- |
+| [$.isConcept()](#isconcept) | [$.each()](#each) |
+| [$.isElement()](#iselement) |  |
+| [$.isRelationship()](#isrelationship) |  |
+| [$.isFolder()](#isfolder) |  |
+| [$.isView()](#isview) | |
+| [$.isCanvas()](#iscanvas) | |
