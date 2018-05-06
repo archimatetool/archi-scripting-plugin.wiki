@@ -1,8 +1,10 @@
-# jArchi API documentation
-*jArchi is the API used inside the Archi script plugin to access and manipulate ArchiMate models. jArchi has been inspired by jQuery* 
+# /!\ WORK IN PROGRESS 
+
+*jArchi is the API used inside the Archi script plugin to access and manipulate ArchiMate models. jArchi has been inspired by jQuery.*
+
 *Some script snippets assume that you run them on [Archisurance.archimate](https://raw.githubusercontent.com/archimatetool/ArchiModels/a9ea4bdf8b7f2fd853fc63f66a045eddaf0fc9b3/Archisurance/Archisurance.archimate).*
 
-## $()
+#### $()
 
 This is the main selector method for jArchi. It returns an actionable collection
 of objects.
@@ -14,28 +16,52 @@ $(collection) // => self
 
 ## Selectors
 
-### Name Selector (".name")
+#### Name Selector (".name")
 Select all objects with the given name.
 ````js
-$(".Phone") // => Collection containing all objects having the name 'phone'
+$(".Phone") // => collection containing all objects having the name 'phone'
 ````
 
-### Object Selector ("type")
+#### Object Selector ("type")
 Select all objects with the given type.
 ````js
 $("BusinessObject") // => collection containing all Business Objects
 ````
 
-### ID Selector ("#id")
+#### ID Selector ("#id")
 Select a single element with the given id.
 ````js
 $("#477") // => in Archisurance.archimate, 'Maintaining Customer Relations' Business Function
 ````
 
-### All Selector ("*")
+#### All Selector ("*")
 Select all objects.
 ````js
 $("*") // => in Archisurance.archimate, collection containing 313 objects
+````
+
+#### Concepts Selector ("concepts")
+Select all ArchiMate concepts.
+````js
+$("concepts") // => collection
+````
+
+#### Elements Selector ("elements")
+Select all ArchiMate elements.
+````js
+$("elements") // => collection
+````
+
+#### Relationships Selector ("relationships")
+Select all ArchiMate relationships.
+````js
+$("relationships") // => collection
+````
+
+#### Views Select ("views")
+Select all views (ArchiMate, Sketch, Canvas).
+````js
+$("views") // => collection
 ````
 
 ## Collection Methods
@@ -49,7 +75,7 @@ $(element).addClass(className) // => collection
 | Attributes | Collection | Manipulation | Traversal |
 | ---------- | ---------- | ------------ | --------- |
 
-### Utilities
+## Utilities
 
 | Type Checking | Utilities |
 | ------------- | --------- |
