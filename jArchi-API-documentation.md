@@ -2,6 +2,7 @@
 *jArchi is the API used inside the Archi script plugin to access and manipulate ArchiMate models. jArchi has been inspired by jQuery* 
 
 ## Documentation
+*Some script snippets assume that you run them on [Archisurance.archimate](https://raw.githubusercontent.com/archimatetool/ArchiModels/a9ea4bdf8b7f2fd853fc63f66a045eddaf0fc9b3/Archisurance/Archisurance.archimate).*
 
 ### $()
 
@@ -24,19 +25,19 @@ $(".Phone") // => Collection containing all objects having the name 'phone'
 #### Object Selector ("type")
 Select all objects with the given type.
 ````js
-$("BusinessObject") // => Collection containing all Business Objects
+$("BusinessObject") // => collection containing all Business Objects
 ````
 
 #### ID Selector ("#id")
 Select a single element with the given id.
 ````js
-$("#477") // => In Archisurance.archimate, 'Maintaining Customer Relations' Business Function
+$("#477") // => in Archisurance.archimate, 'Maintaining Customer Relations' Business Function
 ````
 
 #### All Selector ("*")
 Select all objects.
 ````js
-$("*")// => In Archisurance.archimate, collection containing 313 objects
+$("*") // => in Archisurance.archimate, collection containing 313 objects
 ````
 
 ### Collection Methods
