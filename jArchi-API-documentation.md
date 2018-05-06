@@ -2,7 +2,9 @@
 
 *jArchi is the API used inside the Archi script plugin to access and manipulate ArchiMate models. jArchi has been inspired by jQuery.*
 
-*Some script snippets assume that you run them on [Archisurance.archimate](https://raw.githubusercontent.com/archimatetool/ArchiModels/a9ea4bdf8b7f2fd853fc63f66a045eddaf0fc9b3/Archisurance/Archisurance.archimate).*
+Some script snippets assume that you run them on [Archisurance.archimate](https://raw.githubusercontent.com/archimatetool/ArchiModels/a9ea4bdf8b7f2fd853fc63f66a045eddaf0fc9b3/Archisurance/Archisurance.archimate).
+
+In this documentation, "object" is used for any type  of information (ArchiMate concept or view, but also Canvas, Folders...).
 
 #### $()
 
@@ -74,6 +76,31 @@ $(element).addClass(className) // => collection
 
 | Attributes | Collection | Manipulation | Traversal |
 | ---------- | ---------- | ------------ | --------- |
+
+#### .attr(attrName)
+Get the value of an attribute for the first object in the set of matched object or set one or more attributes for every matched object.
+````js
+$(element).attr(attrName) // => AttributeValue
+$(element).attr(attrName, attrValue) // => collection
+````
+
+#### .id
+Get the id for the first object in the set of matched object.
+````js
+$(element).id // => AttributeValue
+````
+
+#### .name
+Get the name for the first object in the set of matched object.
+````js
+$(element).name // => AttributeValue
+````
+
+#### .documentation
+Get the documentation for the first object in the set of matched object.
+````js
+$(element).documentation // => AttributeValue
+````
 
 ## Utilities
 
