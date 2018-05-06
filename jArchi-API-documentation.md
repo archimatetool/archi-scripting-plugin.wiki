@@ -77,7 +77,7 @@ $(element).addClass(className) // => collection
 | Attributes | Collection | Manipulation | Traversal |
 | ---------- | ---------- | ------------ | --------- |
 
-#### .attr(attrName)
+#### .attr()
 Get the value of an attribute for the first object in the set of matched object or set one or more attributes for every matched object.
 ````js
 $(element).attr(attrName) // => AttributeValue
