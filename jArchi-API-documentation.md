@@ -30,6 +30,8 @@ $(element).addClass(className) // => collection
 | [.id](#id) | | | |
 | [.name](#name) | | | |
 | [.documentation](#documentation) | | | |
+| [.prop()](#prop) | | | |
+| [.removeProp()](#removeprop) | | | |
 
 ### Utilities
 | Type Checking | Utilities |
