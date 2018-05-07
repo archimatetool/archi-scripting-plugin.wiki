@@ -26,6 +26,10 @@ $(element).addClass(className) // => collection
 ```
 | Attributes | Collection | Manipulation | Traversal |
 | ---------- | ---------- | ------------ | --------- |
+| [.attr()](#attr) | | | |
+| [.id](#id) | | | |
+| [.name](#name) | | | |
+| [.documentation](#documentation) | | | |
 
 ### Utilities
 | Type Checking | Utilities |
