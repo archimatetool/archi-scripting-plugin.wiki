@@ -139,6 +139,13 @@ $(element).removeProp(propName) // => all instances of propName are removed
 $(element).removeProp(propName, propValue) // => properties are removed if value matches propValue
 ````
 
+#### .children()
+Get the children of each object in the set of matched objects, optionally filtered by a selector.
+````js
+$(element).children() // => collection of all children
+$(element).children(selector) // => collection of children that match the selector
+````
+
 ----
 ### Utilities
 
