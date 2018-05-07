@@ -6,17 +6,15 @@ Some script snippets assume that you run them on [Archisurance.archimate](https:
 
 In this documentation, "object" is used for any type  of information (ArchiMate concept or view, but also Canvas, Folders...).
 
-#### $()
+## Selectors
 
-This is the main selector method for jArchi. It returns an actionable collection
-of objects.
+#### $()
+This is the main selector method for jArchi. It returns an actionable collection of objects.
 
 ```js
 $(selector) // => collection
 $(collection) // => self
 ```
-
-## Selectors
 
 #### Name Selector (".name")
 Select all objects with the given name.
