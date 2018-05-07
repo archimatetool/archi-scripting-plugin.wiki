@@ -6,16 +6,39 @@ Some script snippets assume that you run them on [Archisurance.archimate](https:
 
 In this documentation, "object" is used for any type  of information (ArchiMate concept or view, but also Canvas, Folders...).
 
-## Selectors
-
+## Overview
+### Selectors
 #### $()
 This is the main selector method for jArchi. It returns an actionable collection of objects.
-
 ```js
 $(selector) // => collection
 $(collection) // => self
 ```
+|   |   |   |   |
+| - | - | - | - |
+| ["._name_"](#name-selector-name) | ["_type_"](#object-selector-type) | ["#_id_"](#id-selector-id) | ["*"](#all-selector-) |
+| ["concepts"](#concepts-selector-concepts) | ["elements"](#elements-selector-elements) | ["relationships"](#relationships-selector-relationships) | ["views"](#views-selector-views) |
 
+### Collection Methods
+These methods are available once you create a collection with `$()` and are called like so:
+```js
+$(element).addClass(className) // => collection
+```
+| Attributes | Collection | Manipulation | Traversal |
+| ---------- | ---------- | ------------ | --------- |
+
+### Utilities
+| Type Checking | Utilities |
+| ------------- | --------- |
+| [$.isConcept()](#isconcept) | [$.each()](#each) |
+| [$.isElement()](#iselement) |  |
+| [$.isRelationship()](#isrelationship) |  |
+| [$.isFolder()](#isfolder) |  |
+| [$.isView()](#isview) | |
+| [$.isCanvas()](#iscanvas) | |
+
+## Documentation
+### Selectors
 #### Name Selector (".name")
 Select all objects with the given name.
 ````js
@@ -64,17 +87,8 @@ Select all views (ArchiMate, Sketch, Canvas).
 $("views") // => collection
 ````
 
-## Collection Methods
-
-These methods are available once you create a collection with `$()` and are called like so:
-
-```js
-$(element).addClass(className) // => collection
-```
-
-| Attributes | Collection | Manipulation | Traversal |
-| ---------- | ---------- | ------------ | --------- |
-
+----
+### Collection Methods
 #### .attr()
 Get the value of an attribute for the first object in the set of matched object or set one or more attributes for every matched object.
 ````js
@@ -100,13 +114,6 @@ Get the documentation for the first object in the set of matched object.
 $(element).documentation // => AttributeValue
 ````
 
-## Utilities
+----
+### Utilities
 
-| Type Checking | Utilities |
-| ------------- | --------- |
-| [$.isConcept()](#isconcept) | [$.each()](#each) |
-| [$.isElement()](#iselement) |  |
-| [$.isRelationship()](#isrelationship) |  |
-| [$.isFolder()](#isfolder) |  |
-| [$.isView()](#isview) | |
-| [$.isCanvas()](#iscanvas) | |
