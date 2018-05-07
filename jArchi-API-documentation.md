@@ -122,12 +122,18 @@ $(element).documentation // => AttributeValue
 Return a property value of the first object in the collection when just property is supplied. If multiple properties exist with the same key, then return only the first one (duplicate=false, which is the default) or an array with all values (duplicate=true)
 Sets a property for every objects when property and value are supplied. Property is updated if it already exists (duplicate=false, which is the default) or added anyway (duplicate=true).
 ````js
-$(element).prop(property) // => property value (first one if multiple entries)
-$(element).prop(property, false) // => property value (first one if multiple entries)
-$(element).prop(property, true) // => property value (array if multiple entries)
-$(element).prop(property, value) // => updated collection with property added (if it did not exist) or updated (if it existed)
-$(element).prop(property, value, false) // => updated collection with property added (if it not existed) or updated (if it existed)
-$(element).prop(property, value, true) // => updated collection with property added (even if it existed)
+$(element).prop(propName) // => property value (first one if multiple entries)
+$(element).prop(propName, false) // => property value (first one if multiple entries)
+$(element).prop(propName, true) // => property value (array if multiple entries)
+$(element).prop(propName, propValue) // => updated collection with property added (if it did not exist) or updated (if it existed)
+$(element).prop(propName, propValue, false) // => updated collection with property added (if it not existed) or updated (if it existed)
+$(element).prop(propName, propValue, true) // => updated collection with property added (even if it existed)
+````
+
+#### .removeProp()
+Removes property from collection elements.
+````js
+$(element).removeProp(propName) // => updated collection
 ````
 
 ----
