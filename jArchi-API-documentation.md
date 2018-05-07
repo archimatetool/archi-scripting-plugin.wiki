@@ -58,7 +58,7 @@ Select all ArchiMate relationships.
 $("relationships") // => collection
 ````
 
-#### Views Select ("views")
+#### Views Selector ("views")
 Select all views (ArchiMate, Sketch, Canvas).
 ````js
 $("views") // => collection
@@ -79,7 +79,7 @@ $(element).addClass(className) // => collection
 Get the value of an attribute for the first object in the set of matched object or set one or more attributes for every matched object.
 ````js
 $(element).attr(attrName) // => AttributeValue
-$(element).attr(attrName, attrValue) // => collection
+$(element).attr(attrName, attrValue) // => updated collection
 ````
 
 #### .id
