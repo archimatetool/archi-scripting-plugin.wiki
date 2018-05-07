@@ -133,7 +133,8 @@ $(element).prop(propName, propValue, true) // => updated collection with propert
 #### .removeProp()
 Removes property from collection elements.
 ````js
-$(element).removeProp(propName) // => updated collection
+$(element).removeProp(propName) // => all instances of propName are removed
+$(element).removeProp(propName, propValue) // => properties are removed if value matches propValue
 ````
 
 ----
