@@ -121,9 +121,11 @@ $(element).documentation // => AttributeValue
 ````
 
 #### .prop()
+If no arguments are provided, return the list of properties' key for the first object in the collection.
 Return a property value of the first object in the collection when just property is supplied. If multiple properties exist with the same key, then return only the first one (duplicate=false, which is the default) or an array with all values (duplicate=true)
 Sets a property for every objects when property and value are supplied. Property is updated if it already exists (duplicate=false, which is the default) or added anyway (duplicate=true).
 ````js
+$(element).prop() //=> properties' key for the first object
 $(element).prop(propName) // => property value (first one if multiple entries)
 $(element).prop(propName, false) // => property value (first one if multiple entries)
 $(element).prop(propName, true) // => property value (array if multiple entries)
