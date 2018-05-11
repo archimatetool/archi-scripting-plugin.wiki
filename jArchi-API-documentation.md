@@ -27,7 +27,7 @@ $(element).addClass(className) // => collection
 | Attributes | Collection | Manipulation | Traversal |
 | ---------- | ---------- | ------------ | --------- |
 | [.attr()](#attr) | | | [.children()](#children) |
-| [.id](#id) | | | |
+| [.id](#id) | | | [.find()](#find) |
 | [.name](#name) | | | |
 | [.documentation](#documentation) | | | |
 | [.prop()](#prop) | | | |
@@ -144,6 +144,13 @@ Get the children of each object in the set of matched objects, optionally filter
 ````js
 $(element).children() // => collection of all children
 $(element).children(selector) // => collection of children that match the selector
+````
+
+#### .find()
+Get the descendants of each object in the set of matched objects, optionally filtered by a selector.
+````js
+$(element).find() // => collection of all descendants
+$(element).find(selector) // => collection of descendants that match the selector
 ````
 
 ----
