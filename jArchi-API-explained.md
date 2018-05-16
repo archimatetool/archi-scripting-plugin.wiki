@@ -4,9 +4,9 @@ The Archi scripting plugin allows you to write script using JavaScript and run t
 Archi already provides an API to manipulate the model. This API is based on [EMF](https://en.wikipedia.org/wiki/Eclipse_Modeling_Framework) (Eclipse Modelling Framework) and can be considered a low-level, internal API. There's absolutly nothing bad in using this API (and that's what Archi itself and all contributed plugins do), but this can be complex and error prone. In EMF, an object is called an EObject. In Archi, each and every classes inherit from EObject.
 
 ### jArchi API
-To help people create powerful scripts quickly with no hassle, We have designed a higher level API that rely on the internal API but hides its complexity. We have named this API jArchi. The name has been inspired by [jQuery](http://jquery.com/), a very popular JavaScript library that does a similar job in simplifying usage of native [DOM API](https://en.wikipedia.org/wiki/Document_Object_Model) in browsers.
+To help people create powerful scripts quickly with no hassle, a higher level API has been designed. This API relies on the internal API but hides its complexity. This API is named jArchi. It has been inspired by [jQuery](http://jquery.com/), a very popular JavaScript library that does a similar job in simplifying usage of native [DOM API](https://en.wikipedia.org/wiki/Document_Object_Model) in browsers.
 
-From within a script, jArchi API is used through the `jArchi()` function. Dollar symbol is an alias for this function, so `$(...)`is equivalent to `jArchi(...)`. jArchi function can be reffered to as a "wrapper" function since it effectively _wraps_ stuff inside an instance of an EObjectProxyCollection class.
+From within a script, jArchi API is used through the `jArchi()` function. Dollar symbol is an alias for this function, so `$(...)`is equivalent to `jArchi(...)`. jArchi function can be refered to as a "wrapper" function since it effectively _wraps_ stuff inside an instance of an EObjectProxyCollection class.
 
 When you call jArchi() you're creating a unique instance of EObjectProxyCollection that can be referenced and accessed like any other object in JavaScript:
 ````js
