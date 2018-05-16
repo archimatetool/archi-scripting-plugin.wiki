@@ -1,12 +1,18 @@
+# /!\ WORK IN PROGRESS 
+
+*This page documents jArchi as we'd like it to be. Don't expect to have everything implemented yet ;-)*
+
 The Archi scripting plugin allows you to write script using JavaScript and run them inside Archi (either through the GUI or using the command line). For those scripts to be useful, the ArchiMate model must be accessible through a set of objects, methods and functions. Those methods and functions are commonly refered to as an [API](https://en.wikipedia.org/wiki/Application_programming_interface) (Application Programming Interface).
+
 
 ### Archi Internal API
 Archi already provides an API to manipulate the model. This API is based on [EMF](https://en.wikipedia.org/wiki/Eclipse_Modeling_Framework) (Eclipse Modelling Framework) and can be considered a low-level, internal API. There's absolutly nothing bad in using this API (and that's what Archi itself and all contributed plugins do), but this can be complex and error prone. In EMF, an object is called an EObject. In Archi, each and every classes inherit from EObject.
 
+
 ### jArchi API
 To help people create powerful scripts quickly with no hassle, a higher level API has been designed. This API relies on the internal API but hides its complexity. This API is named jArchi. It has been inspired by [jQuery](http://jquery.com/), a very popular JavaScript library that does a similar job in simplifying usage of native [DOM API](https://en.wikipedia.org/wiki/Document_Object_Model) in browsers.
 
-From within a script, jArchi API is used through the `jArchi()` function. Dollar symbol is an alias for this function, so `$(...)`is equivalent to `jArchi(...)`. jArchi function can be refered to as a "wrapper" function since it effectively _wraps_ stuff inside an instance of an EObjectProxyCollection class.
+From within a script, jArchi API is used through the `jArchi()` function. Dollar symbol is an alias for this function, so `$(...)` is equivalent to `jArchi(...)`. jArchi function can be refered to as a "wrapper" function since it effectively wraps stuff inside an instance of an EObjectProxyCollection class.
 
 When you call jArchi() you're creating a unique instance of EObjectProxyCollection that can be referenced and accessed like any other object in JavaScript:
 ````js
@@ -14,7 +20,7 @@ var foo = jArchi('BusinessObject.MyVerySpecificObject');
 foo.description = 'Description of this BusinessObject has been changed through a script.';
 ````
 
-In effect, an EObjectProxyCollection is simply a collection (an array) of EObject. From now on we'll use the "jArchi collection" as a synonym for EObjectProxyCollection.
+In effect, an EObjectProxyCollection is simply a collection (an array) of EObject. From now on we'll use the "jArchi Collection" as a synonym for EObjectProxyCollection.
 
 ### Mutator and accessor methods
 Methods that apply on a jArchi Collection can be classified as:
@@ -34,3 +40,35 @@ Here are some mutator methods (again with example arguments):
 * .removeProp('key')
 
 >Quite a few of jArchi's methods act as mutators and accessors, depending on what arguments you pass to them. For example, with one argument, the attr method is an accessor, and with two it's a mutator.
+
+
+### What you can and can't do with jArchi
+#### Focus is on model content
+jArchi is governed by a simple principle: **Focus is on model content**. which means that jArchi is able to query and edit ArchiMate elements and relationship, their name, documentation and properties. In theory, working on the model content can be done using only jArchi.
+
+_Printing a Data Dictionary:_
+````js
+$('BusinessObject').forEach(
+  function(o) {
+    console.log($(o).name, $(o).documentation);
+  }
+);
+````
+
+_Getting the list of Application Service needed by a Business Process which is selected on the model tree:_
+````js
+// .filter().first() is to make sure we work on only one BusinessProcess (in case of multiple or erroneous selection)
+var bp = ${selection}.filter('BusinessProcess').first(); 
+console.log('Here is the list of services supporting ', bp.name);
+
+bp.rels('ServingRelationship', 'in').source().filter('ApplicationService').forEach(
+  function(s) {
+    console.log(' - ', $(s).name);
+  }
+);
+````
+
+#### Views as groups
+But an ArchiMate model in Archi is not only about elements and relationship, it is also about views. jArchi focuses on view's (visual) structure, not on it graphical representation. This means that a view is seen as a group of concepts (and some of these concepts can contains other concepts, through visual nesting). In this approach, Views are very similar to a model Folder.
+
+jArchi will help you to query this structure to extract information or update underlying ArchiMate concepts. But jArchi doesn't provide a mean to actually get or update visual properties like position, size, color, fonts... For this, you'll have to access the underlying EObject and use the internal API.
