@@ -17,3 +17,20 @@ foo.description = 'Description of this BusinessObject has been changed through a
 In effect, an EObjectProxyCollection is simply a collection (an array) of EObject. From now on we'll use the "jArchi collection" as a synonym for EObjectProxyCollection.
 
 ### Mutator and accessor methods
+Methods that apply on a jArchi Collection can be classified as:
+* **Mutator methods**: A mutator method (a.k.a "modifier"/"setter"), in it's most general form, is a method that changes something within the instance.
+* **Accessor methods**: An accessor method (a.k.a "getter") is a method that returns a value, without mutating (changing) anything.
+
+In addition, some accessor methods return a jArchi Collection too, but it's not the same one, it's a new one. E.g. Calling .children() gives you a new jArchi Collection; it does not modify the current one.
+
+Here are some accessor methods (with some example arguments):
+* .children()
+* .attr('name')
+* .prop('key')
+
+Here are some mutator methods (again with example arguments):
+* .attr('name', 'Foo')
+* .prop('key', 'value')
+* .removeProp('key')
+
+>Quite a few of jArchi's methods act as mutators and accessors, depending on what arguments you pass to them. For example, with one argument, the attr method is an accessor, and with two it's a mutator.
