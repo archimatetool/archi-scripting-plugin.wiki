@@ -21,7 +21,7 @@ In Archi, a model is composed of several parts:
 
 **Visual objects** (from diagram content) are more complex:
 * They **inherit** name, description and properties if they are linked to an **underlying ArchiMate concept**
-* They have **their own** name, description a,d list of properties otherwise
+* They have **their own** name, description and list of properties otherwise
 * They have **visual properties** like: position, size, color, font...
 
 >Visual nesting (putting an object inside another object) is another way to group objects. By analogy, we'll consider that an object can have **children**, but this is only meaningful in the context of a Diagram, not the whole model.
