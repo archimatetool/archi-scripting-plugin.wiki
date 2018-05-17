@@ -4,6 +4,27 @@
 
 The Archi scripting plugin allows you to write script using JavaScript and run them inside Archi (either through the GUI or using the command line). For those scripts to be useful, the ArchiMate model must be accessible through a set of objects, methods and functions. Those methods and functions are commonly refered to as an [API](https://en.wikipedia.org/wiki/Application_programming_interface) (Application Programming Interface).
 
+### Anatomy of a model in Archi
+![archimodel](https://user-images.githubusercontent.com/5757396/40182518-e57ba268-59eb-11e8-9029-b6b43e9136e2.png)
+
+In Archi, a model is composed of several parts:
+* **ArchiMate model content** which contains all concepts (elements and relationships), automatically classified under "per layer" top-level folders, and then (optionnaly) user-defined sub-folders.
+* **Diagrams** that can be ArchiMate related (ArchiMate views) or not (Canvas and Sketch). Diagrams are stored on the "Views" top-level folder, and then (optionnaly) user-defined sub-folders.
+* **Diagram content** is made of visual objects that can contain other objects and that can be linked to ArchiMate concepts (if the diagram is an ArchiMate view).
+
+**ArchiMate model content** (concepts and folders) and **Diagrams** (views and folders) share a common structure:
+* They have a **name**
+* They have a **description**
+* They have a **list of properties**
+
+>In addition Folders have **children** (a concept being in only one Folder), and relationship have **source** and **target**
+
+**Visual objects** (from diagram content) are more complex:
+* They **inherit** name, description and properties if they are linked to an **underlying ArchiMate concept**
+* They have **their own** name, description a,d list of properties otherwise
+* They have **visual properties** like: position, size, color, font...
+
+>Visual nesting (putting an object inside another object) is another way to group objects. By analogy, we'll consider that an object can have **children**, but this is only meaningful in the context of a Diagram, not the whole model.
 
 ### Archi Internal API
 Archi already provides an API to manipulate the model. This API is based on [EMF](https://en.wikipedia.org/wiki/Eclipse_Modeling_Framework) (Eclipse Modelling Framework) and can be considered a low-level, internal API. There's absolutly nothing bad in using this API (and that's what Archi itself and all contributed plugins do), but this can be complex and error prone. In EMF, an object is called an EObject. In Archi, each and every classes inherit from EObject.
