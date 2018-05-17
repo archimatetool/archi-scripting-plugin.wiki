@@ -58,7 +58,7 @@ $('BusinessObject').forEach(
 _Getting the list of Application Service needed by a Business Process which is selected on the model tree:_
 ````js
 // .filter().first() is to make sure we work on only one BusinessProcess (in case of multiple or erroneous selection)
-var bp = ${selection}.filter('BusinessProcess').first(); 
+var bp = $(selection).filter('BusinessProcess').first(); 
 console.log('Here is the list of services supporting ', bp.name);
 
 bp.rels('ServingRelationship', 'in').source().filter('ApplicationService').forEach(
