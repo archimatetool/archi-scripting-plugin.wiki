@@ -1,7 +1,6 @@
-# /!\ WORK IN PROGRESS 
-
 *This page documents jArchi as we'd like it to be. Don't expect to have everything implemented yet ;-)*
 
+---
 The Archi scripting plugin allows you to write script using JavaScript and run them inside Archi (either through the GUI or using the command line). For those scripts to be useful, the ArchiMate model must be accessible through a set of objects, methods and functions. Those methods and functions are commonly refered to as an [API](https://en.wikipedia.org/wiki/Application_programming_interface) (Application Programming Interface).
 
 
@@ -83,10 +82,22 @@ Here are some mutator methods (again with example arguments):
 >Quite a few of jArchi's methods act as mutators and accessors, depending on what arguments you pass to them. For example, with one argument, the attr method is an accessor, and with two it's a mutator.
 
 ### jArchi Collection methods
-_TODO_
+jArchi Collection methods focus on:
+* Creating a collection: through a _selector_ (`$(selector)`) or _transversal_ methods (`children()`, `parent()`, `source()`...).
+* Filtering a collection (`filter(selector)`...).
+* Updating collection members: changing their attributes (`attr(name, value)`) or properties (`prop(key, value)`, `removeProp(key)`...).
+* Accessing some attributes (`attr(name)`) or properties (`prop(key)`) of first collection member.
 
 ### jArchi Object methods
-_TODO_
+jArchi Object methods focus on:
+* Accessing and updating attributes through a natural syntax: `someJArchiElement.someAttribute`.
+* Accessing and updating properties (`prop(key)`, `prop(key, value)`, `removeProp(key)`...). Note that this is the exact same methods than for a jArchi Collection.
+* Checking type of object through `.isXxx` boolean pseudo-attributes (`someJArchiElement.isElement`, `someJArchiElement.isRelationship`...).
+
+>Note: It is still unclear to me how deletions should be handled. Should we call a `delete()` method on jArchi Object or should we call a `remove(object)` method on `model`. The later would open the way to moving objects from one model to another.
+
+### More
+See [[this page|jArchi-API-Documentation]] for full API documentation.
 
 ## What you can and can't do with jArchi
 ### Focus is on model content
