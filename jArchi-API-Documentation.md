@@ -8,7 +8,7 @@ In this documentation, "object" is used for any type  of information (ArchiMate 
 
 ## Overview
 ### Selectors
-#### $()
+#### $(), jArchi()
 This is the main selector method for jArchi. It returns an actionable collection of objects.
 ```js
 $(selector) // => collection
