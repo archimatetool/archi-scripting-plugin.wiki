@@ -43,7 +43,7 @@ var foo = $('BusinessObject.MyVerySpecificObject'); // using '$' which is an ali
 foo.attr('description', 'Description of this BusinessObject has been changed through a script.');
 ````
 
-In effect, an EObjectProxyCollection is simply a collection (an array) of EObjectProxy. EObjectProxy is also a "wrapper" that contains a single EObject. This addition laver of abstraction is needed to simplify some common actions (like accessing properties) but also to make sure that a specific behavior is triggered when updating some values.
+In effect, an EObjectProxyCollection is simply a collection (an array) of EObjectProxy. EObjectProxy is also a "wrapper" that contains a single EObject. This additional layer of abstraction is needed to simplify some common actions (like accessing properties) but also to make sure that a [specific behavior](#changing-model-from-jarchi-api) is triggered when updating some values.
 ````js
 $('BusinessObject').forEach(function(o) {
   console.log(o.prop('Data Owner'))
@@ -52,6 +52,15 @@ $('BusinessObject').forEach(function(o) {
 
 >From now on we'll use "jArchi Collection" as a synonym for EObjectProxyCollection, and "jArchi Object" as a synonym for EObjectProxy.
 
+
+### Changing model from jArchi API
+Due to the underlying Eclipse frameworks, changes made to the model can't be undo and Archi UI (tree, views...) can't be updated accordingly. This in fact requires to close the model and open it back.
+
+To manage this, jArchi API triggers a specific behavior each time you call a method that mutate the model itself, and each time you access an underlying EObject:
+* If the model is not in a clean state (i.e., saved) then an exception will be raised and the script will be aborted.
+* If the model is in a clean state, changes will be allowed and model will be automatically closed and re-opened when the script ends.
+
+>Note that you still have to save the model yourself (through `model.save()` or similar methods). if you don't do it, the model will be closed and re-opened anyway, loosing your changes. This can be seen as a transaction that you either _commit_ or _rollback_. This also means that **there is no ways to actually check the changes before saving the model**, so **you'd better work on a copy of your model**.
 
 ## Available methods
 ### Mutator and accessor methods
