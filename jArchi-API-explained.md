@@ -1,4 +1,19 @@
-*This page documents jArchi as we'd like it to be. Don't expect to have everything implemented yet ;-)*
+>Note: This page documents jArchi as we'd like it to be. Don't expect to have everything implemented yet ;-)
+
+## Table of contents
+* [Anatomy of a model in Archi](#anatomy-of-a-model-in-archi)
+* [Two API](#two-api)
+  * [Archi Internal API](#archi-internal-api)
+  * [jArchi API](#jarchi-api)
+  * [Changing model from jArchi API](#changing-model-from-jarchi-api)
+* [Available methods](#available-methods)
+  * [Mutator and accessor methods](#mutator-and-accessor-methods)
+  * [jArchi Collection methods](#jarchi-collection-methods)
+  * [jArchi Object methods](#jarchi-object-methods)
+  * [More](#more)
+* [What you can and can't do with jArchi](#what-you-can-and-cant-do-with-jarchi)
+  * [Focus is on model content](#focus-is-on-model-content)
+  * [Views as groups](#views-as-groups)
 
 ---
 The Archi scripting plugin allows you to write script using JavaScript and run them inside Archi (either through the GUI or using the command line). For those scripts to be useful, the ArchiMate model must be accessible through a set of objects, methods and functions. Those methods and functions are commonly refered to as an [API](https://en.wikipedia.org/wiki/Application_programming_interface) (Application Programming Interface).
