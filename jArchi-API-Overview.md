@@ -16,9 +16,6 @@
   * [Views as groups](#views-as-groups)
 
 ---
-The Archi scripting plugin allows you to write script using JavaScript and run them inside Archi (either through the GUI or using the command line). For those scripts to be useful, the ArchiMate model must be accessible through a set of objects, methods and functions. Those methods and functions are commonly refered to as an [API](https://en.wikipedia.org/wiki/Application_programming_interface) (Application Programming Interface).
-
-
 ## Anatomy of a model in Archi
 ![archimodel](https://user-images.githubusercontent.com/5757396/40182518-e57ba268-59eb-11e8-9029-b6b43e9136e2.png)
 
@@ -43,6 +40,8 @@ In Archi, a model is composed of several parts:
 
 
 ## Two API
+The Archi scripting plugin allows you to write script using JavaScript and run them inside Archi (either through the GUI or using the command line). For those scripts to be useful, the ArchiMate model must be accessible through a set of objects, methods and functions. Those methods and functions are commonly refered to as an [API](https://en.wikipedia.org/wiki/Application_programming_interface) (Application Programming Interface).
+
 ### Archi Internal API
 Archi already provides an API to manipulate the model. This API is based on [EMF](https://en.wikipedia.org/wiki/Eclipse_Modeling_Framework) (Eclipse Modelling Framework) and can be considered a low-level, internal API. There's absolutly nothing bad in using this API (and that's what Archi itself and all contributed plugins do), but this can be complex and error prone. In EMF, an object is called an EObject. In Archi, each and every classes inherit from EObject.
 
