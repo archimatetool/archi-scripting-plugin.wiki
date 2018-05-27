@@ -14,7 +14,7 @@
     | [.children()](#children) | [.inRels()](#inrels)         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
     | [.parent()](#parent)     | [.outRels()](#outrels)       | [.add()](#add)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
     | [.parents()](#parents)   | [.ends()](#ends)             |                      |                              |   | [.get()](#get)         |
-    | [.add()](#add)   |       | [.sourceEnds()](#sourceends) |                      |                              |   | [.isEmpty()](#isempty) |
+    | [.add()](#add)           | [.sourceEnds()](#sourceends) |                      |                              |   | [.isEmpty()](#isempty) |
     |                          | [.targetEnds()](#targetends) |                      |                              |   | [.size()](#size)       |
 
 * [jArchi Object](#jarchi-object)
