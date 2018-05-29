@@ -6,20 +6,20 @@
 ## Table of contents
 * [jArchi Collection](#jarchi-collection)
   * [Selectors](#selectors)
-  * [Collection Methods](#collection-methods)
+  * [Methods](#methods)
 
-    |  Traversing              | Navigation                   | Filtering            | Properties &<br> Attributes  | Model | Utils          |
+    |  Traversing              | Navigation                   | Filtering            | Attributes &<br> Properties | Model | Collection Utils |
     | ------------------------ | ---------------------------- | -------------------- | ---------------------------- | - | ---------------------- |
     | [.find()](#find)         | [.rels()](#rels)             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
     | [.children()](#children) | [.inRels()](#inrels)         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
     | [.parent()](#parent)     | [.outRels()](#outrels)       | [.add()](#add)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
     | [.parents()](#parents)   | [.ends()](#ends)             |                      |                              |   | [.get()](#get)         |
-    | [.add()](#add)           | [.sourceEnds()](#sourceends) |                      |                              |   | [.isEmpty()](#isempty) |
-    |                          | [.targetEnds()](#targetends) |                      |                              |   | [.size()](#size)       |
+    | [.add()](#add)           | [.sourceEnds()](#sourceends) |                      |                              |   | [.size()](#size)       |
+    |                          | [.targetEnds()](#targetends) |                      |                              |   |                                                                      |
 
 * [jArchi Object](#jarchi-object)
-  * Properties & Attributes
-  * Utils
+  * [Attributes & Properties](#attributes--properties-1)
+  * [Utils](#utils-1)
 
 ---
 # jArchi Collection
@@ -79,7 +79,7 @@ Select all views (ArchiMate, Sketch, Canvas).
 $("views") // => collection
 ````
 
-## Collection Methods
+## Methods
 These methods are available once you create a collection with `$()` and are called like so:
 ```js
 collection.addClass(className) // => collection
@@ -182,7 +182,7 @@ Reduce the set of matched elements to those that have a descendant that matches 
 collection.has(selector) // => collection of concepts
 ````
 
-### Properties & Attributes
+### Attributes & Properties
 #### .attr()
 Get the value of an attribute for the first object in the set of matched object or set one or more attributes for every matched object.
 ````js
@@ -205,35 +205,88 @@ collection.prop(propName, propValue, true) // => updated collection with propert
 ````
 
 #### .removeProp()
-Removes property from collection elements.
+Removes property from collection objects.
 ````js
 collection.removeProp(propName) // => all instances of propName are removed
 collection.removeProp(propName, propValue) // => properties are removed if value matches propValue
 ````
 
+### Model
 
-
-
-
-
-
-
-
-----------------------------------
-#### .id
-Get the id for the first object in the set of matched object.
+### Utils
+#### .each()
+Iterate over a collection, executing a function for each object. The function to execute will receive the current object as first argument)
 ````js
-collection.id // => AttributeValue
+collection.each(function(obj) {console.log(obj.id)}) // => print ids of all objects
+````
+
+#### .clone()
+Create a copy of the set of matched objects. Objects themselves are not copied, only the collection is.
+````js
+collection.clone() // => a copy of the collection
+````
+
+#### .first()
+Reduce the set of matched objects to the first in the set.
+````js
+collection.first() // => first object
+````
+
+#### .get()
+Retrieve one of the objects matched by the collection.
+````js
+collection.get(n) // => return object at index 'n' from the collection
+````
+
+#### .size()
+Return the number of objects in the collection.
+````js
+$('BusinessObject').size() // => Return the number of Business Object in the current model
+````
+
+
+
+
+# jArchi Object
+## Attributes & Properties
+#### .id
+Get object's id.
+````js
+object.id // => AttributeValue
 ````
 
 #### .name
-Get the name for the first object in the set of matched object.
+Get object's name.
 ````js
-collection.name // => AttributeValue
+object.name // => AttributeValue
 ````
 
 #### .documentation
-Get the documentation for the first object in the set of matched object.
+Get object's documentation.
 ````js
-collection.documentation // => AttributeValue
+object.documentation // => AttributeValue
 ````
+
+#### .prop()
+If no arguments are provided, return the list of properties' key for the object.
+Return a property value from the object when just property is supplied. If multiple properties exist with the same key, then return only the first one (duplicate=false, which is the default) or an array with all values (duplicate=true)
+Sets a property on the object when property and value are supplied. Property is updated if it already exists (duplicate=false, which is the default) or added anyway (duplicate=true).
+````js
+object.prop() //=> properties' key for the first object
+object.prop(propName) // => property value (first one if multiple entries)
+object.prop(propName, false) // => property value (first one if multiple entries)
+object.prop(propName, true) // => property value (array if multiple entries)
+object.prop(propName, propValue) // => updated object with property added (if it did not exist) or updated (if it existed)
+object.prop(propName, propValue, false) // => updated object with property added (if it not existed) or updated (if it existed)
+object.prop(propName, propValue, true) // => updated object with property added (even if it existed)
+````
+
+#### .removeProp()
+Removes property from an objects.
+````js
+object.removeProp(propName) // => all instances of propName are removed
+object.removeProp(propName, propValue) // => properties are removed if value matches propValue
+````
+
+## Utils
+
