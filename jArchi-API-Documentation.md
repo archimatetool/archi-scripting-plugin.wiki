@@ -8,18 +8,27 @@
   * [Selectors](#selectors)
   * [Methods](#methods)
 
-    |  Traversing              | Navigation                   | Filtering            | Attributes &<br> Properties | Model | Collection Utils |
+    |  Traversing              | Navigation                   | Filtering            | Attributes &<br> Properties | Model      | Utils                |
     | ------------------------ | ---------------------------- | -------------------- | ---------------------------- | - | ---------------------- |
     | [.find()](#find)         | [.rels()](#rels)             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
     | [.children()](#children) | [.inRels()](#inrels)         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
     | [.parent()](#parent)     | [.outRels()](#outrels)       | [.add()](#add)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
     | [.parents()](#parents)   | [.ends()](#ends)             |                      |                              |   | [.get()](#get)         |
     | [.add()](#add)           | [.sourceEnds()](#sourceends) |                      |                              |   | [.size()](#size)       |
-    |                          | [.targetEnds()](#targetends) |                      |                              |   |                                                                      |
+    | [.views()](#views)        | [.targetEnds()](#targetends) |                      |                              |   |                                                                      |
 
 * [jArchi Object](#jarchi-object)
-  * [Attributes & Properties](#attributes--properties-1)
-  * [Utils](#utils-1)
+  * [Methods](#methods-1)
+
+    | All Objects                        | Relationships &<br> Connections | Visual Objects           | Utils |
+    | ---------------------------------- | --------------------------- | ------------------------ | ----- |
+    | [.id](#id)                         | [.source](#source)          | [.bounds](#bounds)       |       |
+    | [.type](#type)                     | [.target](#target)          | [.font](#font)           |       |
+    | [.name](#name)                     |                             | [.fontColor](#fontcolor) |       |
+    | [.documentation](#documentation)   |                             | [.lineColor](#linecolor) |       |
+    | [.prop()](#prop-1)                 |                             | [.lineWidth](#linewidth) |       |
+    | [.removeProp()](#removeprop-1)     |                             | [.fillColor](#fillcolor) |       |
+    |                                    |                             | [.concept](#concept)     |       |
 
 ---
 # jArchi Collection
@@ -80,10 +89,7 @@ $("views") // => collection
 ````
 
 ## Methods
-These methods are available once you create a collection with `$()` and are called like so:
-```js
-collection.addClass(className) // => collection
-```
+>These methods are available once you create a collection with `$(selector)` or `jArchi(selector)`.
 
 ### Traversing
 #### .find()
@@ -112,6 +118,13 @@ Get the ancestors of each object in the set of matched objects, optionally filte
 ````js
 collection.parents() // => collection of ancestors
 collection.parents(selector) // => collection of ancestors that match the selector
+````
+
+#### .views()
+Get the views in which each object in collection is referenced, optionally filtered by a selector.
+````js
+collection.views() // => collection of views
+collection.views(selector) // => collection of views that match the selector
 ````
 
 #### .add()
@@ -245,26 +258,36 @@ $('BusinessObject').size() // => Return the number of Business Object in the cur
 ````
 
 
-
-
 # jArchi Object
-## Attributes & Properties
+## Methods
+### All Objects
+>Attributes and methods described in this section are available on all jArchi Objects instances
+
 #### .id
-Get object's id.
+Get object's id. This attribute is read-only.
 ````js
 object.id // => AttributeValue
 ````
 
+#### .type
+Get object's type (internal EMF class name). This attribute is writable for ArchiMate concepts: changing its value will replace the concept itself and update all references (relationships will be changed to Association if they are no more allowed).
+````js
+object.type // => Object's type
+object.type = 'BusinessProcess' // => change the nature of the ArchiMate concept to 'Business Process'
+````
+
 #### .name
-Get object's name.
+Get/set object's name.
 ````js
 object.name // => AttributeValue
+object.name = 'New name'
 ````
 
 #### .documentation
-Get object's documentation.
+Get/set object's documentation.
 ````js
 object.documentation // => AttributeValue
+object.documentation = 'New documentation content'
 ````
 
 #### .prop()
@@ -288,5 +311,52 @@ object.removeProp(propName) // => all instances of propName are removed
 object.removeProp(propName, propValue) // => properties are removed if value matches propValue
 ````
 
-## Utils
+### Relationships & Connections
+>Attributes and methods described in this section are available only on ArchiMate Relationships and Diagram Connections
 
+#### .source
+Get/set the source of an ArchiMate Relationship.
+````js
+object.source // => return the concept which is the source of the relationship
+object.source = someJArchiObject // => set the source using a jArchi Object
+object.source = $('#someid') // => set the source using a jArchi Collection (first member will be used)
+````
+
+#### .target
+Get/set the target of an ArchiMate Relationship.
+````js
+object.target // => return the concept which is the target of the relationship
+object.target = someJArchiObject // => set the target using a jArchi Object
+object.target = $('#someid') // => set the target using a jArchi Collection (first member will be used)
+````
+
+### Visual Objects
+>Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
+
+#### .bounds
+Get the bounds of a visual object (box or connection). This attribute is writable for boxes.
+
+#### .font
+Get/set the font.
+
+#### .fontColor
+Get/set the font color.
+
+#### .lineColor
+Get/set the line color of a visual object (box or connection).
+
+#### .lineWidth
+Get/set the connection line width.
+
+#### .fillColor
+Get/set the fill color. Does nothing on connections
+
+#### .concept
+Get/Set the ArchiMate concept related to a visual object (box or connection).
+````js
+object.concept // => given than object is a Diagram Model Object, return the related ArchiMate concept
+object.concept = someJArchiObject // => set the related ArchiMate concept using a jArchi Object
+object.concept = $('#someid') // => set the related ArchiMate concept using a jArchi Collection (first member will be used)
+````
+
+### Utils
