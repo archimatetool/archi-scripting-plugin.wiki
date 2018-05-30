@@ -15,7 +15,7 @@
     | [.parent()](#parent)     | [.outRels()](#outrels)       | [.add()](#add)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
     | [.parents()](#parents)   | [.ends()](#ends)             |                      |                              |   | [.get()](#get)         |
     | [.add()](#add)           | [.sourceEnds()](#sourceends) |                      |                              |   | [.size()](#size)       |
-    | [.views()](#views)        | [.targetEnds()](#targetends) |                      |                              |   |                                                                      |
+    | [.views()](#views)       | [.targetEnds()](#targetends) |                      |                              |   | [.is()](#is)           |
 
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
@@ -257,6 +257,11 @@ Return the number of objects in the collection.
 $('BusinessObject').size() // => Return the number of Business Object in the current model
 ````
 
+#### .is()
+Check the current matched set of object against a selector and return true if at least one of these objects matches the given arguments.
+````js
+$(selection).is('BusinessObject') // => Return true is there is at least one Business Object in the selection, false otherwise
+````
 
 # jArchi Object
 ## Methods
