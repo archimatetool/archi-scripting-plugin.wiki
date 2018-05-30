@@ -10,25 +10,25 @@
 
     |  Traversing              | Navigation                   | Filtering            | Attributes &<br> Properties | Model      | Utils                |
     | ------------------------ | ---------------------------- | -------------------- | ---------------------------- | - | ---------------------- |
-    | [.find()](#find)         | [.rels()](#rels)             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
-    | [.children()](#children) | [.inRels()](#inrels)         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
-    | [.parent()](#parent)     | [.outRels()](#outrels)       | [.add()](#add)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
-    | [.parents()](#parents)   | [.ends()](#ends)             |                      |                              |   | [.get()](#get)         |
-    | [.add()](#add)           | [.sourceEnds()](#sourceends) |                      |                              |   | [.size()](#size)       |
-    | [.views()](#views)       | [.targetEnds()](#targetends) |                      |                              |   | [.is()](#is)           |
+    | [.find()](#find)         | **[.rels()](#rels)**             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
+    | [.children()](#children) | **[.inRels()](#inrels)**         | **[.not()](#not)**       | [.prop()](#prop)             |   | **[.clone()](#clone)**     |
+    | [.parent()](#parent)     | **[.outRels()](#outrels)**       | **[.add()](#add)**       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
+    | **[.parents()](#parents)**   | **[.ends()](#ends)**             |                      |                              |   | [.get()](#get)         |
+    | **[.add()](#add)**           | **[.sourceEnds()](#sourceends)** |                      |                              |   | [.size()](#size)       |
+    | **[.views()](#views)**       | **[.targetEnds()](#targetends)** |                      |                              |   | [.is()](#is)           |
 
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
 
-    | All Objects                        | Relationships &<br> Connections | Visual Objects           | Utils |
-    | ---------------------------------- | --------------------------- | ------------------------ | ----- |
-    | [.id](#id)                         | [.source](#source)          | [.bounds](#bounds)       |       |
-    | [.type](#type)                     | [.target](#target)          | [.font](#font)           |       |
-    | [.name](#name)                     |                             | [.fontColor](#fontcolor) |       |
-    | [.documentation](#documentation)   |                             | [.lineColor](#linecolor) |       |
-    | [.prop()](#prop-1)                 |                             | [.lineWidth](#linewidth) |       |
-    | [.removeProp()](#removeprop-1)     |                             | [.fillColor](#fillcolor) |       |
-    |                                    |                             | [.concept](#concept)     |       |
+    | All Objects                        | Relationships &<br> Connections | Visual Objects           |
+    | ---------------------------------- | ------------------------------- | ------------------------ |
+    | [.id](#id)                         | [.source](#source)              | [.bounds](#bounds)       |
+    | [.type](#type)                     | [.target](#target)              | [.font](#font)           |
+    | [.name](#name)                     |                                 | [.fontColor](#fontcolor) |
+    | [.documentation](#documentation)   |                                 | [.lineColor](#linecolor) |
+    | [.prop()](#prop-1)                 |                                 | [.lineWidth](#linewidth) |
+    | [.removeProp()](#removeprop-1)     |                                 | [.fillColor](#fillcolor) |
+    |                                    |                                 | [.concept](#concept)     |
 
 ---
 # jArchi Collection
@@ -363,5 +363,3 @@ object.concept // => given than object is a Diagram Model Object, return the rel
 object.concept = someJArchiObject // => set the related ArchiMate concept using a jArchi Object
 object.concept = $('#someid') // => set the related ArchiMate concept using a jArchi Collection (first member will be used)
 ````
-
-### Utils
