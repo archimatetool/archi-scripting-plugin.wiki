@@ -12,7 +12,7 @@
     | ------------------------ | ---------------------------- | -------------------- | ---------------------------- | - | ---------------------- |
     | [.find()](#find)         | **[.rels()](#rels)**             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
     | [.children()](#children) | **[.inRels()](#inrels)**         | **[.not()](#not)**       | [.prop()](#prop)             |   | [.clone()](#clone)     |
-    | [.parent()](#parent)     | **[.outRels()](#outrels)**       | **[.add()](#add)**       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
+    | [.parent()](#parent)     | **[.outRels()](#outrels)**       | [.add()](#add)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
     | **[.parents()](#parents)**   | **[.ends()](#ends)**             |                      |                              |   | [.get()](#get)         |
     | **[.add()](#add)**           | **[.sourceEnds()](#sourceends)** |                      |                              |   | [.size()](#size)       |
     | **[.views()](#views)**       | **[.targetEnds()](#targetends)** |                      |                              |   | [.is()](#is)           |
@@ -128,9 +128,10 @@ collection.views(selector) // => collection of views that match the selector
 ````
 
 #### .add()
-Create a new jArchi Collection with objects added to the set of matched objects.
+Create a new jArchi Collection with objects added to the set of matched objects. Added objects can come from another collection of be determined through a selector.
 ````js
 collection.add(selector) //=> collection
+collection.add(otherCollection) // => collection
 ````
 
 ### Navigation
@@ -228,7 +229,7 @@ collection.removeProp(propName, propValue) // => properties are removed if value
 
 ### Utils
 #### .each()
-Iterate over a collection, executing a function for each object. The function to execute will receive the current object as first argument)
+Iterate over a collection, executing a function for each object. The function to execute will receive the current object as first argument.
 ````js
 collection.each(function(obj) {console.log(obj.id)}) // => print ids of all objects
 ````
