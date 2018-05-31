@@ -179,9 +179,10 @@ collection.targetEnds(selector) // => collection of concepts that match the sele
 
 ### Filtering
 #### .filter()
-Reduce the set of matched elements to those that match the selector.
+Reduce the set of matched elements to those that match the selector or pass the function's test.
 ````js
-collection.filter(selector) // => collection of concepts that match the selector
+collection.filter(selector) // => collection of objects that match the selector
+collection.filter(function(object) {return someBoolean}) // collection of objects that pass the test
 ````
 
 #### .not()
