@@ -11,10 +11,10 @@
     |  Traversing              | Navigation                   | Filtering            | Attributes &<br> Properties | Model      | Utils                |
     | ------------------------ | ---------------------------- | -------------------- | ---------------------------- | - | ---------------------- |
     | [.find()](#find)         | **[.rels()](#rels)**             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
-    | [.children()](#children) | **[.inRels()](#inrels)**         | **[.not()](#not)**       | [.prop()](#prop)             |   | [.clone()](#clone)     |
-    | [.parent()](#parent)     | **[.outRels()](#outrels)**       | [.add()](#add)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
+    | [.children()](#children) | **[.inRels()](#inrels)**         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
+    | [.parent()](#parent)     | **[.outRels()](#outrels)**       | [.has()](#has)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
     | **[.parents()](#parents)**   | **[.ends()](#ends)**             |                      |                              |   | [.get()](#get)         |
-    | **[.add()](#add)**           | **[.sourceEnds()](#sourceends)** |                      |                              |   | [.size()](#size)       |
+    | [.add()](#add)           | **[.sourceEnds()](#sourceends)** |                      |                              |   | [.size()](#size)       |
     | **[.views()](#views)**       | **[.targetEnds()](#targetends)** |                      |                              |   | [.is()](#is)           |
 
 * [jArchi Object](#jarchi-object)
