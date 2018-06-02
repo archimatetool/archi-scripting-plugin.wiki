@@ -66,12 +66,12 @@ $('BusinessObject').forEach(function(o) {
 >From now on we'll use "jArchi Collection" as a synonym for EObjectProxyCollection, and "jArchi Object" as a synonym for EObjectProxy.
 
 
-### Changing model from jArchi API
-Due to the underlying Eclipse frameworks, changes made to the model can't be undo and Archi UI (tree, views...) can't be updated accordingly. This in fact requires to close the model and open it back.
+### Changing the model from jArchi API
+Due to the underlying Eclipse frameworks, if a model is open in Archi changes made to the model can't easily be updated in the UI (Undo/Redo, Trees, Views, etc). Therefore any API function that attempts to write to a model that is open in Archi's UI will be closed and then re-opened after the jArchi script is run.
 
-To manage this, jArchi API triggers a specific behavior each time you call a method that mutate the model itself, and each time you access an underlying EObject:
+To manage this, jArchi API triggers a specific behavior each time you call a method that mutates the model itself, and each time you access an underlying EObject:
 * If the model is not in a clean state (i.e., saved) then an exception will be raised and the script will be aborted.
-* If the model is in a clean state, changes will be allowed and model will be automatically closed and re-opened when the script ends.
+* If the model is in a clean state, changes will be allowed and the model will be automatically closed and re-opened when the script ends.
 
 >Note that you still have to save the model yourself (through `model.save()` or similar methods). if you don't do it, the model will be closed and re-opened anyway, loosing your changes. This can be seen as a transaction that you either _commit_ or _rollback_. This also means that **there is no ways to actually check the changes before saving the model**, so **you'd better work on a copy of your model**.
 
