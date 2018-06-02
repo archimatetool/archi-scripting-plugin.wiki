@@ -13,9 +13,9 @@
     | [.find()](#find)         | **[.rels()](#rels)**             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
     | [.children()](#children) | **[.inRels()](#inrels)**         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
     | [.parent()](#parent)     | **[.outRels()](#outrels)**       | [.has()](#has)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
-    | [.parents()](#parents)   | **[.ends()](#ends)**             | [.add()](#add)       |                              |   | [.get()](#get)         |
-    | **[.views()](#views)**   | **[.sourceEnds()](#sourceends)** |                      |                              |   | [.size()](#size)       |
-    |                          | **[.targetEnds()](#targetends)** |                      |                              |   | [.is()](#is)           |
+    | [.parents()](#parents)   | [.ends()](#ends)             | [.add()](#add)       |                              |   | [.get()](#get)         |
+    | **[.views()](#views)**   | [.sourceEnds()](#sourceends) |                      |                              |   | [.size()](#size)       |
+    |                          | [.targetEnds()](#targetends) |                      |                              |   | [.is()](#is)           |
 
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
