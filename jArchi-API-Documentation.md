@@ -13,9 +13,9 @@
     | [.find()](#find)         | **[.rels()](#rels)**             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
     | [.children()](#children) | **[.inRels()](#inrels)**         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
     | [.parent()](#parent)     | **[.outRels()](#outrels)**       | [.has()](#has)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
-    | **[.parents()](#parents)**   | **[.ends()](#ends)**             |                      |                              |   | [.get()](#get)         |
-    | [.add()](#add)           | **[.sourceEnds()](#sourceends)** |                      |                              |   | [.size()](#size)       |
-    | **[.views()](#views)**       | **[.targetEnds()](#targetends)** |                      |                              |   | [.is()](#is)           |
+    | [.parents()](#parents)   | **[.ends()](#ends)**             | [.add()](#add)       |                              |   | [.get()](#get)         |
+    | **[.views()](#views)**   | **[.sourceEnds()](#sourceends)** |                      |                              |   | [.size()](#size)       |
+    |                          | **[.targetEnds()](#targetends)** |                      |                              |   | [.is()](#is)           |
 
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
@@ -92,6 +92,7 @@ $("views") // => collection
 >These methods are available once you create a collection with `$(selector)` or `jArchi(selector)`.
 
 ### Traversing
+>These methods will 'traverse' the model structure which is made of folders and views. All of them return a new collection and don't mutate the original one.
 #### .find()
 Get the descendants of each object in the set of matched objects, optionally filtered by a selector.
 ````js
@@ -127,14 +128,9 @@ collection.views() // => collection of views
 collection.views(selector) // => collection of views that match the selector
 ````
 
-#### .add()
-Create a new jArchi Collection with objects added to the set of matched objects. Added objects can come from another collection of be determined through a selector.
-````js
-collection.add(selector) //=> collection
-collection.add(otherCollection) // => collection
-````
 
 ### Navigation
+>These methods will 'navigate' the model through relationships. All of them return a new collection and don't mutate the original one.
 #### .rels()
 Get the relationships that start or end at each concept in the set of matched objects, optionally filtered by a selector.
 ````js
@@ -178,6 +174,7 @@ collection.targetEnds(selector) // => collection of concepts that match the sele
 ````
 
 ### Filtering
+>These methods allow to add to, or remove objects from the collection (which is mutated).
 #### .filter()
 Reduce the set of matched elements to those that match the selector or pass the function's test.
 ````js
@@ -196,6 +193,14 @@ Reduce the set of matched elements to those that have a descendant that matches 
 ````js
 collection.has(selector) // => collection of concepts
 ````
+
+#### .add()
+Create a new jArchi Collection with objects added to the set of matched objects. Added objects can come from another collection of be determined through a selector.
+````js
+collection.add(selector) //=> collection
+collection.add(otherCollection) // => collection
+````
+
 
 ### Attributes & Properties
 #### .attr()
