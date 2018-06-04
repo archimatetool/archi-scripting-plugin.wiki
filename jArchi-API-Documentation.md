@@ -8,14 +8,14 @@
   * [Selectors](#selectors)
   * [Methods](#methods)
 
-    |  Traversing              | Navigation                   | Filtering            | Attributes &<br> Properties | Model      | Utils                |
-    | ------------------------ | ---------------------------- | -------------------- | ---------------------------- | - | ---------------------- |
-    | [.find()](#find)         | **[.rels()](#rels)**             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
-    | [.children()](#children) | **[.inRels()](#inrels)**         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
-    | [.parent()](#parent)     | **[.outRels()](#outrels)**       | [.has()](#has)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
-    | [.parents()](#parents)   | [.ends()](#ends)             | [.add()](#add)       |                              |   | [.get()](#get)         |
-    | **[.views()](#views)**   | [.sourceEnds()](#sourceends) |                      |                              |   | [.size()](#size)       |
-    |                          | [.targetEnds()](#targetends) |                      |                              |   | [.is()](#is)           |
+    |  Traversing                 | Navigation                   | Filtering            | Attributes &<br> Properties | Model      | Utils                |
+    | --------------------------- | ---------------------------- | -------------------- | ---------------------------- | - | ---------------------- |
+    | [.find()](#find)            | [.rels()](#rels)             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
+    | [.children()](#children)    | [.inRels()](#inrels)         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
+    | [.parent()](#parent)        | [.outRels()](#outrels)       | [.has()](#has)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
+    | [.parents()](#parents)      | [.ends()](#ends)             | [.add()](#add)       |                              |   | [.get()](#get)         |
+    | [.viewRefs()](#viewrefs)    | [.sourceEnds()](#sourceends) |                      |                              |   | [.size()](#size)       |
+    | [.objectRefs()](#objectrefs)| [.targetEnds()](#targetends) |                      |                              |   | [.is()](#is)           |
 
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
@@ -121,11 +121,18 @@ collection.parents() // => collection of ancestors
 collection.parents(selector) // => collection of ancestors that match the selector
 ````
 
-#### .views()
+#### .viewRefs()
 Get the views in which each object in collection is referenced, optionally filtered by a selector.
 ````js
-collection.views() // => collection of views
-collection.views(selector) // => collection of views that match the selector
+collection.viewRefs() // => collection of views
+collection.viewRefs(selector) // => collection of views that match the selector
+````
+
+#### .objectRefs()
+Get the visual objects that reference each object in collection, optionally filtered by a selector.
+````js
+collection.objectRefs() // => collection of (visual) objects
+collection.objectRefs(selector) // => collection of (visual) objects that match the selector
 ````
 
 
