@@ -268,13 +268,13 @@ collection.get(n) // => return object at index 'n' from the collection
 #### .size()
 Return the number of objects in the collection.
 ````js
-$('BusinessObject').size() // => Return the number of Business Object in the current model
+$('business-object').size() // => Return the number of Business Object in the current model
 ````
 
 #### .is()
 Check the current matched set of object against a selector and return true if at least one of these objects matches the given arguments.
 ````js
-$(selection).is('BusinessObject') // => Return true is there is at least one Business Object in the selection, false otherwise
+$(selection).is('business-object') // => Return true is there is at least one Business Object in the selection, false otherwise
 ````
 
 # jArchi Object
@@ -292,7 +292,7 @@ object.id // => AttributeValue
 Get object's type (internal EMF class name). This attribute is writable for ArchiMate concepts: changing its value will replace the concept itself and update all references (relationships will be changed to Association if they are no more allowed).
 ````js
 object.type // => Object's type
-object.type = 'BusinessProcess' // => change the nature of the ArchiMate concept to 'Business Process'
+object.type = 'business-process' // => change the nature of the ArchiMate concept to 'Business Process'
 ````
 
 #### .name
