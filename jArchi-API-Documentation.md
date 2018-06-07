@@ -52,19 +52,34 @@ Select all objects with the given type (see table below).
 $("business-object") // => collection containing all Business Objects
 ````
 
-| Strategy         | Business
-| ---------------- | -------
-| resource         | business-actor
-| course-of-action | business-role
-| capabbility      | business-collaboration
-|                  | 
-|                  | 
-|                  | 
-|                  | 
-|                  | 
-|                  | 
-|                  | 
-|                  | 
+| Strategy         | Business               | Application               | Technology               | Physical             |
+| ---------------- | ---------------------- | ------------------------- | ------------------------ | -------------------- |
+| resource         | business-actor         | application-component     | node                     | equipment            |
+| capabbility      | business-role          | application-collaboration | device                   | facility             |
+| course-of-action | business-collaboration | application-interface     | system-software          | distribution-network |
+|                  | business-interface     | application-function      | technology-collaboration | material             |
+|                  | business-process       | application-process       | technology-interface     |                      |
+|                  | business-function      | application-interaction   | path                     |                      |
+|                  | business-interaction   | application-event         | communication-network    |                      |
+|                  | business-event         | application-service       | technology-function      |                      |
+|                  | business-service       | data-object               | technology-process       |                      |
+|                  | business-object        |                           | technology-interaction   |                      |
+|                  | contract               |                           | technology-event         |                      |
+|                  | representation         |                           | technology-service       |                      |
+|                  | product                |                           | artifact                 |                      |
+
+| Motivation  | Implementation <br>& Migration | Other    |
+| ----------- | ------------------------------ | -------- |
+| stakeholder | work-package                   | location |
+| driver      | deliverable                    | grouping |
+| assessment  | implementation-even            |          |
+| goal        | plateau                        |          |
+| outcome     | gap                            |          |
+| principle   |                                |          |
+| requirement |                                |          |
+| constraint  |                                |          |
+| meaning     |                                |          |
+| value       |                                |          |
 
 #### ID Selector ("#_id_")
 Select a single element with the given id.
