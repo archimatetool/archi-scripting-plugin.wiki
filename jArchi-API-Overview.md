@@ -48,17 +48,17 @@ Archi already provides an API to manipulate the model. This API is based on [EMF
 ### jArchi API
 To help people create powerful scripts quickly with no hassle, a higher level API has been designed. This API relies on the internal API but hides its complexity. This API is named jArchi. It has been inspired by [jQuery](http://jquery.com/), a very popular JavaScript library that does a similar job in simplifying usage of native [DOM API](https://en.wikipedia.org/wiki/Document_Object_Model) in browsers.
 
-From within a script, jArchi API is used through the `jArchi()` function. Dollar symbol is an alias for this function, so `$(...)` is equivalent to `jArchi(...)`. jArchi function can be refered to as a "wrapper" function since it effectively wraps stuff inside an instance of an EObjectProxyCollection class.
+From within a script, jArchi API is used through the `jArchi()` function. The $ symbol is an alias for this function, so `$(...)` is equivalent to `jArchi(...)`. jArchi function can be referred to as a "wrapper" function since it effectively wraps stuff inside an instance of an EObjectProxyCollection class.
 
 When you call jArchi() you're creating a unique instance of EObjectProxyCollection that can be referenced and accessed like any other object in JavaScript:
 ````js
-var foo = $('BusinessObject.MyVerySpecificObject'); // using '$' which is an alias for 'jArchi()'
-foo.attr('description', 'Description of this BusinessObject has been changed through a script.');
+var foo = $('business-object.MyVerySpecificObject'); // using '$' which is an alias for 'jArchi()'
+foo.attr('description', 'Description of this business-object has been changed through a script.');
 ````
 
 In effect, an EObjectProxyCollection is simply a collection (an array) of EObjectProxy. EObjectProxy is also a "wrapper" that contains a single EObject. This additional layer of abstraction is needed to simplify some common actions (like accessing properties) but also to make sure that a [specific behavior](#changing-model-from-jarchi-api) is triggered when updating some values.
 ````js
-$('BusinessObject').forEach(function(o) {
+$('business-object').forEach(function(o) {
   console.log(o.prop('Data Owner'))
 });
 ````
@@ -73,7 +73,7 @@ To manage this, jArchi API triggers a specific behavior each time you call a met
 * If the model is not in a clean state (i.e., saved) then an exception will be raised and the script will be aborted.
 * If the model is in a clean state, changes will be allowed and the model will be automatically closed and re-opened when the script ends.
 
->Note that you still have to save the model yourself (through `model.save()` or similar methods). if you don't do it, the model will be closed and re-opened anyway, loosing your changes. This can be seen as a transaction that you either _commit_ or _rollback_. This also means that **there is no ways to actually check the changes before saving the model**, so **you'd better work on a copy of your model**.
+>Note that you still have to save the model yourself (through `model.save()` or similar methods). if you don't do it, the model will be closed and re-opened anyway, losing your changes. This can be seen as a transaction that you either _commit_ or _rollback_. This also means that **there is no ways to actually check the changes before saving the model**, so **you'd better work on a copy of your model**.
 
 ## Available methods
 ### Mutator and accessor methods
@@ -93,7 +93,7 @@ Here are some mutator methods (again with example arguments):
 * .prop('key', 'value')
 * .removeProp('key')
 
->Quite a few of jArchi's methods act as mutators and accessors, depending on what arguments you pass to them. For example, with one argument, the attr method is an accessor, and with two it's a mutator.
+>Quite a few of jArchi's methods act as mutators and accessors, depending on what arguments you pass to them. For example, with one argument, the attr() method is an accessor, and with two it's a mutator.
 
 ### jArchi Collection methods
 jArchi Collection methods focus on:
@@ -119,19 +119,19 @@ jArchi is governed by a simple principle: **Focus is on model content**. which m
 
 _Printing a Data Dictionary:_
 ````js
-$('BusinessObject').forEach(function(o) {
+$('business-object').forEach(function(o) {
   console.log(o.name, o.documentation);
 });
 ````
 
 _Getting the list of Application Service needed by a Business Process which is selected on the model tree:_
 ````js
-// .filter().first() is to make sure we work on only one BusinessProcess
+// .filter().first() is to make sure we work on only one business-process
 // (in case of multiple or erroneous selection)
-var bp = $(selection).filter('BusinessProcess').first(); 
+var bp = $(selection).filter('business-process').first(); 
 console.log('Here is the list of services supporting ', bp.name);
 
-$(bp).rels('in', 'ServingRelationship').source('ApplicationService').forEach(function(r) {
+$(bp).rels('in', 'serving-relationship').source('application-service').forEach(function(r) {
   console.log(' - ', r.name);
 });
 ````
