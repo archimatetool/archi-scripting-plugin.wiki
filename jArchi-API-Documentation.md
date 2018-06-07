@@ -40,19 +40,33 @@ $(selector) // => collection
 $(collection) // => self
 ```
 
-#### Name Selector (".name")
+#### Name Selector ("._name_")
 Select all objects with the given name.
 ````js
 $(".Phone") // => collection containing all objects having the name 'Phone'
 ````
 
-#### Object Selector ("type")
-Select all objects with the given type.
+#### Object Selector ("_type_")
+Select all objects with the given type (see table below).
 ````js
 $("business-object") // => collection containing all Business Objects
 ````
 
-#### ID Selector ("#id")
+| Strategy         | Business
+| ---------------- | -------
+| resource         | business-actor
+| course-of-action | business-role
+| capabbility      | business-collaboration
+|                  | 
+|                  | 
+|                  | 
+|                  | 
+|                  | 
+|                  | 
+|                  | 
+|                  | 
+
+#### ID Selector ("#_id_")
 Select a single element with the given id.
 ````js
 $("#477") // => in Archisurance.archimate, 'Maintaining Customer Relations' Business Function
@@ -93,6 +107,7 @@ Select all folders.
 ````js
 $("folder") // => collection
 ````
+
 
 ## Methods
 >These methods are available once you create a collection with `$(selector)` or `jArchi(selector)`.
