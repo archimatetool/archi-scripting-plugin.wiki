@@ -43,13 +43,13 @@ $(collection) // => self
 #### Name Selector (".name")
 Select all objects with the given name.
 ````js
-$(".Phone") // => collection containing all objects having the name 'phone'
+$(".Phone") // => collection containing all objects having the name 'Phone'
 ````
 
 #### Object Selector ("type")
 Select all objects with the given type.
 ````js
-$("BusinessObject") // => collection containing all Business Objects
+$("business-object") // => collection containing all Business Objects
 ````
 
 #### ID Selector ("#id")
@@ -64,28 +64,34 @@ Select all objects.
 $("*") // => in Archisurance.archimate, collection containing 313 objects
 ````
 
-#### Concepts Selector ("concepts")
+#### Concepts Selector ("concept")
 Select all ArchiMate concepts.
 ````js
-$("concepts") // => collection
+$("concept") // => collection
 ````
 
-#### Elements Selector ("elements")
+#### Elements Selector ("element")
 Select all ArchiMate elements.
 ````js
-$("elements") // => collection
+$("element") // => collection
 ````
 
-#### Relationships Selector ("relationships")
+#### Relationships Selector ("relationship")
 Select all ArchiMate relationships.
 ````js
-$("relationships") // => collection
+$("relationship") // => collection
 ````
 
-#### Views Selector ("views")
+#### Views Selector ("view")
 Select all views (ArchiMate, Sketch, Canvas).
 ````js
-$("views") // => collection
+$("view") // => collection
+````
+
+#### Folders Selector ("folder")
+Select all folders.
+````js
+$("folder") // => collection
 ````
 
 ## Methods
@@ -155,7 +161,7 @@ collection.inRels(selector) // => collection of relationships that match the sel
 #### .outRels()
 Get the (outgoing) relationships that start at each concept in the set of matched objects, optionally filtered by a selector.
 ````js
-collection.ourRels() // => collection of relationships
+collection.outRels() // => collection of relationships
 collection.outRels(selector) // => collection of relationships that match the selector
 ````
 
