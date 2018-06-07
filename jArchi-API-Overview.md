@@ -106,7 +106,6 @@ jArchi Collection methods focus on:
 jArchi Object methods focus on:
 * Accessing and updating attributes through a natural syntax: `someJArchiElement.someAttribute`.
 * Accessing and updating properties (`prop(key)`, `prop(key, value)`, `removeProp(key)`...). Note that this is the exact same methods than for a jArchi Collection.
-* Checking type of object through `.isXxx` boolean pseudo-attributes (`someJArchiElement.isElement`, `someJArchiElement.isRelationship`...).
 
 >Note: It is still unclear to me how deletions should be handled. Should we call a `delete()` method on jArchi Object or should we call a `remove(object)` method on `model`. The later would open the way to moving objects from one model to another.
 
@@ -126,7 +125,7 @@ $('business-object').forEach(function(o) {
 
 _Getting the list of Application Service needed by a Business Process which is selected on the model tree:_
 ````js
-// .filter().first() is to make sure we work on only one business-process
+// .filter().first() is to make sure we work on only one Business Process
 // (in case of multiple or erroneous selection)
 var bp = $(selection).filter('business-process').first(); 
 console.log('Here is the list of services supporting ', bp.name);
