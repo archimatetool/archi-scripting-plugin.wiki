@@ -68,18 +68,20 @@ $("business-object") // => collection containing all Business Objects
 |                  | representation         |                           | technology-service       |                      |
 |                  | product                |                           | artifact                 |                      |
 
-| Motivation  | Implementation <br>& Migration | Other    |
-| ----------- | ------------------------------ | -------- |
-| stakeholder | work-package                   | location |
-| driver      | deliverable                    | grouping |
-| assessment  | implementation-even            |          |
-| goal        | plateau                        |          |
-| outcome     | gap                            |          |
-| principle   |                                |          |
-| requirement |                                |          |
-| constraint  |                                |          |
-| meaning     |                                |          |
-| value       |                                |          |
+| Motivation  | Implementation <br>& Migration | Other    | Relationships               | Other Visual Objects     | Views                    |
+| ----------- | ------------------------------ | -------- | --------------------------- | ------------------------ | ------------------------ |
+| stakeholder | work-package                   | location | composition-relationship    | diagram-model-note       | archimate-diagraam-model |
+| driver      | deliverable                    | grouping | aggregation-relationship    | diagram-model-group      | sketch-model             |
+| assessment  | implementation-even            |          | assignment-relationship     | diagram-model-connection | canvas-model             |
+| goal        | plateau                        |          | realization-relationship    | diagram-model-image      |                          |
+| outcome     | gap                            |          | serving-relationship        | diagram-model-reference  |                          |
+| principle   |                                |          | access-relationship         | sketch-model-sticky      |                          |
+| requirement |                                |          | influence-relationship      | sketch-model-actor       |                          |
+| constraint  |                                |          | triggering-relationship     | canvas-model-block       |                          |
+| meaning     |                                |          | flow-relationship           | canvas-model-sticky      |                          |
+| value       |                                |          | specialization-relationship | canvas-model-image       |                          |
+|             |                                |          | association-relationship    |                          |                          |
+|             |                                |          | junction                    |                          |                          |
 
 #### ID Selector ("#_id_")
 Select a single element with the given id.
