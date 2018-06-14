@@ -131,6 +131,6 @@ $(bp).rels('in', 'serving-relationship').source('application-service').each(func
 ````
 
 ### Views as groups
-But an ArchiMate model in Archi is not only about elements and relationship, it is also about views. jArchi focuses on view's (visual) structure, not on it graphical representation. This means that a view is seen as a group of concepts (and some of these concepts can contains other concepts, through visual nesting). In this approach, Views are very similar to a model Folder.
+An ArchiMate model in Archi is not only about elements and relationship, it is also about Views. jArchi focuses on a View's (visual) structure, not on it graphical representation. This means that a View is seen as a group of concepts (and some of these concepts can contains other concepts, through visual nesting). In this approach, Views are very similar to a model Folder.
 
-jArchi will help you to query this structure to extract information or update underlying ArchiMate concepts. But jArchi doesn't provide a mean to actually get or update visual properties like position, size, color, fonts... For this, you'll have to access the underlying EObject and use the internal API.
+jArchi will help you to query this structure to extract information or update underlying ArchiMate concepts. At the moment there is also limited access to the visual aspects such as fill colour, font, line width.
