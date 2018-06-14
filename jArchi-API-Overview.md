@@ -58,7 +58,7 @@ foo.attr('description', 'Description of this business-object has been changed th
 
 In effect, an EObjectProxyCollection is simply a collection (an array) of EObjectProxy. EObjectProxy is also a "wrapper" that contains a single EObject. This additional layer of abstraction is needed to simplify some common actions (like accessing properties) but also to make sure that a [specific behavior](#changing-model-from-jarchi-api) is triggered when updating some values.
 ````js
-$('business-object').forEach(function(o) {
+$('business-object').each(function(o) {
   console.log(o.prop('Data Owner'))
 });
 ````
@@ -113,7 +113,7 @@ jArchi is governed by a simple principle: **Focus is on model content**. which m
 
 _Printing a Data Dictionary:_
 ````js
-$('business-object').forEach(function(o) {
+$('business-object').each(function(o) {
   console.log(o.name, o.documentation);
 });
 ````
@@ -125,7 +125,7 @@ _Getting the list of Application Service needed by a Business Process which is s
 var bp = $(selection).filter('business-process').first(); 
 console.log('Here is the list of services supporting ', bp.name);
 
-$(bp).rels('in', 'serving-relationship').source('application-service').forEach(function(r) {
+$(bp).rels('in', 'serving-relationship').source('application-service').each(function(r) {
   console.log(' - ', r.name);
 });
 ````
