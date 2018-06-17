@@ -23,13 +23,13 @@
     | All Objects                        | Relationships &<br> Connections | Visual Objects           |
     | ---------------------------------- | ------------------------------- | ------------------------ |
     | [.id](#id)                         | [.source](#source)              | [.bounds](#bounds)       |
-    | [.type](#type)                     | [.target](#target)              | [.fill-color](#fillcolor) |
-    | [.name](#name)                     |                                 | [.font-color](#fontcolor) |
-    | [.documentation](#documentation)   |                                 | [.line-color](#linecolor) |
-    | [.prop()](#prop-1)                 |                                 | [.line-width](#linewidth) |
-    | [.removeProp()](#removeprop-1)     |                                 | [.font-size](#fontsize)   |
-    |                                    |                                 | [.font-name](#fontname)   |
-    |                                    |                                 | [.font-style](#fontstyle) |
+    | [.type](#type)                     | [.target](#target)              | [.fill-color](#fill-color) |
+    | [.name](#name)                     |                                 | [.font-color](#font-color) |
+    | [.documentation](#documentation)   |                                 | [.line-color](#line-color) |
+    | [.prop()](#prop-1)                 |                                 | [.line-width](#line-width) |
+    | [.removeProp()](#removeprop-1)     |                                 | [.font-size](#font-size)   |
+    |                                    |                                 | [.font-name](#font-name)   |
+    |                                    |                                 | [.font-style](#font-style) |
     |                                    |                                 | [.concept](#concept)     |
 
 ---
@@ -395,8 +395,8 @@ object.target = $('#someid') // => set the target using a jArchi Collection (fir
 #### .bounds
 Get the bounds of a visual object (box or connection). This attribute is writable for boxes.
 
-#### .font
-Get/set the font.
+#### .fill-color
+Get/set the fill color. Does nothing on connections
 
 #### .font-color
 Get/set the font color.
@@ -407,8 +407,14 @@ Get/set the line color of a visual object (box or connection).
 #### .line-width
 Get/set the connection line width.
 
-#### .fill-color
-Get/set the fill color. Does nothing on connections
+#### .font-size
+Get/set the font size.
+
+#### .font-name
+Get/set the font name.
+
+#### .font-style
+Get/set the font style (normal, bold, italic, bolditalic).
 
 #### .concept
 Get/Set the ArchiMate concept related to a visual object (box or connection).
