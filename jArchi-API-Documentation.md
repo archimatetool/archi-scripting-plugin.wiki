@@ -23,11 +23,13 @@
     | All Objects                        | Relationships &<br> Connections | Visual Objects           |
     | ---------------------------------- | ------------------------------- | ------------------------ |
     | [.id](#id)                         | [.source](#source)              | [.bounds](#bounds)       |
-    | [.type](#type)                     | [.target](#target)              | [.font](#font)           |
-    | [.name](#name)                     |                                 | [.fontColor](#fontcolor) |
-    | [.documentation](#documentation)   |                                 | [.lineColor](#linecolor) |
-    | [.prop()](#prop-1)                 |                                 | [.lineWidth](#linewidth) |
-    | [.removeProp()](#removeprop-1)     |                                 | [.fillColor](#fillcolor) |
+    | [.type](#type)                     | [.target](#target)              | [.fill-color](#fillcolor) |
+    | [.name](#name)                     |                                 | [.font-color](#fontcolor) |
+    | [.documentation](#documentation)   |                                 | [.line-color](#linecolor) |
+    | [.prop()](#prop-1)                 |                                 | [.line-width](#linewidth) |
+    | [.removeProp()](#removeprop-1)     |                                 | [.font-size](#fontsize)   |
+    |                                    |                                 | [.font-name](#fontname)   |
+    |                                    |                                 | [.font-style](#fontstyle) |
     |                                    |                                 | [.concept](#concept)     |
 
 ---
@@ -55,7 +57,7 @@ $("business-object") // => collection containing all Business Objects
 | Strategy         | Business               | Application               | Technology               | Physical             |
 | ---------------- | ---------------------- | ------------------------- | ------------------------ | -------------------- |
 | resource         | business-actor         | application-component     | node                     | equipment            |
-| capabbility      | business-role          | application-collaboration | device                   | facility             |
+| capability       | business-role          | application-collaboration | device                   | facility             |
 | course-of-action | business-collaboration | application-interface     | system-software          | distribution-network |
 |                  | business-interface     | application-function      | technology-collaboration | material             |
 |                  | business-process       | application-process       | technology-interface     |                      |
@@ -70,7 +72,7 @@ $("business-object") // => collection containing all Business Objects
 
 | Motivation  | Implementation <br>& Migration | Other    | Relationships               | Other Visual Objects     | Views                    |
 | ----------- | ------------------------------ | -------- | --------------------------- | ------------------------ | ------------------------ |
-| stakeholder | work-package                   | location | composition-relationship    | diagram-model-note       | archimate-diagraam-model |
+| stakeholder | work-package                   | location | composition-relationship    | diagram-model-note       | archimate-diagram-model |
 | driver      | deliverable                    | grouping | aggregation-relationship    | diagram-model-group      | sketch-model             |
 | assessment  | implementation-even            |          | assignment-relationship     | diagram-model-connection | canvas-model             |
 | goal        | plateau                        |          | realization-relationship    | diagram-model-image      |                          |
@@ -396,16 +398,16 @@ Get the bounds of a visual object (box or connection). This attribute is writabl
 #### .font
 Get/set the font.
 
-#### .fontColor
+#### .font-color
 Get/set the font color.
 
-#### .lineColor
+#### .line-color
 Get/set the line color of a visual object (box or connection).
 
-#### .lineWidth
+#### .line-width
 Get/set the connection line width.
 
-#### .fillColor
+#### .fill-color
 Get/set the fill color. Does nothing on connections
 
 #### .concept
