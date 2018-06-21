@@ -5,7 +5,7 @@
 * [Two API](#two-api)
   * [Archi Internal API](#archi-internal-api)
   * [jArchi API](#jarchi-api)
-  * [Changing model from jArchi API](#changing-model-from-jarchi-api)
+  * [Modifying the model from jArchi API](#modifying-the-model-from-jarchi-api)
 * [Available methods](#available-methods)
   * [Mutator and accessor methods](#mutator-and-accessor-methods)
   * [jArchi Collection methods](#jarchi-collection-methods)
@@ -66,7 +66,7 @@ $('business-object').each(function(o) {
 >From now on we'll use "jArchi Collection" as a synonym for EObjectProxyCollection, and "jArchi Object" as a synonym for EObjectProxy.
 
 
-### Changing the model from jArchi API
+### Modifying the model from jArchi API
 If you make changes to a model that is open in the UI, the Script action is undoable from Archi's Undo/Redo menu. Running a Script that does not perform any write operations will not incur an undoable action
 
 
