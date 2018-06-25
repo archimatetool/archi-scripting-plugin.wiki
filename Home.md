@@ -1,1 +1,5 @@
-Welcome to the archi-scripting-plugin wiki!
+[[jArchi-Quick-Start]]
+
+[[jArchi-API-Overview]]
+
+[[jArchi-API-Documentation]]
