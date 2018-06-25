@@ -22,3 +22,23 @@ You can add new folders and files in the Scripts Manager as well as organising t
 
 ## The Scripts Console
 Script output messages and error messages can be seen in the Scripts Console. The Scripts Console can be toggled on or off by pressing the "Show Console" button in the Scripts Manager.
+
+## The Current Model ("model")
+jArchi works on the "Current Model". This is the selected model in the Models Tree or a View. For example, the following snippet adds a new Business Actor to the currently selected model:
+
+`$(model).addElement("business-actor", "foo");`
+
+You can reference the current model as either the global variable `$(model)` or `model`.
+
+## The Current Selection
+You can reference currently selected objects in the Models Tree or View by using the selection global variable, `$(selection)` or `selection`.
+
+For example, if you select some elements in the Models Tree and run the following script, all (valid) elements will be set to the Business Role type, " (changed)" appended to the name, and the fill color set to red.
+
+```
+$(selection).each(function(element) {
+    element.type = "business-role";
+    element.name += " (changed)";
+    element.objectRefs().attr("fill-color", "#ff0000");
+});
+```
