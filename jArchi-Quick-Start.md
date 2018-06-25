@@ -8,6 +8,13 @@ This is a very brief introduction to jArchi to help you get going.
 4. The two tabs ("Scripts Manager" and "Scripts Console") may not be visible at first. You can either show the Scripts Manager tab from the "Tools" menu item or select "Reset Window Layout" from the "Window" menu.
 
 ## Install the example Scripts
-From the Scripts Manager click the "Restore Example Scripts" button. Example jArchi Scripts will be copied to the Scripts Manager in an "examples" folder.
+From the Scripts Manager click the "Restore Example Scripts" button. Example jArchi scripts will be copied to the Scripts Manager in an "examples" folder.
 
-jArchi Scripts have an *.ajs file extension.
+You can run each script by double-clicking it or clicking the "Run Script" button. Note that some scripts assume that you have an ArchiMate model selected in the Models Tree or a View.
+
+jArchi scripts have an *.ajs file extension.
+
+## Select your Script Editor
+As jArchi scripts are JavaScript you should set your preferred code editor in Archi's Preferences. This is found in the "Scripting" tab of Preferences. Set the path to your preferred editor. An example is "C:\Program Files\Microsoft VS Code\Code.exe". You can edit the script by pressing the "Edit" button.
+
+## Organise your Scripts
