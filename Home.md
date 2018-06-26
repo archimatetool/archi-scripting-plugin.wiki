@@ -1,5 +1,5 @@
-[[jArchi-Quick-Start]]
+[[Quick Start|jArchi-Quick-Start]]
 
-[[jArchi-API-Overview]]
+[[API Overview|jArchi-API-Overview]]
 
-[[jArchi-API-Documentation]]
+[[API Documentation|jArchi-API-Documentation]]
