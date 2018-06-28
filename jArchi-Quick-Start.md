@@ -26,9 +26,9 @@ Script output messages and error messages can be seen in the Scripts Console. Th
 ## The Current Model ("model")
 jArchi works on the "Current Model". This is the selected model in the Models Tree or a View. For example, the following snippet adds a new Business Actor to the currently selected model:
 
-`$(model).addElement("business-actor", "foo");`
+`model.addElement("business-actor", "foo");`
 
-You can reference the current model as either the global variable `$(model)` or `model`.
+You reference the current model as the `model` global variable.
 
 ## The Current Selection
 You can reference currently selected objects in the Models Tree or View by using the selection global variable, `$(selection)` or `selection`.
