@@ -1,6 +1,11 @@
 # jArchi Quick Start
 This is a very brief introduction to jArchi to help you get going.
 
+**AS THIS IS IN THE BETA STAGE, PLEASE DO NOT RUN JARCHI SCRIPTS ON MODELS WITHOUT A BACKUP!**
+
+**ONLY USE JARCHI ON TEST MODELS!**
+
+
 ## Install the jArchi plug-in
 1. Once you have downloaded the jArchi plug-in zip file, run Archi in administrator mode (On Windows, right-click the Archi program file or shortcut and select "Run as Administrator"). On Mac and Linux you may not need to do this if you have write access permission to Archi's installation.
 2. From Archi's Help menu select "Install Archi Plug-in" and, in the dialog, select the zip file and follow the instructions.
@@ -13,6 +18,8 @@ From the Scripts Manager click the "Restore Example Scripts" button. Example jAr
 You can run each script by double-clicking it or clicking the "Run Script" button. Note that some scripts assume that you have an ArchiMate model selected in the Models Tree or a View.
 
 jArchi scripts have an *.ajs file extension.
+
+A good start is to select a model in the Models Tree and run the "Anonymize" script. Take a look at the model's names, documentation and properties. Click "Undo" in Archi to undo this action.
 
 ## Select your Script Editor
 As jArchi scripts are JavaScript you should set your preferred code editor in Archi's Preferences. This is found in the "Scripting" tab of Preferences. Set the path to your preferred editor. An example is "C:\Program Files\Microsoft VS Code\Code.exe". You can edit the script by pressing the "Edit" button.
