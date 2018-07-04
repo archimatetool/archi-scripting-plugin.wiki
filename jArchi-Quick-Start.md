@@ -1,7 +1,7 @@
 # jArchi Quick Start
 This is a very brief introduction to jArchi to help you get going.
 
-**AS THIS IS IN THE BETA STAGE, PLEASE DO NOT RUN JARCHI SCRIPTS ON MODELS WITHOUT A BACKUP! ONLY USE JARCHI ON TEST MODELS!**
+**As this is in the beta stage, please do not run jArchi scripts on models without a backup! Please experiment on test models.**
 
 
 ## Install the jArchi plug-in
@@ -14,6 +14,8 @@ This is a very brief introduction to jArchi to help you get going.
 4. The two tabs ("Scripts Manager" and "Scripts Console") will not be visible at first. You can either show the Scripts Manager tab from the "Tools" menu item or select "Reset Window Layout" from the "Window" menu. We suggest the latter as the positioning of the Scripts Manager will default to a less than ideal position.
 
 ## Install the example Scripts
+Please note that the example scripts are only available in the download version.
+
 From the Scripts Manager click the "Restore Example Scripts" button. Example jArchi scripts will be copied to the Scripts Manager in an "examples" folder.
 
 You can run each script by double-clicking it or clicking the "Run Script" button. Note that some scripts assume that you have an ArchiMate model selected in the Models Tree or a View.
