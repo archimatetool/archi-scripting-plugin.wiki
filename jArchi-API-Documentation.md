@@ -32,6 +32,8 @@
     |                                    |                                 | [.font-style](#font-style) |
     |                                    |                                 | [.concept](#concept)     |
 
+* [Prompt, Alert and File Dialogs](#prompt-alert-and-file-dialogs)
+
 ---
 # jArchi Collection
 ## Selectors
@@ -422,4 +424,36 @@ Get/Set the ArchiMate concept related to a visual object (box or connection).
 object.concept // => given than object is a Diagram Model Object, return the related ArchiMate concept
 object.concept = someJArchiObject // => set the related ArchiMate concept using a jArchi Object
 object.concept = $('#someid') // => set the related ArchiMate concept using a jArchi Collection (first member will be used)
+````
+---
+# Prompt, Alert and File Dialogs
+
+## Alert
+````js
+window.alert("Hello World");
+````
+
+## Confirm
+````js
+var response = window.confirm("Are you sure?");
+````
+
+## Prompt
+````js
+var name = window.prompt("Please enter your name", "Default Name");
+````
+
+## Prompt to open a file
+````js
+var filePath = window.promptOpenFile({ title: "Open Model", filterExtensions: [ "*.archimate" ], "default.archimate" });
+````
+
+## Prompt to open a directory
+````js
+var dirPath = window.promptOpenDirectory({ title: "Open Folder", "/defaultPath" });
+````
+
+## Prompt to save a file
+````js
+var filePath = window.promptSaveFile({ title: "Save Model", filterExtensions: [ "*.archimate" ], "default.archimate" });
 ````
