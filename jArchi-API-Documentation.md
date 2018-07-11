@@ -34,6 +34,8 @@
 
 * [Prompt, Alert and File Dialogs](#prompt-alert-and-file-dialogs)
 
+* [Crating and deleting model concepts](#creating-and-deleting-model-concepts)
+
 ---
 # jArchi Collection
 ## Selectors
@@ -456,4 +458,25 @@ var dirPath = window.promptOpenDirectory({ title: "Open Folder", "/defaultPath" 
 ## Prompt to save a file
 ````js
 var filePath = window.promptSaveFile({ title: "Save Model", filterExtensions: [ "*.archimate" ], "default.archimate" });
+````
+
+# Creating and deleting model concepts
+
+## Creating elements and junctions
+````js
+var actor = model.addElement("business-actor", "Oscar");
+var junction = model.addElement("junction", "");
+````
+
+## Creating relationships
+````js
+var actor = model.addElement("business-actor", "Oscar");
+var role = model.addElement("business-role", "Cat");
+var relationship = model.addRelationship("assignment-relationship", "Assigned to", actor, role);
+````
+
+## Deleting concepts
+````js
+actor.delete();
+relationship.delete();
 ````
