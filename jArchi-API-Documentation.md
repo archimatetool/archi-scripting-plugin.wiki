@@ -34,7 +34,7 @@
 
 * [Prompt, Alert and File Dialogs](#prompt-alert-and-file-dialogs)
 
-* [Crating and deleting model concepts](#creating-and-deleting-model-concepts)
+* [Creating and deleting model concepts](#creating-and-deleting-model-concepts)
 
 ---
 # jArchi Collection
