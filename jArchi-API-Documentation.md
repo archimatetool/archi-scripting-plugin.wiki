@@ -420,12 +420,12 @@ Get/set the font name.
 #### .font-style
 Get/set the font style (normal, bold, italic, bolditalic).
 
-#### .concept
+#### .archimateConcept
 Get/Set the ArchiMate concept related to a visual object (box or connection).
 ````js
-object.concept // => given than object is a Diagram Model Object, return the related ArchiMate concept
-object.concept = someJArchiObject // => set the related ArchiMate concept using a jArchi Object
-object.concept = $('#someid') // => set the related ArchiMate concept using a jArchi Collection (first member will be used)
+object.archimateConcept // => given than object is a Diagram Model Object, return the related ArchiMate concept
+object.archimateConcept = someJArchiObject // => set the related ArchiMate concept using a jArchi Object
+object.archimateConcept = $('#someid') // => set the related ArchiMate concept using a jArchi Collection (first member will be used)
 ````
 ---
 # Prompt, Alert and File Dialogs
