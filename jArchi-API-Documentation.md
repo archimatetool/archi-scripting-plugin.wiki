@@ -397,35 +397,34 @@ object.target = $('#someid') // => set the target using a jArchi Collection (fir
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
 
 #### .bounds
-Get the bounds of a visual object (box or connection). This attribute is writable for boxes.
+Get/set the bounds of a visual object (box). Setting width and height to -1 sets default width and height.
 
-#### .fill-color
-Get/set the fill color. Does nothing on connections
+#### .fillColor
+Get/set the fill color. Does nothing on connections. Setting to null sets as user's default color.
 
-#### .font-color
+#### .fontColor
 Get/set the font color.
 
-#### .line-color
-Get/set the line color of a visual object (box or connection).
+#### .lineColor
+Get/set the line color of a visual object (box or connection). If preference for line color derived from fill color is set, has no effect.
 
-#### .line-width
-Get/set the connection line width.
+#### .lineWidth
+Get/set the connection line width. Has no effect on objects (boxes).
 
-#### .font-size
-Get/set the font size.
+#### .fontSize
+Get/set the font size (height);
 
-#### .font-name
+#### .fontName
 Get/set the font name.
 
-#### .font-style
+#### .fontStyle
 Get/set the font style (normal, bold, italic, bolditalic).
 
-#### .archimateConcept
-Get/Set the ArchiMate concept related to a visual object (box or connection).
+#### .concept
+Get the ArchiMate concept related to a visual object (box or connection).
 ````js
-object.archimateConcept // => given than object is a Diagram Model Object, return the related ArchiMate concept
-object.archimateConcept = someJArchiObject // => set the related ArchiMate concept using a jArchi Object
-object.archimateConcept = $('#someid') // => set the related ArchiMate concept using a jArchi Collection (first member will be used)
+object.concept // => given that object is a Diagram Model Object, return the related ArchiMate concept
+connection.concept // => given that connection is a Diagram Model Connection, return the related ArchiMate concept
 ````
 ---
 # Prompt, Alert and File Dialogs
