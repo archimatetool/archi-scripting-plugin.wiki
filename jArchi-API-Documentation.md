@@ -30,7 +30,7 @@
     | [.removeProp()](#removeprop-1)     |                                 | [.font-size](#font-size)   |
     |                                    |                                 | [.font-name](#font-name)   |
     |                                    |                                 | [.font-style](#font-style) |
-    |                                    |                                 | [.concept](#concept)     |
+    |                                    |                                 | [.archimateConcept](#archimateconcept)     |
 
 * [Prompt, Alert and File Dialogs](#prompt-alert-and-file-dialogs)
 
@@ -78,7 +78,7 @@ $("business-object") // => collection containing all Business Objects
 | ----------- | ------------------------------ | -------- | --------------------------- | ------------------------ | ------------------------ |
 | stakeholder | work-package                   | location | composition-relationship    | diagram-model-note       | archimate-diagram-model |
 | driver      | deliverable                    | grouping | aggregation-relationship    | diagram-model-group      | sketch-model             |
-| assessment  | implementation-even            |          | assignment-relationship     | diagram-model-connection | canvas-model             |
+| assessment  | implementation-even            | junction | assignment-relationship     | diagram-model-connection | canvas-model             |
 | goal        | plateau                        |          | realization-relationship    | diagram-model-image      |                          |
 | outcome     | gap                            |          | serving-relationship        | diagram-model-reference  |                          |
 | principle   |                                |          | access-relationship         | sketch-model-sticky      |                          |
@@ -87,7 +87,7 @@ $("business-object") // => collection containing all Business Objects
 | meaning     |                                |          | flow-relationship           | canvas-model-sticky      |                          |
 | value       |                                |          | specialization-relationship | canvas-model-image       |                          |
 |             |                                |          | association-relationship    |                          |                          |
-|             |                                |          | junction                    |                          |                          |
+
 
 #### ID Selector ("#_id_")
 Select a single element with the given id.
