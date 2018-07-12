@@ -23,13 +23,13 @@
     | All Objects                        | Relationships &<br> Connections | Visual Objects           |
     | ---------------------------------- | ------------------------------- | ------------------------ |
     | [.id](#id)                         | [.source](#source)              | [.bounds](#bounds)       |
-    | [.type](#type)                     | [.target](#target)              | [.fillColor](#fillColor) |
-    | [.name](#name)                     |                                 | [.fontColor](#fontColor) |
-    | [.documentation](#documentation)   |                                 | [.lineColor](#lineColor) |
-    | [.prop()](#prop-1)                 |                                 | [.lineWidth](#lineWidth) |
-    | [.removeProp()](#removeprop-1)     |                                 | [.fontSize](#fontSize)   |
-    |                                    |                                 | [.fontName](#fontName)   |
-    |                                    |                                 | [.fontStyle](#fontStyle) |
+    | [.type](#type)                     | [.target](#target)              | [.fillColor](#fillcolor) |
+    | [.name](#name)                     |                                 | [.fontColor](#fontcolor) |
+    | [.documentation](#documentation)   |                                 | [.lineColor](#linecolor) |
+    | [.prop()](#prop-1)                 |                                 | [.lineWidth](#linewidth) |
+    | [.removeProp()](#removeprop-1)     |                                 | [.fontSize](#fontsize)   |
+    |                                    |                                 | [.fontName](#fontname)   |
+    |                                    |                                 | [.fontStyle](#fontstyle) |
     |                                    |                                 | [.concept](#concept)     |
 
 * [Prompt, Alert and File Dialogs](#prompt-alert-and-file-dialogs)
