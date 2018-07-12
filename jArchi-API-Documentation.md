@@ -23,14 +23,14 @@
     | All Objects                        | Relationships &<br> Connections | Visual Objects           |
     | ---------------------------------- | ------------------------------- | ------------------------ |
     | [.id](#id)                         | [.source](#source)              | [.bounds](#bounds)       |
-    | [.type](#type)                     | [.target](#target)              | [.fill-color](#fill-color) |
-    | [.name](#name)                     |                                 | [.font-color](#font-color) |
-    | [.documentation](#documentation)   |                                 | [.line-color](#line-color) |
-    | [.prop()](#prop-1)                 |                                 | [.line-width](#line-width) |
-    | [.removeProp()](#removeprop-1)     |                                 | [.font-size](#font-size)   |
-    |                                    |                                 | [.font-name](#font-name)   |
-    |                                    |                                 | [.font-style](#font-style) |
-    |                                    |                                 | [.archimateConcept](#archimateconcept)     |
+    | [.type](#type)                     | [.target](#target)              | [.fillColor](#fillColor) |
+    | [.name](#name)                     |                                 | [.fontColor](#fontColor) |
+    | [.documentation](#documentation)   |                                 | [.lineColor](#lineColor) |
+    | [.prop()](#prop-1)                 |                                 | [.lineWidth](#lineWidth) |
+    | [.removeProp()](#removeprop-1)     |                                 | [.fontSize](#fontSize)   |
+    |                                    |                                 | [.fontName](#fontName)   |
+    |                                    |                                 | [.fontStyle](#fontStyle) |
+    |                                    |                                 | [.concept](#concept)     |
 
 * [Prompt, Alert and File Dialogs](#prompt-alert-and-file-dialogs)
 
