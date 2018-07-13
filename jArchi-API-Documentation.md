@@ -496,7 +496,8 @@ There is no support for relative locations, so the following format is used:
 ````js
 load(__DIR__ + "path/file.js")
 ````
-
+```
 __DIR__ contains the absolute path of the directory containing the current script.
 __FILE__ contains the absolute path of current script.
 __LINE__ contains the line number in which __LINE__ is used.
+```
