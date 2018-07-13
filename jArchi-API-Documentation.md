@@ -36,6 +36,8 @@
 
 * [Creating and deleting model concepts](#creating-and-deleting-model-concepts)
 
+* [Including other script files](#including-other-script-files)
+
 ---
 # jArchi Collection
 ## Selectors
@@ -479,3 +481,22 @@ var relationship = model.addRelationship("assignment-relationship", "Assigned to
 actor.delete();
 relationship.delete();
 ````
+
+# Including other script files
+
+You can include other Archi script or JavaScript files:
+
+````js
+load(absolute_path)
+load(url)
+````
+
+There is no built-in relative load, __DIR__ can be used:
+
+````js
+load(__DIR__ + "path/file.js")
+load(url)
+
+__DIR__ contains the absolute path of the directory containing the current script.
+__FILE__ contains the absolute path of current script.
+__LINE__ contains the line number in which __LINE__ is used.
