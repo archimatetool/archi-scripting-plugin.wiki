@@ -6,7 +6,7 @@ This is a very brief introduction to jArchi to help you get going.
 
 ## Install the jArchi plug-in
 
-**Note - the jArchi beta binary distribution is only available for Archi friends and contributors. Please read this [blog post](https://blog.archimatetool.com/2018/07/02/jarchi/).**
+**Note - the jArchi beta binary distribution is only available for Archi donators and contributors. Please read this [blog post](https://blog.archimatetool.com/2018/07/02/jarchi/).**
 
 1. Once you have downloaded the jArchi plug-in zip file, run Archi in administrator mode (On Windows, right-click the Archi program file or shortcut and select "Run as Administrator"). On Mac and Linux you may not need to do this if you have write access permission to Archi's installation.
 2. From Archi's Help menu select "Install Archi Plug-in" and, in the dialog, select the zip file and follow the instructions.
@@ -49,6 +49,6 @@ For example, if you select some elements in the Models Tree and run the followin
 $(selection).each(function(element) {
     element.type = "business-role";
     element.name += " (changed)";
-    element.objectRefs().attr("fill-color", "#ff0000");
+    element.objectRefs().attr("fillColor", "#ff0000");
 });
 ```
