@@ -18,7 +18,9 @@ Please note that the example scripts are only available in the download version.
 
 From the Scripts Manager click the "Restore Example Scripts" button. Example jArchi scripts will be copied to the Scripts Manager in an "examples" folder.
 
-You can run each script by double-clicking it or clicking the "Run Script" button. Note that some scripts assume that you have an ArchiMate model selected in the Models Tree or a View.
+You can run each script by double-clicking it or clicking the "Run Script" button.
+
+_Note that some scripts assume that you have an ArchiMate model selected in the Models Tree or a View._
 
 jArchi scripts have an *.ajs file extension.
 
