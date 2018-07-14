@@ -34,7 +34,7 @@
 
 * [Prompt, Alert and File Dialogs](#prompt-alert-and-file-dialogs)
 
-* [Creating and deleting model components](#creating-and-deleting-model-components)
+* [Creating and deleting components](#creating-and-deleting-components)
 
 * [Including other script files](#including-other-script-files)
 
@@ -461,7 +461,7 @@ var dirPath = window.promptOpenDirectory({ title: "Open Folder", "/defaultPath" 
 var filePath = window.promptSaveFile({ title: "Save Model", filterExtensions: [ "*.archimate" ], "default.archimate" });
 ````
 
-# Creating and deleting model components
+# Creating and deleting components
 
 ## Creating elements and junctions
 ````js
