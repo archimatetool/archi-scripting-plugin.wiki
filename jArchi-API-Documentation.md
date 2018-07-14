@@ -34,7 +34,7 @@
 
 * [Prompt, Alert and File Dialogs](#prompt-alert-and-file-dialogs)
 
-* [Creating and deleting model concepts](#creating-and-deleting-model-concepts)
+* [Creating and deleting model components](#creating-and-deleting-model-components)
 
 * [Including other script files](#including-other-script-files)
 
@@ -461,7 +461,7 @@ var dirPath = window.promptOpenDirectory({ title: "Open Folder", "/defaultPath" 
 var filePath = window.promptSaveFile({ title: "Save Model", filterExtensions: [ "*.archimate" ], "default.archimate" });
 ````
 
-# Creating and deleting model concepts
+# Creating and deleting model components
 
 ## Creating elements and junctions
 ````js
@@ -476,11 +476,20 @@ var role = model.addElement("business-role", "Cat");
 var relationship = model.addRelationship("assignment-relationship", "Assigned to", actor, role);
 ````
 
-## Deleting concepts
+## Deleting components
+
+Elements, Relationships, Folders, and Views and their child diagram objects and connections can be deleted:
+
 ````js
-actor.delete();
+element.delete();
 relationship.delete();
+folder.delete();
+view.delete();
+diagramElement.delete();
+diagramConnection.delete();
 ````
+
+
 
 # Including other script files
 
