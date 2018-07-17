@@ -125,8 +125,10 @@ _Getting the list of Application Service needed by a Business Process which is s
 var bp = $(selection).filter('business-process').first(); 
 console.log('Here is the list of services supporting ', bp.name);
 
-$(bp).rels('in', 'serving-relationship').source('application-service').each(function(r) {
-  console.log(' - ', r.name);
+$(bp).inRels('serving-relationship').each(function(r) {
+    if(r.source.type === "ApplicationService") {
+        console.log(' - ', r.name);
+    }
 });
 ````
 
