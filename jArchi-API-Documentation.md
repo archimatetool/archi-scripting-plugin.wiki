@@ -399,6 +399,7 @@ Note - setting the target of a relationship currently only works if the relation
 
 ### Visual Objects
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
+>Colors are coded as hex triplet (red, green, blue) with a leading hash. For example red is coded as "#ff0000".
 
 #### .bounds
 Get/set the bounds of a visual object (box). Setting width and height to -1 sets default width and height.
