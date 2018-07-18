@@ -386,6 +386,7 @@ object.source // => return the concept which is the source of the relationship
 object.source = someJArchiObject // => set the source using a jArchi Object
 object.source = $('#someid') // => set the source using a jArchi Collection (first member will be used)
 ````
+Note - setting the source of a relationship currently only works if the relationship is not present on a view, otherwise an exception is thrown. A future update will allow this.
 
 #### .target
 Get/set the target of an ArchiMate Relationship.
@@ -394,6 +395,7 @@ object.target // => return the concept which is the target of the relationship
 object.target = someJArchiObject // => set the target using a jArchi Object
 object.target = $('#someid') // => set the target using a jArchi Collection (first member will be used)
 ````
+Note - setting the source of a relationship currently only works if the relationship is not present on a view, otherwise an exception is thrown. A future update will allow this.
 
 ### Visual Objects
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
