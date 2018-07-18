@@ -335,7 +335,7 @@ object.id // => AttributeValue
 ````
 
 #### .type
-Get object's type (internal EMF class name). This attribute is writable for ArchiMate concepts: changing its value will replace the concept itself and update all references (relationships will be changed to Association if they are no more allowed).
+Get object's type (internal EMF class name). This attribute is writable for ArchiMate concepts: changing its value will replace the concept itself and update all references. If setting the concept type would result in an illegal relationship, an exception is thrown.
 ````js
 object.type // => Object's type
 object.type = 'business-process' // => change the nature of the ArchiMate concept to 'Business Process'
