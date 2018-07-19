@@ -1,3 +1,5 @@
+# THIS PAGE IS MARKED AS DEPRECATED AS CONTENT HAS BEEN MOVED TO OTHER PAGES
+
 >jArchi is the API used inside the Archi script plugin to access and manipulate ArchiMate models. See [[this page|jArchi-API-Overview]] for an overview.
 >Some script snippets assume that you run them on [Archisurance.archimate](https://raw.githubusercontent.com/archimatetool/ArchiModels/a9ea4bdf8b7f2fd853fc63f66a045eddaf0fc9b3/Archisurance/Archisurance.archimate).
 >In this documentation, "object" is used for any type  of information (ArchiMate concept or view, but also Canvas, Folders...).
