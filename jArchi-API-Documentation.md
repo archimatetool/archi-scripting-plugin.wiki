@@ -431,7 +431,8 @@ Get the ArchiMate concept related to a visual object (box or connection).
 object.concept // => given that object is a Diagram Model Object, return the related ArchiMate concept
 connection.concept // => given that connection is a Diagram Model Connection, return the related ArchiMate concept
 ````
----
+
+
 # Prompt, Alert and File Dialogs
 
 ## Alert
