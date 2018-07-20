@@ -18,6 +18,8 @@ Please note that the example scripts are only available in the download version.
 
 From the Scripts Manager click the "Restore Example Scripts" button. Example jArchi scripts will be copied to the Scripts Manager in an "examples" folder.
 
+![restore_examples](https://user-images.githubusercontent.com/600504/42989706-8ed55c80-8bf8-11e8-9bc5-ff91e1665851.png)
+
 You can run each script by double-clicking it or clicking the "Run Script" button.
 
 _Note that some scripts assume that you have an ArchiMate model selected in the Models Tree or a View._
