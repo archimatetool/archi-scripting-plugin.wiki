@@ -173,6 +173,13 @@ Open the model in the UI (Models Tree).
 model.openInUI();
 ```
 
+#### .save()
+Save the model to file.
+```js
+model.save(); // If the model has previously been saved with a path and file name, save the model
+model.save("path/test.archimate"); // Save the model to the given path and file name
+```
+
 ### Relationships & Connections
 >Attributes and methods described in this section are available only on ArchiMate Relationships and Diagram Connections
 
