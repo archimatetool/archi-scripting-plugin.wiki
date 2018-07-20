@@ -10,7 +10,7 @@
     | - | - | - | - |
     | [.id](#id)                       | [.copy()](#copy)                   | .inRels      | [.source](#source) |
     | [.type](#type)                   | [.createElement()](#createelement) | .outRels     | [.target](#target) |
-    | [.name](#name)                   | .createRelationship()              | .objectRefs  |                    |
+    | [.name](#name)                   | [.createRelationship()](#createrelationship)| .objectRefs  |           |
     | [.documentation](#documentation) | .purpose                           | .viewRefs    |                    |
     | [.prop()](#prop)                 | .openInUI()                        |              |                    |
     | [.removeProp()](#removeprop)     | .save()                            |              |                    |
@@ -136,6 +136,28 @@ var actor = model.addElement("business-actor", "Oscar");
 var role = model.addElement("business-role", "Cat");
 var node = model.addElement("node", "Node");
 var junction = model.addElement("junction", "");
+````
+
+#### .createRelationship()
+
+Create and add a new relationship to its default folder in the model:
+
+````js
+model.addRelationship(relationship-type, name, source, target);
+````
+
+Create and add a new relationshipto a given folder in the model:
+
+````js
+model.addRelationship(relationship-type, name, source, target, folder);
+````
+
+Use the kebab-case type of the relationship and provide a name (can be "") and the source and target components. Example:
+
+````js
+var actor = model.addElement("business-actor", "Oscar");
+var role = model.addElement("business-role", "Cat");
+var relationship = model.addRelationship("assignment-relationship", "Assigned to", actor, role);
 ````
 
 ### Relationships & Connections
