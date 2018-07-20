@@ -3,18 +3,17 @@
 
 
 ## Table of contents
-* [jArchi Collection](#jarchi-collection)
-  * [Selectors](#selectors)
-  * [Methods](#methods)
+* [Selectors](#selectors)
+* [Methods](#methods)
 
-    |  Traversing                 | Navigation                   | Filtering            | Attributes &<br> Properties | Model      | Utils                |
-    | --------------------------- | ---------------------------- | -------------------- | ---------------------------- | - | ---------------------- |
-    | [.find()](#find)            | [.rels()](#rels)             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
-    | [.children()](#children)    | [.inRels()](#inrels)         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
-    | [.parent()](#parent)        | [.outRels()](#outrels)       | [.has()](#has)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
-    | [.parents()](#parents)      | [.ends()](#ends)             | [.add()](#add)       |                              |   | [.get()](#get)         |
-    | [.viewRefs()](#viewrefs)    | [.sourceEnds()](#sourceends) |                      |                              |   | [.size()](#size)       |
-    | [.objectRefs()](#objectrefs)| [.targetEnds()](#targetends) |                      |                              |   | [.is()](#is)           |
+|  Traversing                 | Navigation                   | Filtering            | Attributes &<br> Properties | Model      | Utils                |
+| --------------------------- | ---------------------------- | -------------------- | ---------------------------- | - | ---------------------- |
+| [.find()](#find)            | [.rels()](#rels)             | [.filter()](#filter) | [.attr()](#attr)             |   | [.each()](#each)       |
+| [.children()](#children)    | [.inRels()](#inrels)         | [.not()](#not)       | [.prop()](#prop)             |   | [.clone()](#clone)     |
+| [.parent()](#parent)        | [.outRels()](#outrels)       | [.has()](#has)       | [.removeProp()](#removeprop) |   | [.first()](#first)     |
+| [.parents()](#parents)      | [.ends()](#ends)             | [.add()](#add)       |                              |   | [.get()](#get)         |
+| [.viewRefs()](#viewrefs)    | [.sourceEnds()](#sourceends) |                      |                              |   | [.size()](#size)       |
+| [.objectRefs()](#objectrefs)| [.targetEnds()](#targetends) |                      |                              |   | [.is()](#is)           |
 
 ---
 # jArchi Collection
