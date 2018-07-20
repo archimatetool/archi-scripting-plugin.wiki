@@ -6,29 +6,29 @@
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
 
-    | All Objects                        | Relationships &<br> Connections | Concepts          |
-    | ---------------------------------- | ------------------------------- | ----------------- |
-    | [.id](#id)                         | [.source](#source)              |                   |
-    | [.type](#type)                     | [.target](#target)              |                   |
-    | [.name](#name)                     |                                 |                   |
-    | [.documentation](#documentation)   |                                 |                   |
-    | [.prop()](#prop-1)                 |                                 |                   |
-    | [.removeProp()](#removeprop-1)     |                                 |                   |
-    | .delete()                          |                                 |                   |
-    | [.model](#model)                   |                                 |                   |
-    |                                    |                                 |                   |
+    | All Objects | Relationships &<br> Connections  |Concepts |
+    | - | - | - |
+    | [.id](#id)                       | [.source](#source) | |
+    | [.type](#type)                   | [.target](#target) | |
+    | [.name](#name)                   | | |
+    | [.documentation](#documentation) | | |
+    | [.prop()](#prop-1)               | | |
+    | [.removeProp()](#removeprop-1)   | | |
+    | .delete()                        | | |
+    | [.model](#model)                 | | |
+    |                                  | | |
 
-    | Views                  | Folders            | Visual Objects           |
-    | ---------------------- | ------------------ | ------------------------ |
-    |                        |                    | [.bounds](#bounds)       |
-    |                        |                    | [.fillColor](#fillcolor) |
-    |                        |                    | [.fontColor](#fontcolor) |
-    |                        |                    | [.lineColor](#linecolor) |
-    |                        |                    | [.lineWidth](#linewidth) |
-    |                        |                    | [.fontSize](#fontsize)   |
-    |                        |                    | [.fontName](#fontname)   |
-    |                        |                    | [.fontStyle](#fontstyle) |
-    |                        |                    | [.concept](#concept)     |
+    | Views | Folders | Visual Objects|
+    | - | - | - |
+    | | | [.bounds](#bounds)       |
+    | | | [.fillColor](#fillcolor) |
+    | | | [.fontColor](#fontcolor) |
+    | | | [.lineColor](#linecolor) |
+    | | | [.lineWidth](#linewidth) |
+    | | | [.fontSize](#fontsize)   |
+    | | | [.fontName](#fontname)   |
+    | | | [.fontStyle](#fontstyle) |
+    | | | [.concept](#concept)     |
 
 
 ---
