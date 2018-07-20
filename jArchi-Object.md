@@ -11,10 +11,10 @@
     | [.id](#id)                       | [.copy()](#copy)                   | .inRels      | [.source](#source) |
     | [.type](#type)                   | [.createElement()](#createelement) | .outRels     | [.target](#target) |
     | [.name](#name)                   | [.createRelationship()](#createrelationship)| .objectRefs  |           |
-    | [.documentation](#documentation) | .purpose                           | .viewRefs    |                    |
-    | [.prop()](#prop)                 | .openInUI()                        |              |                    |
-    | [.removeProp()](#removeprop)     | .save()                            |              |                    |
-    | [.delete()](#delete)             | .setAsCurrent()                    |              |                    |
+    | [.documentation](#documentation) | [.purpose](#purpose)               | .viewRefs    |                    |
+    | [.prop()](#prop)                 | [.openInUI()](#openinui)           |              |                    |
+    | [.removeProp()](#removeprop)     | [.save()](#save)                   |              |                    |
+    | [.delete()](#delete)             | [.setAsCurrent()](#setascurrent)   |              |                    |
     | [.model](#model)                 |                                    |              |                    |
     |                                  |                                    |              |                    |
 
@@ -159,6 +159,19 @@ var actor = model.addElement("business-actor", "Oscar");
 var role = model.addElement("business-role", "Cat");
 var relationship = model.addRelationship("assignment-relationship", "Assigned to", actor, role);
 ````
+
+#### .purpose
+Get/set model's purpose (documentation).
+```js
+var purpose = object.purpose;
+object.purpose= 'New purpose content';
+```
+
+#### .openInUI()
+Open the model in the UI (Models Tree).
+```js
+model.openInUI();
+```
 
 ### Relationships & Connections
 >Attributes and methods described in this section are available only on ArchiMate Relationships and Diagram Connections
