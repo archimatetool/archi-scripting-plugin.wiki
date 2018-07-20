@@ -6,19 +6,19 @@
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
 
-    | All Objects | Models | Concepts | Relationships &<br> Connections |
+    | All Objects | Model | Concept | Relationship &<br> Connection |
     | - | - | - | - |
     | [.id](#id)                       | copy()               | inRels()     | [.source](#source) |
     | [.type](#type)                   | createElement()      | outRels()    | [.target](#target) |
     | [.name](#name)                   | createRelationship() | objectRefs() |                    |
-    | [.documentation](#documentation) | find()               | viewRefs()   |                    |
-    | [.prop()](#prop-1)               | .purpose             |              |                    |
-    | [.removeProp()](#removeprop-1)   | openInUI()           |              |                    |
-    | .delete()                        | save()               |              |                    |
-    | .model                           | setAsCurrent()       |              |                    |
+    | [.documentation](#documentation) | .purpose             | viewRefs()   |                    |
+    | [.prop()](#prop-1)               | openInUI()           |              |                    |
+    | [.removeProp()](#removeprop-1)   | save()               |              |                    |
+    | [.delete()](#delete)             | setAsCurrent()       |              |                    |
+    | [.model](#model)                 |                      |              |                    |
     |                                  |                      |              |                    |
 
-    | Views | Folders | Visual Objects|
+    | View | Folder | Visual Objects|
     | - | - | - |
     | objectRefs() | add()          | [.bounds](#bounds)       |
     | viewRefs()   | createFolder() | [.fillColor](#fillcolor) |
@@ -43,36 +43,36 @@
 
 #### .id
 Get object's id. This attribute is read-only.
-````js
+```js
 object.id // => AttributeValue
-````
+```
 
 #### .type
-Get object's type (internal EMF class name). This attribute is writable for ArchiMate concepts: changing its value will replace the concept itself and update all references. If setting the concept type would result in an illegal relationship, an exception is thrown.
-````js
+Get object's type (internal EMF class name). This attribute is writeable for ArchiMate concepts: changing its value will replace the concept itself and update all references. If setting the concept type would result in an illegal relationship, an exception is thrown.
+```js
 object.type // => Object's type
 object.type = 'business-process' // => change the nature of the ArchiMate concept to 'Business Process'
-````
+```
 
 #### .name
 Get/set object's name.
-````js
+```js
 object.name // => AttributeValue
 object.name = 'New name'
-````
+```
 
 #### .documentation
 Get/set object's documentation.
-````js
+```js
 object.documentation // => AttributeValue
 object.documentation = 'New documentation content'
-````
+```
 
 #### .prop()
 If no arguments are provided, return the list of properties' key for the object.
 Return a property value from the object when just property is supplied. If multiple properties exist with the same key, then return only the first one (duplicate=false, which is the default) or an array with all values (duplicate=true)
 Sets a property on the object when property and value are supplied. Property is updated if it already exists (duplicate=false, which is the default) or added anyway (duplicate=true).
-````js
+```js
 object.prop() //=> properties' key for the first object
 object.prop(propName) // => property value (first one if multiple entries)
 object.prop(propName, false) // => property value (first one if multiple entries)
@@ -80,35 +80,44 @@ object.prop(propName, true) // => property value (array if multiple entries)
 object.prop(propName, propValue) // => updated object with property added (if it did not exist) or updated (if it existed)
 object.prop(propName, propValue, false) // => updated object with property added (if it not existed) or updated (if it existed)
 object.prop(propName, propValue, true) // => updated object with property added (even if it existed)
-````
+```
 
 #### .removeProp()
 Removes property from an objects.
-````js
+```js
 object.removeProp(propName) // => all instances of propName are removed
 object.removeProp(propName, propValue) // => properties are removed if value matches propValue
-````
+```
+
+#### .delete()
+Deletes an object.
+```js
+customer.delete() // => A Business Actor with variable name, `customer`, is removed from the model
+folder.delete() // => A folder, with variable name, `folder`, is removed from the model, as well as its contents
+```
+Note - a model cannot be deleted in this way.
+See also 
+
 
 ### Relationships & Connections
 >Attributes and methods described in this section are available only on ArchiMate Relationships and Diagram Connections
 
 #### .source
 Get/set the source of an ArchiMate Relationship.
-````js
+```js
 object.source // => return the concept which is the source of the relationship
 object.source = someJArchiObject // => set the source using a jArchi Object
 object.source = $('#someid') // => set the source using a jArchi Collection (first member will be used)
-````
-Note - setting the source of a relationship currently only works if the relationship is not present on a view, otherwise an exception is thrown. A future update will allow this.
+```
 
 #### .target
 Get/set the target of an ArchiMate Relationship.
-````js
+```js
 object.target // => return the concept which is the target of the relationship
 object.target = someJArchiObject // => set the target using a jArchi Object
 object.target = $('#someid') // => set the target using a jArchi Collection (first member will be used)
-````
-Note - setting the target of a relationship currently only works if the relationship is not present on a view, otherwise an exception is thrown. A future update will allow this.
+```
+
 
 ### Visual Objects
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
@@ -140,7 +149,7 @@ Get/set the font style (normal, bold, italic, bolditalic).
 
 #### .concept
 Get the ArchiMate concept related to a visual object (box or connection).
-````js
+```js
 object.concept // => given that object is a Diagram Model Object, return the related ArchiMate concept
 connection.concept // => given that connection is a Diagram Model Connection, return the related ArchiMate concept
-````
+```
