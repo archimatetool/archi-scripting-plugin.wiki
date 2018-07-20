@@ -1,37 +1,30 @@
->Some script snippets assume that you run them on [Archisurance.archimate](https://raw.githubusercontent.com/archimatetool/ArchiModels/a9ea4bdf8b7f2fd853fc63f66a045eddaf0fc9b3/Archisurance/Archisurance.archimate).
->In this documentation, "object" is used for any type  of information (ArchiMate concept or view, but also Canvas, Folders...).
-
-
 ## Table of contents
-* [jArchi Object](#jarchi-object)
-  * [Methods](#methods-1)
+| All Objects | Model | Concepts | Relationships &<br> Connections |
+| - | - | - | - |
+| [.id](#id)                       | [.copy()](#copy)                     | .inRels      | [.source](#source) |
+| [.type](#type)                   | [.createElement()](#createelement)   | .outRels     | [.target](#target) |
+| [.name](#name)                   | [.createRelationship()](#createrelationship)  | .objectRefs  |           |
+| [.documentation](#documentation) | [.purpose](#purpose)                 | .viewRefs    |                    |
+| [.prop()](#prop)                 | [.openInUI()](#openinui)             |              |                    |
+| [.removeProp()](#removeprop)     | [.save()](#save)                     |              |                    |
+| [.delete()](#delete)             | [.setAsCurrent()](#setascurrent)     |              |                    |
+| [.model](#model)                 |                                      |              |                    |
+|                                  |                                      |              |                    |
 
-    | All Objects | Model | Concepts | Relationships &<br> Connections |
-    | - | - | - | - |
-    | [.id](#id)                       | [.copy()](#copy)                   | .inRels      | [.source](#source) |
-    | [.type](#type)                   | [.createElement()](#createelement) | .outRels     | [.target](#target) |
-    | [.name](#name)                   | [.createRelationship()](#createrelationship)| .objectRefs  |           |
-    | [.documentation](#documentation) | [.purpose](#purpose)               | .viewRefs    |                    |
-    | [.prop()](#prop)                 | [.openInUI()](#openinui)           |              |                    |
-    | [.removeProp()](#removeprop)     | [.save()](#save)                   |              |                    |
-    | [.delete()](#delete)             | [.setAsCurrent()](#setascurrent)   |              |                    |
-    | [.model](#model)                 |                                    |              |                    |
-    |                                  |                                    |              |                    |
-
-    | View | Folder | Visual Objects|
-    | - | - | - |
-    | objectRefs() | add()          | [.bounds](#bounds)             |
-    | viewRefs()   | createFolder() | [.fillColor](#fillcolor)       |
-    |              |                | [.fontColor](#fontcolor)       |
-    |              |                | [.lineColor](#linecolor)       |
-    |              |                | [.lineWidth](#linewidth)       |
-    |              |                | [.fontSize](#fontsize)         |
-    |              |                | [.fontName](#fontname)         |
-    |              |                | [.fontStyle](#fontstyle)       |
-    |              |                | [.concept](#concept)           |
-    |              |                | [.view](#view)                 |
-    |              |                | [.inRels](#inrels)             |
-    |              |                | [.outRels](#outrels)           |
+| View | Folder | Visual Objects|
+| - | - | - |
+| objectRefs() | add()          | [.bounds](#bounds)             |
+| viewRefs()   | createFolder() | [.fillColor](#fillcolor)       |
+|              |                | [.fontColor](#fontcolor)       |
+|              |                | [.lineColor](#linecolor)       |
+|              |                | [.lineWidth](#linewidth)       |
+|              |                | [.fontSize](#fontsize)         |
+|              |                | [.fontName](#fontname)         |
+|              |                | [.fontStyle](#fontstyle)       |
+|              |                | [.concept](#concept)           |
+|              |                | [.view](#view)                 |
+|              |                | [.inRels](#inrels)             |
+|              |                | [.outRels](#outrels)           |
 
 
 
