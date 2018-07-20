@@ -18,17 +18,17 @@
     | [.model](#model)                   |                                 |                   |
     |                                    |                                 |                   |
 
-    | Views                  | Views | Visual Objects           |
-    | ---------------------- | ----- | ------------------------ |
-    |                        |       | [.bounds](#bounds)       |
-    |                        |       | [.fillColor](#fillcolor) |
-    |                        |       | [.fontColor](#fontcolor) |
-    |                        |       | [.lineColor](#linecolor) |
-    |                        |       | [.lineWidth](#linewidth) |
-    |                        |       | [.fontSize](#fontsize)   |
-    |                        |       | [.fontName](#fontname)   |
-    |                        |       | [.fontStyle](#fontstyle) |
-    |                        |       | [.concept](#concept)     |
+    | Views                  | Folders            | Visual Objects           |
+    | ---------------------- | ------------------ | ------------------------ |
+    |                        |                    | [.bounds](#bounds)       |
+    |                        |                    | [.fillColor](#fillcolor) |
+    |                        |                    | [.fontColor](#fontcolor) |
+    |                        |                    | [.lineColor](#linecolor) |
+    |                        |                    | [.lineWidth](#linewidth) |
+    |                        |                    | [.fontSize](#fontsize)   |
+    |                        |                    | [.fontName](#fontname)   |
+    |                        |                    | [.fontStyle](#fontstyle) |
+    |                        |                    | [.concept](#concept)     |
 
 
 ---
