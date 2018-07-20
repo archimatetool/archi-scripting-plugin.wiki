@@ -180,7 +180,7 @@ model.save(); // If the model has previously been saved with a path and file nam
 model.save("path/test.archimate"); // Save the model to the given path and file name
 ```
 
-#### .save()
+#### .setAsCurrent()
 Set a model to the current model. The current model is referenced as the global variable `model`.
 
 Example:
