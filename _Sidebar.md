@@ -3,6 +3,6 @@
 * API Documentation
   * [[jArchi Collection]]
   * [[jArchi Object]]
-  * [[Creating and Deleting Objects]]
+  * [[Model Functions]]
   * [[The Console, Dialogs and Other Utilities]]
 * [[Change Log|Change-Log]]
