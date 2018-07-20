@@ -15,7 +15,7 @@
     | [.prop()](#prop-1)               | .purpose             |              |                    |
     | [.removeProp()](#removeprop-1)   | openInUI()           |              |                    |
     | .delete()                        | save()               |              |                    |
-    | [.model](#model)                 | setAsCurrent()       |              |                    |
+    | .model                           | setAsCurrent()       |              |                    |
     |                                  |                      |              |                    |
 
     | Views | Folders | Visual Objects|
