@@ -95,9 +95,17 @@ Deletes an object.
 customer.delete() // => A Business Actor with variable name, `customer`, is removed from the model
 folder.delete() // => A folder, with variable name, `folder`, is removed from the model, as well as its contents
 ```
-Note - a model cannot be deleted in this way.
-See also 
 
+Note - a model cannot be deleted in this way.
+
+See also [[Creating and Deleting Objects]]
+
+#### .model
+Returns the container model for an object.
+```js
+var model = customer.model // => Returns the container model for `customer` object.
+var model = folder.model // => Returns the container model for `folder` object.
+```
 
 ### Relationships & Connections
 >Attributes and methods described in this section are available only on ArchiMate Relationships and Diagram Connections
