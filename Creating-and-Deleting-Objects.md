@@ -10,9 +10,18 @@
 
 ## Creating Elements and Junctions
 
+Create and add a new element to its default folder in the model:
+
 ````js
 model.addElement(element-type, name);
 ````
+
+Create and add a new element to a given folder in the model:
+
+````js
+model.addElement(element-type, name, folder);
+````
+
 
 Use the kebab-case type of the element and provide a name. Examples:
 
@@ -25,8 +34,16 @@ var junction = model.addElement("junction", "");
 
 ## Creating Relationships
 
+Create and add a new relationship to its default folder in the model:
+
 ````js
 model.addRelationship(relationship-type, name, source, target);
+````
+
+Create and add a new relationshipto a given folder in the model:
+
+````js
+model.addRelationship(relationship-type, name, source, target, folder);
 ````
 
 Use the kebab-case type of the relationship and provide a name (can be "") and the source and target components. Example:
