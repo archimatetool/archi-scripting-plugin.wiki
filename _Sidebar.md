@@ -3,6 +3,6 @@
 * API Documentation
   * [[jArchi Collection]]
   * [[jArchi Object]]
-  * [[Creating and deleting concepts]]
+  * [[Creating and Deleting Objects]]
   * [[Dialogs and other utilities]]
 * [[Change Log|Change-Log]]
