@@ -6,17 +6,17 @@
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
 
-    | All Objects | Relationships &<br> Connections | Concepts |
+    | All Objects | Concepts | Relationships &<br> Connections |
     | - | - | - |
-    | [.id](#id)                       | [.source](#source) | inRels()     |
-    | [.type](#type)                   | [.target](#target) | outRels()    |
-    | [.name](#name)                   |                    | objectRefs() |
-    | [.documentation](#documentation) |                    | viewRefs()   |
-    | [.prop()](#prop-1)               |                    |              |
-    | [.removeProp()](#removeprop-1)   |                    |              |
-    | .delete()                        |                    |              |
-    | [.model](#model)                 |                    |              |
-    |                                  |                    |              |
+    | [.id](#id)                       | inRels()     | [.source](#source) |
+    | [.type](#type)                   | outRels()    | [.target](#target) |
+    | [.name](#name)                   | objectRefs() |                    |
+    | [.documentation](#documentation) | viewRefs()   |                    |
+    | [.prop()](#prop-1)               |              |                    |
+    | [.removeProp()](#removeprop-1)   |              |                    |
+    | .delete()                        |              |                    |
+    | [.model](#model)                 |              |                    |
+    |                                  |              |                    |
 
     | Views | Folders | Visual Objects|
     | - | - | - |
@@ -29,6 +29,10 @@
     |              |                | [.fontName](#fontname)   |
     |              |                | [.fontStyle](#fontstyle) |
     |              |                | [.concept](#concept)     |
+    |              |                | .diagramModel            |
+    |              |                | inRels()                 |
+    |              |                | outRels()                |
+
 
 
 ---
