@@ -20,18 +20,18 @@
 
     | View | Folder | Visual Objects|
     | - | - | - |
-    | objectRefs() | add()          | [.bounds](#bounds)       |
-    | viewRefs()   | createFolder() | [.fillColor](#fillcolor) |
-    |              |                | [.fontColor](#fontcolor) |
-    |              |                | [.lineColor](#linecolor) |
-    |              |                | [.lineWidth](#linewidth) |
-    |              |                | [.fontSize](#fontsize)   |
-    |              |                | [.fontName](#fontname)   |
-    |              |                | [.fontStyle](#fontstyle) |
-    |              |                | [.concept](#concept)     |
-    |              |                | .diagramModel            |
-    |              |                | inRels()                 |
-    |              |                | outRels()                |
+    | objectRefs() | add()          | [.bounds](#bounds)             |
+    | viewRefs()   | createFolder() | [.fillColor](#fillcolor)       |
+    |              |                | [.fontColor](#fontcolor)       |
+    |              |                | [.lineColor](#linecolor)       |
+    |              |                | [.lineWidth](#linewidth)       |
+    |              |                | [.fontSize](#fontsize)         |
+    |              |                | [.fontName](#fontname)         |
+    |              |                | [.fontStyle](#fontstyle)       |
+    |              |                | [.concept](#concept)           |
+    |              |                | [.diagramModel](#diagramModel) |
+    |              |                | [inRels()](#inRels)            |
+    |              |                | [outRels()](#outRels)          |
 
 
 
@@ -161,29 +161,56 @@ diagramObject.fontColor = null; // Sets font color to default color.
 #### .lineColor
 Get/set the line color of a visual object (box or connection). If preference for line color derived from fill color is set, this has no effect. A null value sets to default.
 
+```js
 diagramObject.lineColor = "#ff0000"; // Sets line color to red
 diagramObject.lineColor = "#00ff00"; // Sets line color to green
 diagramObject.lineColor = null; // Sets line color to default color.
+```
 
 #### .lineWidth
 Get/set the connection line width. Has no effect on objects (boxes).
 
+```js
 diagramConnection.lineWidth = 1; // Sets line width to normal
 diagramConnection.lineWidth = 2; // Sets line width to medium
 diagramConnection.lineWidth = 3; // Sets line width to heavy
-
+```
 
 #### .fontSize
-Get/set the font size (height);
+Get/set the font size (height).
+
+```js
+diagramObject.fontSize = 12;
+
+```
 
 #### .fontName
 Get/set the font name.
 
+```js
+diagramObject.fontName= "Arial";
+
+```
+
 #### .fontStyle
 Get/set the font style (normal, bold, italic, bolditalic).
 
+```js
+diagramObject.fontStyle = "normal";
+diagramObject.fontStyle = "bold";
+diagramObject.fontStyle = "italic";
+diagramObject.fontStyle = "bolditalic";
+```
+
 #### .concept
 Get the ArchiMate concept related to a visual object (box or connection).
+```js
+object.concept // => given that object is a Diagram Model Object, return the related ArchiMate concept
+connection.concept // => given that connection is a Diagram Model Connection, return the related ArchiMate concept
+```
+
+#### .diagramModel
+Get the diagram model that is the view for the visual object (box or connection).
 ```js
 object.concept // => given that object is a Diagram Model Object, return the related ArchiMate concept
 connection.concept // => given that connection is a Diagram Model Connection, return the related ArchiMate concept
