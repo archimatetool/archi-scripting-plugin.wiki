@@ -6,17 +6,17 @@
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
 
-    | All Objects | Relationships &<br> Connections  |Concepts |
+    | All Objects | Relationships &<br> Connections  | Concepts |
     | - | - | - |
-    | [.id](#id)                       | [.source](#source) | |
-    | [.type](#type)                   | [.target](#target) | |
-    | [.name](#name)                   | | |
-    | [.documentation](#documentation) | | |
-    | [.prop()](#prop-1)               | | |
-    | [.removeProp()](#removeprop-1)   | | |
-    | .delete()                        | | |
-    | [.model](#model)                 | | |
-    |                                  | | |
+    | [.id](#id)                       | [.source](#source) | inRels()     |
+    | [.type](#type)                   | [.target](#target) | outRels()    |
+    | [.name](#name)                   |                    | objectRefs() |
+    | [.documentation](#documentation) |                    | viewRefs()   |
+    | [.prop()](#prop-1)               |                    |              |
+    | [.removeProp()](#removeprop-1)   |                    |              |
+    | .delete()                        |                    |              |
+    | [.model](#model)                 |                    |              |
+    |                                  |                    |              |
 
     | Views | Folders | Visual Objects|
     | - | - | - |
