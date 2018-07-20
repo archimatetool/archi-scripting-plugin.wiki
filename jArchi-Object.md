@@ -6,17 +6,30 @@
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
 
-    | All Objects                        | Relationships &<br> Connections | Visual Objects           |
-    | ---------------------------------- | ------------------------------- | ------------------------ |
-    | [.id](#id)                         | [.source](#source)              | [.bounds](#bounds)       |
-    | [.type](#type)                     | [.target](#target)              | [.fillColor](#fillcolor) |
-    | [.name](#name)                     |                                 | [.fontColor](#fontcolor) |
-    | [.documentation](#documentation)   |                                 | [.lineColor](#linecolor) |
-    | [.prop()](#prop-1)                 |                                 | [.lineWidth](#linewidth) |
-    | [.removeProp()](#removeprop-1)     |                                 | [.fontSize](#fontsize)   |
-    | .delete()                          |                                 | [.fontName](#fontname)   |
-    | [.model](#model)                   |                                 | [.fontStyle](#fontstyle) |
-    |                                    |                                 | [.concept](#concept)     |
+    | All Objects                        | Relationships &<br> Connections | Concepts          |
+    | ---------------------------------- | ------------------------------- | ----------------- |
+    | [.id](#id)                         | [.source](#source)              |                   |
+    | [.type](#type)                     | [.target](#target)              |                   |
+    | [.name](#name)                     |                                 |                   |
+    | [.documentation](#documentation)   |                                 |                   |
+    | [.prop()](#prop-1)                 |                                 |                   |
+    | [.removeProp()](#removeprop-1)     |                                 |                   |
+    | .delete()                          |                                 |                   |
+    | [.model](#model)                   |                                 |                   |
+    |                                    |                                 |                   |
+
+    | Views                  | Views | Visual Objects           |
+    | ---------------------- | ----- | ------------------------ |
+    |                        |       | [.bounds](#bounds)       |
+    |                        |       | [.fillColor](#fillcolor) |
+    |                        |       | [.fontColor](#fontcolor) |
+    |                        |       | [.lineColor](#linecolor) |
+    |                        |       | [.lineWidth](#linewidth) |
+    |                        |       | [.fontSize](#fontsize)   |
+    |                        |       | [.fontName](#fontname)   |
+    |                        |       | [.fontStyle](#fontstyle) |
+    |                        |       | [.concept](#concept)     |
+
 
 ---
 # jArchi Object
