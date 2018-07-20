@@ -8,5 +8,5 @@
   * [[jArchi Collection]]
   * [[jArchi Object]]
   * [[Creating and Deleting Objects]]
-  * [[Dialogs and Other Utilities]]
+  * [[The Console, Dialogs and Other Utilities]]
 * [[Change Log|Change-Log]]
