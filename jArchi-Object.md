@@ -6,7 +6,7 @@
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
 
-    | All Objects | Relationships &<br> Connections  | Concepts |
+    | All Objects | Relationships &<br> Connections | Concepts |
     | - | - | - |
     | [.id](#id)                       | [.source](#source) | inRels()     |
     | [.type](#type)                   | [.target](#target) | outRels()    |
@@ -20,15 +20,15 @@
 
     | Views | Folders | Visual Objects|
     | - | - | - |
-    | | | [.bounds](#bounds)       |
-    | | | [.fillColor](#fillcolor) |
-    | | | [.fontColor](#fontcolor) |
-    | | | [.lineColor](#linecolor) |
-    | | | [.lineWidth](#linewidth) |
-    | | | [.fontSize](#fontsize)   |
-    | | | [.fontName](#fontname)   |
-    | | | [.fontStyle](#fontstyle) |
-    | | | [.concept](#concept)     |
+    | objectRefs() | add()          | [.bounds](#bounds)       |
+    | viewRefs()   | createFolder() | [.fillColor](#fillcolor) |
+    |              |                | [.fontColor](#fontcolor) |
+    |              |                | [.lineColor](#linecolor) |
+    |              |                | [.lineWidth](#linewidth) |
+    |              |                | [.fontSize](#fontsize)   |
+    |              |                | [.fontName](#fontname)   |
+    |              |                | [.fontStyle](#fontstyle) |
+    |              |                | [.concept](#concept)     |
 
 
 ---
