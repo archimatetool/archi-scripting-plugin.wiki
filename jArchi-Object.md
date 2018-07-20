@@ -132,19 +132,46 @@ object.target = $('#someid') // => set the target using a jArchi Collection (fir
 >Colors are coded as hex triplet (red, green, blue) with a leading hash. For example red is coded as "#ff0000".
 
 #### .bounds
-Get/set the bounds of a visual object (box). Setting width and height to -1 sets default width and height.
+Get/set the bounds of a visual object (box). Setting width and height to -1 sets default width and height. x, y, width and height are optional
+
+```js
+diagramObject.bounds = {x: 10, y: 10, width: 120, height: 55};
+diagramObject.bounds = {x: 10, y: 10, width: -1, height: -1};
+diagramObject.bounds = {x: 10, y: 10};
+```
 
 #### .fillColor
 Get/set the fill color. Does nothing on connections. Setting to null sets as user's default color.
 
+```js
+diagramObject.fillColor = "#ff0000"; // Sets fill color to red
+diagramObject.fillColor = "#00ff00"; // Sets fill color to green
+diagramObject.fillColor = null; // Sets fill color to default color.
+```
+
 #### .fontColor
-Get/set the font color.
+Get/set the font color. A null value sets to default.
+
+```js
+diagramObject.fontColor = "#ff0000"; // Sets font color to red
+diagramObject.fontColor = "#00ff00"; // Sets font color to green
+diagramObject.fontColor = null; // Sets font color to default color.
+```
 
 #### .lineColor
-Get/set the line color of a visual object (box or connection). If preference for line color derived from fill color is set, has no effect.
+Get/set the line color of a visual object (box or connection). If preference for line color derived from fill color is set, this has no effect. A null value sets to default.
+
+diagramObject.lineColor = "#ff0000"; // Sets line color to red
+diagramObject.lineColor = "#00ff00"; // Sets line color to green
+diagramObject.lineColor = null; // Sets line color to default color.
 
 #### .lineWidth
 Get/set the connection line width. Has no effect on objects (boxes).
+
+diagramConnection.lineWidth = 1; // Sets line width to normal
+diagramConnection.lineWidth = 2; // Sets line width to medium
+diagramConnection.lineWidth = 3; // Sets line width to heavy
+
 
 #### .fontSize
 Get/set the font size (height);
