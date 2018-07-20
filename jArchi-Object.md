@@ -8,10 +8,10 @@
 
     | All Objects | Model | Concept | Relationship &<br> Connection |
     | - | - | - | - |
-    | [.id](#id)                       | copy()               | inRels()     | [.source](#source) |
-    | [.type](#type)                   | createElement()      | outRels()    | [.target](#target) |
-    | [.name](#name)                   | createRelationship() | objectRefs() |                    |
-    | [.documentation](#documentation) | .purpose             | viewRefs()   |                    |
+    | [.id](#id)                       | copy()               | .inRels      | [.source](#source) |
+    | [.type](#type)                   | createElement()      | .outRels     | [.target](#target) |
+    | [.name](#name)                   | createRelationship() | .objectRefs  |                    |
+    | [.documentation](#documentation) | .purpose             | .viewRefs    |                    |
     | [.prop()](#prop-1)               | openInUI()           |              |                    |
     | [.removeProp()](#removeprop-1)   | save()               |              |                    |
     | [.delete()](#delete)             | setAsCurrent()       |              |                    |
@@ -29,9 +29,9 @@
     |              |                | [.fontName](#fontname)         |
     |              |                | [.fontStyle](#fontstyle)       |
     |              |                | [.concept](#concept)           |
-    |              |                | [.diagramModel](#diagramModel) |
-    |              |                | [inRels()](#inRels)            |
-    |              |                | [outRels()](#outRels)          |
+    |              |                | [.view](#view)                 |
+    |              |                | [.inRels](#inRels)             |
+    |              |                | [.outRels](#outRels)           |
 
 
 
@@ -205,13 +205,14 @@ diagramObject.fontStyle = "bolditalic";
 #### .concept
 Get the ArchiMate concept related to a visual object (box or connection).
 ```js
-object.concept // => given that object is a Diagram Model Object, return the related ArchiMate concept
-connection.concept // => given that connection is a Diagram Model Connection, return the related ArchiMate concept
+object.concept // => given that object is a View Object, return the related ArchiMate concept
+connection.concept // => given that connection is a View Connection, return the related ArchiMate concept
 ```
 
-#### .diagramModel
-Get the diagram model that is the view for the visual object (box or connection).
+#### .view
+Get the view that contains this visual object (box or connection).
 ```js
-object.concept // => given that object is a Diagram Model Object, return the related ArchiMate concept
-connection.concept // => given that connection is a Diagram Model Connection, return the related ArchiMate concept
+object.view // => given that object is a View Object, return the containing View
+connection.view // => given that connection is a View Connection, return the containing View
+```
 ```
