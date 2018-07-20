@@ -14,8 +14,8 @@
     | [.documentation](#documentation)   |                                 | [.lineColor](#linecolor) |
     | [.prop()](#prop-1)                 |                                 | [.lineWidth](#linewidth) |
     | [.removeProp()](#removeprop-1)     |                                 | [.fontSize](#fontsize)   |
-    |                                    |                                 | [.fontName](#fontname)   |
-    |                                    |                                 | [.fontStyle](#fontstyle) |
+    | .delete()                          |                                 | [.fontName](#fontname)   |
+    | [.model](#model)                   |                                 | [.fontStyle](#fontstyle) |
     |                                    |                                 | [.concept](#concept)     |
 
 ---
