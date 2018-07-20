@@ -11,7 +11,7 @@
 ## Creating Elements and Junctions
 
 ````js
-current-model.addElement(element-type, name);
+model.addElement(element-type, name);
 ````
 
 Use the kebab-case type of the element and provide a name. Examples:
@@ -26,7 +26,7 @@ var junction = model.addElement("junction", "");
 ## Creating Relationships
 
 ````js
-current-model.addRelationship(relationship-type, name, source, target);
+model.addRelationship(relationship-type, name, source, target);
 ````
 
 Use the kebab-case type of the relationship and provide a name (can be "") and the source and target components. Example:
