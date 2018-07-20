@@ -6,17 +6,17 @@
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
 
-    | All Objects | Concepts | Relationships &<br> Connections |
-    | - | - | - |
-    | [.id](#id)                       | inRels()     | [.source](#source) |
-    | [.type](#type)                   | outRels()    | [.target](#target) |
-    | [.name](#name)                   | objectRefs() |                    |
-    | [.documentation](#documentation) | viewRefs()   |                    |
-    | [.prop()](#prop-1)               |              |                    |
-    | [.removeProp()](#removeprop-1)   |              |                    |
-    | .delete()                        |              |                    |
-    | [.model](#model)                 |              |                    |
-    |                                  |              |                    |
+    | All Objects | Models | Concepts | Relationships &<br> Connections |
+    | - | - | - | - |
+    | [.id](#id)                       | copy()               | inRels()     | [.source](#source) |
+    | [.type](#type)                   | createElement()      | outRels()    | [.target](#target) |
+    | [.name](#name)                   | createRelationship() | objectRefs() |                    |
+    | [.documentation](#documentation) | find()               | viewRefs()   |                    |
+    | [.prop()](#prop-1)               | .purpose             |              |                    |
+    | [.removeProp()](#removeprop-1)   | openInUI()           |              |                    |
+    | .delete()                        | save()               |              |                    |
+    | [.model](#model)                 | setAsCurrent()       |              |                    |
+    |                                  |                      |              |                    |
 
     | Views | Folders | Visual Objects|
     | - | - | - |
