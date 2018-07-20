@@ -6,17 +6,17 @@
 * [jArchi Object](#jarchi-object)
   * [Methods](#methods-1)
 
-    | All Objects | Model | Concept | Relationship &<br> Connection |
+    | All Objects | Model | Concepts | Relationships &<br> Connections |
     | - | - | - | - |
-    | [.id](#id)                       | copy()               | .inRels      | [.source](#source) |
-    | [.type](#type)                   | createElement()      | .outRels     | [.target](#target) |
-    | [.name](#name)                   | createRelationship() | .objectRefs  |                    |
-    | [.documentation](#documentation) | .purpose             | .viewRefs    |                    |
-    | [.prop()](#prop-1)               | openInUI()           |              |                    |
-    | [.removeProp()](#removeprop-1)   | save()               |              |                    |
-    | [.delete()](#delete)             | setAsCurrent()       |              |                    |
-    | [.model](#model)                 |                      |              |                    |
-    |                                  |                      |              |                    |
+    | [.id](#id)                       | [.copy()](#copy)                   | .inRels      | [.source](#source) |
+    | [.type](#type)                   | [.createElement()](#createelement) | .outRels     | [.target](#target) |
+    | [.name](#name)                   | .createRelationship()              | .objectRefs  |                    |
+    | [.documentation](#documentation) | .purpose                           | .viewRefs    |                    |
+    | [.prop()](#prop)                 | .openInUI()                        |              |                    |
+    | [.removeProp()](#removeprop)     | .save()                            |              |                    |
+    | [.delete()](#delete)             | .setAsCurrent()                    |              |                    |
+    | [.model](#model)                 |                                    |              |                    |
+    |                                  |                                    |              |                    |
 
     | View | Folder | Visual Objects|
     | - | - | - |
@@ -106,6 +106,37 @@ Returns the container model for an object.
 var model = customer.model // => Returns the container model for `customer` object.
 var model = folder.model // => Returns the container model for `folder` object.
 ```
+
+### Model
+>Attributes and methods described in this section are available on the model object
+
+#### .copy()
+Returns a new reference to the model. Example:
+```js
+var modelref = model.copy(); // => Copy a reference to the current model
+```
+
+#### .createElement()
+Create and add a new element to its default folder in the model:
+
+````js
+model.addElement(element-type, name);
+````
+
+Create and add a new element to a given folder in the model:
+
+````js
+model.addElement(element-type, name, folder);
+````
+
+Use the kebab-case type of the element and provide a name. Examples:
+
+````js
+var actor = model.addElement("business-actor", "Oscar");
+var role = model.addElement("business-role", "Cat");
+var node = model.addElement("node", "Node");
+var junction = model.addElement("junction", "");
+````
 
 ### Relationships & Connections
 >Attributes and methods described in this section are available only on ArchiMate Relationships and Diagram Connections
