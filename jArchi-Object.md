@@ -196,7 +196,6 @@ Get/set the source of an ArchiMate Relationship.
 ```js
 object.source // => return the concept which is the source of the relationship
 object.source = someJArchiObject // => set the source using a jArchi Object
-object.source = $('#someid') // => set the source using a jArchi Collection (first member will be used)
 ```
 
 #### .target
@@ -204,7 +203,6 @@ Get/set the target of an ArchiMate Relationship.
 ```js
 object.target // => return the concept which is the target of the relationship
 object.target = someJArchiObject // => set the target using a jArchi Object
-object.target = $('#someid') // => set the target using a jArchi Collection (first member will be used)
 ```
 
 
