@@ -180,6 +180,21 @@ model.save(); // If the model has previously been saved with a path and file nam
 model.save("path/test.archimate"); // Save the model to the given path and file name
 ```
 
+#### .save()
+Set a model to the current model. The current model is referenced as the global variable `model`.
+
+Example:
+```js
+$.model.load("path/test.archimate").setAsCurrent(); // Load a model and set it as the current model
+```
+
+or:
+
+```js
+var myModel = model.load("path/test.archimate");
+myModel.setAsCurrent();
+```
+
 ### Relationships & Connections
 >Attributes and methods described in this section are available only on ArchiMate Relationships and Diagram Connections
 
