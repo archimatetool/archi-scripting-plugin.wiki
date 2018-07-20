@@ -205,14 +205,25 @@ diagramObject.fontStyle = "bolditalic";
 #### .concept
 Get the ArchiMate concept related to a visual object (box or connection).
 ```js
-object.concept // => given that object is a View Object, return the related ArchiMate concept
-connection.concept // => given that connection is a View Connection, return the related ArchiMate concept
+var concept = object.concept; // => given that object is a View Object, return the related ArchiMate concept
+var concept = connection.concept; // => given that connection is a View Connection, return the related ArchiMate concept
 ```
 
 #### .view
 Get the view that contains this visual object (box or connection).
 ```js
-object.view // => given that object is a View Object, return the containing View
-connection.view // => given that connection is a View Connection, return the containing View
+var view = object.view; // => given that object is a View Object, return the containing View
+var view = connection.view; // => given that connection is a View Connection, return the containing View
 ```
+
+#### .inRels
+Return a list of incoming connections (if any) of the given object
+```js
+var incomingConnections = object.inRels;
+```
+
+#### .outRels
+Return a list of outgoing connections (if any) of the given object
+```js
+var outgoingConnections = object.outRels;
 ```
