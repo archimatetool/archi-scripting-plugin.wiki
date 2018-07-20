@@ -30,8 +30,8 @@
     |              |                | [.fontStyle](#fontstyle)       |
     |              |                | [.concept](#concept)           |
     |              |                | [.view](#view)                 |
-    |              |                | [.inRels](#inRels)             |
-    |              |                | [.outRels](#outRels)           |
+    |              |                | [.inRels](#inrels)             |
+    |              |                | [.outRels](#outrels)           |
 
 
 
