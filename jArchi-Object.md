@@ -1,30 +1,18 @@
 ## Table of contents
-| All Objects | Model | Concepts | Relationships &<br> Connections |
-| - | - | - | - |
-| [.id](#id)                       | [.purpose](#purpose)                 | .inRels      | [.source](#source) |
-| [.type](#type)                   | [.copy()](#copy)                     | .outRels     | [.target](#target) |
-| [.name](#name)                   | [.addElement()](#addeelement)        | .objectRefs  |                    |
-| [.documentation](#documentation) | [.addRelationship()](#addrelationship) | .viewRefs  |                    |
-| [.prop()](#prop)                 | [.openInUI()](#openinui)             |              |                    |
-| [.removeProp()](#removeprop)     | [.save()](#save)                     |              |                    |
-| [.delete()](#delete)             | [.setAsCurrent()](#setascurrent)     |              |                    |
-| [.model](#model)                 |                                      |              |                    |
-|                                  |                                      |              |                    |
-
-| View | Folder | Visual Objects|
-| - | - | - |
-| objectRefs() | add()          | [.bounds](#bounds)             |
-| viewRefs()   | createFolder() | [.fillColor](#fillcolor)       |
-|              |                | [.fontColor](#fontcolor)       |
-|              |                | [.lineColor](#linecolor)       |
-|              |                | [.lineWidth](#linewidth)       |
-|              |                | [.fontSize](#fontsize)         |
-|              |                | [.fontName](#fontname)         |
-|              |                | [.fontStyle](#fontstyle)       |
-|              |                | [.concept](#concept)           |
-|              |                | [.view](#view)                 |
-|              |                | [.inRels](#inrels)             |
-|              |                | [.outRels](#outrels)           |
+| All Objects | Model | Relationships &<br> Connections | Folder | Visual Objects |
+| - | - | - | - | - |
+| [.id](#id)                       | [.purpose](#purpose)                   | [.source](#source) | add()          | [.bounds](#bounds)       |
+| [.type](#type)                   | [.copy()](#copy)                       | [.target](#target) | createFolder() | [.fillColor](#fillcolor) |
+| [.name](#name)                   | [.addElement()](#addeelement)          |                    |                | [.fontColor](#fontcolor) |
+| [.documentation](#documentation) | [.addRelationship()](#addrelationship) |                    |                | [.lineColor](#linecolor) |
+| [.prop()](#prop)                 | [.openInUI()](#openinui)               |                    |                | [.lineWidth](#linewidth) |
+| [.removeProp()](#removeprop)     | [.save()](#save)                       |                    |                | [.fontSize](#fontsize)   |
+| [.delete()](#delete)             | [.setAsCurrent()](#setascurrent)       |                    |                | [.fontName](#fontname)   |
+| [.model](#model)                 |                                        |                    |                | [.fontStyle](#fontstyle) |
+|                                  |                                        |                    |                | [.concept](#concept)     |
+|                                  |                                        |                    |                | [.view](#view)           |
+|                                  |                                        |                    |                | [.inRels](#inrels)       |
+|                                  |                                        |                    |                | [.outRels](#outrels)     |
 
 
 
