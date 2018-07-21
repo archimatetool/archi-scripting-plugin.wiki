@@ -1,4 +1,4 @@
-## Table of contents
+# ## Table of contents
 | All Objects | Model | Relationships &<br> Connections | Folder | Visual Objects |
 | - | - | - | - | - |
 | [.id](#id)                       | [.purpose](#purpose)                   | [.source](#source) | add()          | [.bounds](#bounds)       |
@@ -11,8 +11,6 @@
 | [.model](#model)                 |                                        |                    |                | [.fontStyle](#fontstyle) |
 |                                  |                                        |                    |                | [.concept](#concept)     |
 |                                  |                                        |                    |                | [.view](#view)           |
-|                                  |                                        |                    |                | [.inRels](#inrels)       |
-|                                  |                                        |                    |                | [.outRels](#outrels)     |
 
 
 
@@ -282,16 +280,4 @@ Get the view that contains this visual object (box or connection).
 ```js
 var view = object.view; // => given that object is a View Object, return the containing View
 var view = connection.view; // => given that connection is a View Connection, return the containing View
-```
-
-#### .inRels
-Return a list of incoming connections (if any) of the given object
-```js
-var incomingConnections = object.inRels;
-```
-
-#### .outRels
-Return a list of outgoing connections (if any) of the given object
-```js
-var outgoingConnections = object.outRels;
 ```
