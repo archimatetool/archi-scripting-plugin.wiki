@@ -2,8 +2,8 @@
 | All Objects | Model | Concepts | Relationships &<br> Connections |
 | - | - | - | - |
 | [.id](#id)                       | [.copy()](#copy)                     | .inRels      | [.source](#source) |
-| [.type](#type)                   | [.createElement()](#createelement)   | .outRels     | [.target](#target) |
-| [.name](#name)                   | [.createRelationship()](#createrelationship)  | .objectRefs  |           |
+| [.type](#type)                   | [.addElement()](#addeelement)        | .outRels     | [.target](#target) |
+| [.name](#name)                   | [.addRelationship()](#addrelationship)  | .objectRefs  |           |
 | [.documentation](#documentation) | [.purpose](#purpose)                 | .viewRefs    |                    |
 | [.prop()](#prop)                 | [.openInUI()](#openinui)             |              |                    |
 | [.removeProp()](#removeprop)     | [.save()](#save)                     |              |                    |
@@ -109,8 +109,9 @@ Returns a new reference to the model. Example:
 var modelref = model.copy(); // => Copy a reference to the current model
 ```
 
-#### .createElement()
-Create and add a new element to its default folder in the model:
+#### .addElement()
+Create and add a new element to its default folder in the model.
+> Note this will be renamed to `createElement` in the next version.
 
 ````js
 model.addElement(element-type, name);
@@ -131,9 +132,9 @@ var node = model.addElement("node", "Node");
 var junction = model.addElement("junction", "");
 ````
 
-#### .createRelationship()
-
-Create and add a new relationship to its default folder in the model:
+#### .addRelationship()
+Create and add a new relationship to its default folder in the model.
+> Note this will be renamed to `createRelationship` in the next version.
 
 ````js
 model.addRelationship(relationship-type, name, source, target);
