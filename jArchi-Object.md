@@ -3,7 +3,7 @@
 | - | - | - | - | - |
 | [.id](#id)                       | [.purpose](#purpose)                   | [.source](#source) | add()          | [.bounds](#bounds)       |
 | [.type](#type)                   | [.copy()](#copy)                       | [.target](#target) | createFolder() | [.fillColor](#fillcolor) |
-| [.name](#name)                   | [.addElement()](#addeelement)          |                    |                | [.fontColor](#fontcolor) |
+| [.name](#name)                   | [.addElement()](#addelement)           |                    |                | [.fontColor](#fontcolor) |
 | [.documentation](#documentation) | [.addRelationship()](#addrelationship) |                    |                | [.lineColor](#linecolor) |
 | [.prop()](#prop)                 | [.openInUI()](#openinui)               |                    |                | [.lineWidth](#linewidth) |
 | [.removeProp()](#removeprop)     | [.save()](#save)                       |                    |                | [.fontSize](#fontsize)   |
