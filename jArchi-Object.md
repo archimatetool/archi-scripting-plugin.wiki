@@ -1,4 +1,4 @@
-# ## Table of contents
+## Table of contents
 | All Objects | Model | Relationships &<br> Connections | Folder | Visual Objects |
 | - | - | - | - | - |
 | [.id](#id)                       | [.purpose](#purpose)                   | [.source](#source) | add()          | [.bounds](#bounds)       |
