@@ -103,6 +103,13 @@ var model = folder.model // => Returns the container model for `folder` object.
 ### Model
 >Attributes and methods described in this section are available on the model object
 
+#### .purpose
+Get/set model's purpose (documentation).
+```js
+var purpose = object.purpose;
+object.purpose= 'New purpose content';
+```
+
 #### .copy()
 Returns a new reference to the model. Example:
 ```js
@@ -153,13 +160,6 @@ var actor = model.addElement("business-actor", "Oscar");
 var role = model.addElement("business-role", "Cat");
 var relationship = model.addRelationship("assignment-relationship", "Assigned to", actor, role);
 ````
-
-#### .purpose
-Get/set model's purpose (documentation).
-```js
-var purpose = object.purpose;
-object.purpose= 'New purpose content';
-```
 
 #### .openInUI()
 Open the model in the UI (Models Tree).
