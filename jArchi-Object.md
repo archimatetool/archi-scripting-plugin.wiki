@@ -1,10 +1,10 @@
 ## Table of contents
 | All Objects | Model | Concepts | Relationships &<br> Connections |
 | - | - | - | - |
-| [.id](#id)                       | [.copy()](#copy)                     | .inRels      | [.source](#source) |
-| [.type](#type)                   | [.addElement()](#addeelement)        | .outRels     | [.target](#target) |
-| [.name](#name)                   | [.addRelationship()](#addrelationship)  | .objectRefs  |           |
-| [.documentation](#documentation) | [.purpose](#purpose)                 | .viewRefs    |                    |
+| [.id](#id)                       | [.purpose](#purpose)                 | .inRels      | [.source](#source) |
+| [.type](#type)                   | [.copy()](#copy)                     | .outRels     | [.target](#target) |
+| [.name](#name)                   | [.addElement()](#addeelement)        | .objectRefs  |                    |
+| [.documentation](#documentation) | [.addRelationship()](#addrelationship) | .viewRefs  |                    |
 | [.prop()](#prop)                 | [.openInUI()](#openinui)             |              |                    |
 | [.removeProp()](#removeprop)     | [.save()](#save)                     |              |                    |
 | [.delete()](#delete)             | [.setAsCurrent()](#setascurrent)     |              |                    |
