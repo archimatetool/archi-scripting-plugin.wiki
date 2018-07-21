@@ -53,6 +53,6 @@ For example, if you select some elements in the Models Tree and run the followin
 $(selection).each(function(element) {
     element.type = "business-role";
     element.name += " (changed)";
-    element.objectRefs().attr("fillColor", "#ff0000");
+    $(element).objectRefs().attr("fillColor", "#ff0000");
 });
 ```
