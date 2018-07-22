@@ -1,17 +1,17 @@
 ## Table of contents
 | All Objects | Model | Relationships &<br> Connections | Folder | Visual Objects |
 | - | - | - | - | - |
-| [.id](#id)                       | [.purpose](#purpose)                   | [.source](#source) | add()          | [.bounds](#bounds)       |
-| [.type](#type)                   | [.copy()](#copy)                       | [.target](#target) | createFolder() | [.fillColor](#fillcolor) |
-| [.name](#name)                   | [.addElement()](#addelement)           |                    |                | [.fontColor](#fontcolor) |
-| [.documentation](#documentation) | [.addRelationship()](#addrelationship) |                    |                | [.lineColor](#linecolor) |
-| [.prop()](#prop)                 | [.openInUI()](#openinui)               |                    |                | [.lineWidth](#linewidth) |
-| [.removeProp()](#removeprop)     | [.save()](#save)                       |                    |                | [.fontSize](#fontsize)   |
-| [.delete()](#delete)             | [.setAsCurrent()](#setascurrent)       |                    |                | [.fontName](#fontname)   |
-| [.model](#model)                 |                                        |                    |                | [.fontStyle](#fontstyle) |
-|                                  |                                        |                    |                | [.concept](#concept)     |
-|                                  |                                        |                    |                | [.view](#view)           |
-
+| [.id](#id)                       | [.purpose](#purpose)                   | [.source](#source) | .add()          | [.bounds](#bounds)       |
+| [.type](#type)                   | [.copy()](#copy)                       | [.target](#target) | .createFolder() | [.fillColor](#fillcolor) |
+| [.name](#name)                   | [.addElement()](#addelement)           |                    |                 | [.fontColor](#fontcolor) |
+| [.documentation](#documentation) | [.addRelationship()](#addrelationship) |                    |                 | [.lineColor](#linecolor) |
+| [.prop()](#prop)                 | .createArchimateView()                 |                    |                 | [.lineWidth](#linewidth) |
+| [.removeProp()](#removeprop)     | .createSketchView()                    |                    |                 | [.fontSize](#fontsize)   |
+| [.delete()](#delete)             | .createCanvasView()                    |                    |                 | [.fontName](#fontname)   |
+| [.model](#model)                 | [.openInUI()](#openinui)               |                    |                 | [.fontStyle](#fontstyle) |
+|                                  | [.save()](#save)                       |                    |                 | [.concept](#concept)     |
+|                                  | [.setAsCurrent()](#setascurrent)       |                    |                 | [.view](#view)           |
+|                                  |                                        |                    |                 |                          |
 
 
 ---
