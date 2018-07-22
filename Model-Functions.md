@@ -50,7 +50,7 @@ var html += "<html><body><p>" + view.name + "</p>" + "<img src=\"data:image/png;
 
 ```js
 var view = ...; // A view reference
-var bytes = $.model.renderViewAsBase64(view, "PNG"); // Get bytes
+var bytes = $.model.renderViewAsBase64(view, "PNG", {scale: 1, margin: 20}); // Get bytes
 // Write to file
 $.fs.writeFile("path/view.png", bytes, "BASE64");
 ```
