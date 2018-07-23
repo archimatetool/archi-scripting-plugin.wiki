@@ -189,7 +189,26 @@ var view = model.createSketchView("New Sketch View");
 var view2 = model.createSketchView("Sketch View", myFolder);
 ````
 
+#### .createCanvasView()
+Create a new Canvas View in the model.
 
+Create and add a new view (to the default folder) in the model:
+
+````js
+model.createCanvasView(name);
+````
+
+Create and add a new view to a given folder in the model:
+
+````js
+model.createCanvasView(name, folder);
+````
+
+Examples:
+````js
+var view = model.createCanvasView("New Canvas View");
+var view2 = model.createCanvasView("Canvas View", myFolder);
+````
 
 #### .openInUI()
 Open the model in the UI (Models Tree).
