@@ -10,7 +10,6 @@
   * [Mutator and accessor methods](#mutator-and-accessor-methods)
   * [jArchi Collection methods](#jarchi-collection-methods)
   * [jArchi Object methods](#jarchi-object-methods)
-  * [More](#more)
 * [What you can and can't do with jArchi](#what-you-can-and-cant-do-with-jarchi)
   * [Focus is on model content](#focus-is-on-model-content)
   * [Views as groups](#views-as-groups)
