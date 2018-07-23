@@ -104,9 +104,6 @@ jArchi Object methods focus on:
 
 >Note: It is still unclear to me how deletions should be handled. Should we call a `delete()` method on jArchi Object or should we call a `remove(object)` method on `model`. The later would open the way to moving objects from one model to another.
 
-### More
-See [[this page|jArchi-API-Overview]] for an overview of the API documentation.
-
 ## What you can and can't do with jArchi
 ### Focus is on model content
 jArchi is governed by a simple principle: **Focus is on model content**. which means that jArchi is able to query and edit ArchiMate elements and relationship, their name, documentation and properties. In theory, working on the model content can be done using only jArchi.
