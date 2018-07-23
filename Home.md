@@ -1,5 +1,5 @@
 >jArchi is the API used inside the Archi script plugin to access and manipulate ArchiMate models.
->Read [official announcement](https://blog.archimatetool.com/2018/07/02/jarchi/) for more information about binary distribution and license.
+>Please read the [official announcement](https://blog.archimatetool.com/2018/07/02/jarchi/) for more information about binary distribution and licensing.
 
 ## Table of contents
 * [[Quick Start|jArchi-Quick-Start]]
