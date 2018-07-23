@@ -259,7 +259,7 @@ object.target = aConcept // => set the target using a Concept
 >Attributes and methods described in this section are available only on Folders in the Models Tree
 
 #### .add()
-Add a concept to this folder. If the concept already has a parent then the concept is moved to this folder.
+Add a concept to a folder. If the concept already has a parent then the concept is moved to the folder.
 
 ```js
 folder.add(concept);
@@ -271,6 +271,20 @@ Example:
 var concept = ....; Reference to an existing concept
 var folder = $(".folder.My Folder").first(); // Find folder called "My Folder" 
 folder.add(concept); // Move the concept to this folder
+```
+
+#### .createFolder()
+Create a new (sub-)folder.
+
+```js
+folder.createFolder("New Folder");
+```
+
+Example:
+
+```js
+var folder = $(".folder.Business").first(); // Find folder called "Business" 
+folder.createFolder("Processes"); // Create a sub-folder called Processes
 ```
 
 ### Visual Objects
