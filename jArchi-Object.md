@@ -3,8 +3,8 @@
 | - | - | - | - | - |
 | [.id](#id)                       | [.purpose](#purpose)                           | [.source](#source) | [.add()](#add)                   | [.bounds](#bounds)       |
 | [.type](#type)                   | [.copy()](#copy)                               | [.target](#target) | [.createFolder()](#createfolder) | [.fillColor](#fillcolor) |
-| [.name](#name)                   | [.addElement()](#addelement)                   |                    |                                  | [.fontColor](#fontcolor) |
-| [.documentation](#documentation) | [.addRelationship()](#addrelationship)         |                    |                                  | [.lineColor](#linecolor) |
+| [.name](#name)                   | [.createElement()](#createelement)             |                    |                                  | [.fontColor](#fontcolor) |
+| [.documentation](#documentation) | [.createRelationship()](#createrelationship)   |                    |                                  | [.lineColor](#linecolor) |
 | [.prop()](#prop)                 | [.createArchimateView()](#createarchimateview) |                    |                                  | [.lineWidth](#linewidth) |
 | [.removeProp()](#removeprop)     | [.createSketchView()](#createsketchview)       |                    |                                  | [.fontSize](#fontsize)   |
 | [.delete()](#delete)             | [.createCanvasView()](#createcanvasview)       |                    |                                  | [.fontName](#fontname)   |
@@ -12,7 +12,6 @@
 |                                  | [.save()](#save)                               |                    |                                  | [.concept](#concept)     |
 |                                  | [.setAsCurrent()](#setascurrent)               |                    |                                  | [.view](#view)           |
 |                                  |                                                |                    |                                  |                          |
-
 
 ---
 # jArchi Object
@@ -102,49 +101,47 @@ Returns a new reference to the model. Example:
 var modelref = model.copy(); // => Copy a reference to the current model
 ```
 
-#### .addElement()
+#### .createElement()
 Create and add a new element to its default folder in the model.
-> Note this will be renamed to `createElement` in the next version.
 
 ````js
-model.addElement(element-type, name);
+model.createElement(element-type, name);
 ````
 
 Create and add a new element to a given folder in the model:
 
 ````js
-model.addElement(element-type, name, folder);
+model.createElement(element-type, name, folder);
 ````
 
 Use the kebab-case type of the element and provide a name. Examples:
 
 ````js
-var actor = model.addElement("business-actor", "Oscar");
-var role = model.addElement("business-role", "Cat");
-var node = model.addElement("node", "Node");
-var junction = model.addElement("junction", "");
+var actor = model.createElement("business-actor", "Oscar");
+var role = model.createElement("business-role", "Cat");
+var node = model.createElement("node", "Node");
+var junction = model.createElement("junction", "");
 ````
 
-#### .addRelationship()
+#### .createRelationship()
 Create and add a new relationship to its default folder in the model.
-> Note this will be renamed to `createRelationship` in the next version.
 
 ````js
-model.addRelationship(relationship-type, name, source, target);
+model.createRelationship(relationship-type, name, source, target);
 ````
 
-Create and add a new relationshipto a given folder in the model:
+Create and add a new relationship to a given folder in the model:
 
 ````js
-model.addRelationship(relationship-type, name, source, target, folder);
+model.createRelationship(relationship-type, name, source, target, folder);
 ````
 
 Use the kebab-case type of the relationship and provide a name (can be "") and the source and target components. Example:
 
 ````js
-var actor = model.addElement("business-actor", "Oscar");
-var role = model.addElement("business-role", "Cat");
-var relationship = model.addRelationship("assignment-relationship", "Assigned to", actor, role);
+var actor = model.createElement("business-actor", "Oscar");
+var role = model.createElement("business-role", "Cat");
+var relationship = model.createRelationship("assignment-relationship", "Assigned to", actor, role);
 ````
 
 #### .createArchimateView()
