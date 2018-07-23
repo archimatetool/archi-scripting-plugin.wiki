@@ -1,17 +1,17 @@
 ## Table of contents
 | All Objects | Model | Relationships &<br> Connections | Folder | Visual Objects |
 | - | - | - | - | - |
-| [.id](#id)                       | [.purpose](#purpose)                   | [.source](#source) | .add()          | [.bounds](#bounds)       |
-| [.type](#type)                   | [.copy()](#copy)                       | [.target](#target) | .createFolder() | [.fillColor](#fillcolor) |
-| [.name](#name)                   | [.addElement()](#addelement)           |                    |                 | [.fontColor](#fontcolor) |
-| [.documentation](#documentation) | [.addRelationship()](#addrelationship) |                    |                 | [.lineColor](#linecolor) |
-| [.prop()](#prop)                 | .createArchimateView()                 |                    |                 | [.lineWidth](#linewidth) |
-| [.removeProp()](#removeprop)     | .createSketchView()                    |                    |                 | [.fontSize](#fontsize)   |
-| [.delete()](#delete)             | .createCanvasView()                    |                    |                 | [.fontName](#fontname)   |
-| [.model](#model)                 | [.openInUI()](#openinui)               |                    |                 | [.fontStyle](#fontstyle) |
-|                                  | [.save()](#save)                       |                    |                 | [.concept](#concept)     |
-|                                  | [.setAsCurrent()](#setascurrent)       |                    |                 | [.view](#view)           |
-|                                  |                                        |                    |                 |                          |
+| [.id](#id)                       | [.purpose](#purpose)                          | [.source](#source) | [.add()](#add)                   | [.bounds](#bounds)       |
+| [.type](#type)                   | [.copy()](#copy)                              | [.target](#target) | [.createFolder()](#createfolder) | [.fillColor](#fillcolor) |
+| [.name](#name)                   | [.addElement()](#addelement)                  |                    |                                  | [.fontColor](#fontcolor) |
+| [.documentation](#documentation) | [.addRelationship()](#addrelationship)        |                    |                                  | [.lineColor](#linecolor) |
+| [.prop()](#prop)                 | [.createArchimateView()](#createarchimateiew) |                    |                                  | [.lineWidth](#linewidth) |
+| [.removeProp()](#removeprop)     | [.createSketchView()](#createsketchview)      |                    |                                  | [.fontSize](#fontsize)   |
+| [.delete()](#delete)             | [.createCanvasView()](#createcanvasview)      |                    |                                  | [.fontName](#fontname)   |
+| [.model](#model)                 | [.openInUI()](#openinui)                      |                    |                                  | [.fontStyle](#fontstyle) |
+|                                  | [.save()](#save)                              |                    |                                  | [.concept](#concept)     |
+|                                  | [.setAsCurrent()](#setascurrent)              |                    |                                  | [.view](#view)           |
+|                                  |                                               |                    |                                  |                          |
 
 
 ---
@@ -146,6 +146,28 @@ var actor = model.addElement("business-actor", "Oscar");
 var role = model.addElement("business-role", "Cat");
 var relationship = model.addRelationship("assignment-relationship", "Assigned to", actor, role);
 ````
+
+#### .createArchimateView()
+Create a new ArchiMate View in the model.
+
+Create and add a new view (to the default folder) in the model:
+
+````js
+model.createArchimateView(name);
+````
+
+Create and add a new view to a given folder in the model:
+
+````js
+model.createArchimateView(name, folder);
+````
+
+Examples:
+````js
+var view = model.createArchimateView("New Archimate View");
+var view2 = model.createArchimateView("Archimate View", myFolder);
+````
+
 
 #### .openInUI()
 Open the model in the UI (Models Tree).
