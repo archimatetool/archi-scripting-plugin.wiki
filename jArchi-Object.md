@@ -255,6 +255,23 @@ object.target // => return the concept which is the target of the relationship
 object.target = aConcept // => set the target using a Concept 
 ```
 
+### Folder
+>Attributes and methods described in this section are available only on Folders in the Models Tree
+
+#### .add()
+Add a concept to this folder. If the concept already has a parent then the concept is moved to this folder.
+
+```js
+folder.add(concept);
+```
+
+Example:
+
+```js
+var concept = ....; Reference to an existing concept
+var folder = $(".folder.My Folder").first(); // Find folder called "My Folder" 
+folder.add(concept); // Move the concept to this folder
+```
 
 ### Visual Objects
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
