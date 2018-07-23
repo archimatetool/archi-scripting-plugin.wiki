@@ -105,7 +105,7 @@ jArchi Object methods focus on:
 >Note: It is still unclear to me how deletions should be handled. Should we call a `delete()` method on jArchi Object or should we call a `remove(object)` method on `model`. The later would open the way to moving objects from one model to another.
 
 ### More
-See [[this page|jArchi-API-Documentation]] for full API documentation.
+See [[this page|jArchi-API-Overview]] for an overview of the API documentation.
 
 ## What you can and can't do with jArchi
 ### Focus is on model content
@@ -126,7 +126,7 @@ var bp = $(selection).filter('business-process').first();
 console.log('Here is the list of services supporting ', bp.name);
 
 $(bp).inRels('serving-relationship').each(function(r) {
-    if(r.source.type === "ApplicationService") {
+    if(r.source.type === "application-service") {
         console.log(' - ', r.name);
     }
 });
