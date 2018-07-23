@@ -168,6 +168,28 @@ var view = model.createArchimateView("New Archimate View");
 var view2 = model.createArchimateView("Archimate View", myFolder);
 ````
 
+#### .createSketchView()
+Create a new Sketch View in the model.
+
+Create and add a new view (to the default folder) in the model:
+
+````js
+model.createSketchView(name);
+````
+
+Create and add a new view to a given folder in the model:
+
+````js
+model.createSketchView(name, folder);
+````
+
+Examples:
+````js
+var view = model.createSketchView("New Sketch View");
+var view2 = model.createSketchView("Sketch View", myFolder);
+````
+
+
 
 #### .openInUI()
 Open the model in the UI (Models Tree).
