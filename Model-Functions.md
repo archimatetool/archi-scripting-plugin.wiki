@@ -45,7 +45,7 @@ Get the image data encoded as Base64 from a View.
 var view = ...; // A view reference
 var bytes = $.model.renderViewAsBase64(view, "PNG"); // Get bytes
 // Embed in a HTML string
-var html += "<html><body><p>" + view.name + "</p>" + "<img src=\"data:image/png;base64," + bytes + "\"></body></html>";
+var html = "<html><body><p>" + view.name + "</p>" + "<img src=\"data:image/png;base64," + bytes + "\"></body></html>";
 ```
 
 ```js
