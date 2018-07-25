@@ -35,6 +35,9 @@ A good start is to select a model in the Models Tree and run the "Anonymize" scr
 ## Select your Script Editor
 As jArchi scripts are JavaScript you should set your preferred code editor in Archi's Preferences. This is found in the "Scripting" tab of Preferences. Set the path to your preferred editor. An example is "C:\Program Files\Microsoft VS Code\Code.exe". You can edit the script by pressing the "Edit" button.
 
+## Running a Script
+To run a script you can either press the "Run Script" button in the Scripts Manager or select the script from the "Scripts" context menu (right-click) available in the Models Tree or in a diagram view.
+
 ## Organise your Scripts
 You can add new folders and files in the Scripts Manager as well as organising them with drag and drop. You can drag and drop files from the desktop to the Scripts Manager with the option to either copy them or link to them.
 
