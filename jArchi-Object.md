@@ -1,23 +1,50 @@
 ## Table of contents
-| All Objects | Model | Relationships &<br> Connections | Folder | Visual Objects |
-| - | - | - | - | - |
-| [.id](#id)                       | [.purpose](#purpose)                           | [.source](#source) | [.add()](#add)                   | [.bounds](#bounds)       |
-| [.type](#type)                   | [.copy()](#copy)                               | [.target](#target) | [.createFolder()](#createfolder) | [.fillColor](#fillcolor) |
-| [.name](#name)                   | [.createElement()](#createelement)             |                    |                                  | [.fontColor](#fontcolor) |
-| [.documentation](#documentation) | [.createRelationship()](#createrelationship)   |                    |                                  | [.lineColor](#linecolor) |
-| [.prop()](#prop)                 | [.createArchimateView()](#createarchimateview) |                    |                                  | [.lineWidth](#linewidth) |
-| [.removeProp()](#removeprop)     | [.createSketchView()](#createsketchview)       |                    |                                  | [.fontSize](#fontsize)   |
-| [.delete()](#delete)             | [.createCanvasView()](#createcanvasview)       |                    |                                  | [.fontName](#fontname)   |
-| [.model](#model)                 | [.openInUI()](#openinui)                       |                    |                                  | [.fontStyle](#fontstyle) |
-|                                  | [.save()](#save)                               |                    |                                  | [.concept](#concept)     |
-|                                  | [.setAsCurrent()](#setascurrent)               |                    |                                  | [.view](#view)           |
-|                                  |                                                |                    |                                  |                          |
+
+#### All Objects
+[.id](#id)  
+[.type](#type)  
+[.name](#name)  
+[.documentation](#documentation)  
+[.prop()](#prop)  
+[.removeProp()](#removeprop)  
+[.delete()](#delete)  
+[.model](#model)  
+
+#### Model
+[.purpose](#purpose)  
+[.copy()](#copy)  
+[.createElement()](#createelement)  
+[.createRelationship()](#createrelationship)  
+[.createArchimateView()](#createarchimateview)  
+[.createSketchView()](#createsketchview)  
+[.createCanvasView()](#createcanvasview)  
+[.openInUI()](#openinui)  
+[.save()](#save)  
+[.setAsCurrent()](#setascurrent)  
+
+#### Relationships & Connections
+[.source](#source)  
+[.target](#target)  
+
+#### Folder
+[.add()](#add)  
+[.createFolder()](#createfolder)  
+
+#### Visual Objects
+[.bounds](#bounds)  
+[.fillColor](#fillcolor)  
+[.fontColor](#fontcolor)  
+[.lineColor](#linecolor)  
+[.lineWidth](#linewidth)  
+[.fontSize](#fontsize)  
+[.fontName](#fontname)  
+[.fontStyle](#fontstyle)  
+[.view](#view)  
 
 ---
-# jArchi Object
-## Methods
+
 ### All Objects
->Attributes and methods described in this section are available on all jArchi Objects instances
+>Attributes and methods described in this section are available on all jArchi Object instances
 
 #### .id
 Get object's id. This attribute is read-only.
