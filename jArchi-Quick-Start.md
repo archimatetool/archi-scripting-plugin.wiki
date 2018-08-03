@@ -6,7 +6,7 @@ This is a very brief introduction to jArchi to help you get going.
 
 ## Install the jArchi plug-in
 
-**Note - the jArchi beta binary distribution is only available for Archi donators and contributors. Please read this [blog post](https://blog.archimatetool.com/2018/07/02/jarchi/).**
+**Note - the jArchi beta binary distribution is only available for Archi donators and contributors. Please read this [blog post](https://www.archimatetool.com/blog/2018/07/02/jarchi/).**
 
 #### Requirements
 jArchi requires Archi version 4.2 or later.
