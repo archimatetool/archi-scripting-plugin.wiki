@@ -31,9 +31,9 @@
 [.createFolder()](#createfolder)  
 
 #### View
-[.createObject()](#createobject)
-[.add(element)](#addelement)
-[.add(relation)](#addrelation)
+[.createObject()](#createobject)  
+[.add(element)](#addelement)  
+[.add(relation](#addrelation)  
 
 #### Visual Objects
 [.bounds](#bounds)  
@@ -338,7 +338,7 @@ var note = visualObject.createObject("note", 10, 200, -1, -1);
 ```
 
 #### .add(element)
-Create and return a new visual object of referencing an ArchiMate element with given bounds. This method can also be used on a Visual Object.
+Create and return a new visual object referencing an ArchiMate element with given bounds. This method can also be used on a Visual Object.
 
 `element` is an existing ArchiMate element.
 
@@ -354,6 +354,22 @@ var object= archimateView.add(businessActor, 10, 200, -1, -1);
 var object= groupObject.add(businessActor, 10, 200, -1, -1);
 ```
 
+#### .add(relationship)
+Create and return a new visual object referencing an ArchiMate relationship.
+
+`relationship` is an existing ArchiMate relationship.
+
+```js
+add(relationship, sourceDiagramComponent, targetDiagramComponent) 
+```
+
+Example:
+
+```js
+var object1 = archimateView.add(actor, 10, 10, -1, -1);
+var object2 = archimateView.add(role, 200, 10, -1, -1);
+var connection = archimateView.add(relationship, object1, object2);
+```
 
 ### Visual Objects
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
