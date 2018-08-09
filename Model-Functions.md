@@ -3,6 +3,7 @@ The following functions work on the `$.model` global variable.
 ## Table of contents
 * [.create()](#create)
 * [.load()](#load)
+* [.isAllowedRelationship()](#isallowedrelationship)
 * [.renderViewAsBase64()](#renderviewasbase64)
 
 ---
@@ -25,6 +26,19 @@ Load a model from file:
 var myModel = $.model.load("/path/test.archimate");
 myModel.setAsCurrent(); // Set it to be the current model ("model")
 model.openInUI(); // Open it in the UI (Models Tree)
+```
+
+## .isAllowedRelationship()
+
+Return true if a relationship type is allowed between two concepts
+
+```js
+isAllowedRelationship(relationship-type, source-concept-type, target-concept-type)
+```
+Example:
+
+```js
+var isAllowed = isAllowedRelationship("assignment-relationship", "business-actor", "business-role")
 ```
 
 ## .renderViewAsBase64()
