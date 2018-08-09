@@ -32,6 +32,8 @@
 
 #### View
 [.createObject()](#createobject)
+[.add(element)](#addelement)
+[.add(relation)](#addrelation)
 
 #### Visual Objects
 [.bounds](#bounds)  
@@ -318,7 +320,7 @@ folder.createFolder("Processes"); // Create a sub-folder called Processes
 >Methods described in this section are are available only on Views - ArchiMate, Sketch and Canvas Views.
 
 #### .createObject()
-Create and return a new visual object of type with given bounds.
+Create and return a new visual object of type with given bounds. This method can also be used on a Visual Object.
 
 `type` can be one of "note" or "group"
 
@@ -331,7 +333,27 @@ Example:
 ```js
 var note = archimateView.createObject("note", 10, 200, -1, -1);
 note.setText("This is a note.\n\nHello World!");
+
+var note = visualObject.createObject("note", 10, 200, -1, -1);
 ```
+
+#### .add(element)
+Create and return a new visual object of referencing an ArchiMate element with given bounds. This method can also be used on a Visual Object.
+
+`element` is an existing ArchiMate element.
+
+```js
+add(element, x, y, width, height) 
+```
+
+Example:
+
+```js
+var object= archimateView.add(businessActor, 10, 200, -1, -1);
+
+var object= groupObject.add(businessActor, 10, 200, -1, -1);
+```
+
 
 ### Visual Objects
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
