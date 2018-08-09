@@ -33,7 +33,7 @@
 #### View
 [.createObject()](#createobject)  
 [.add(element)](#addelement)  
-[.add(relationship](#addrelation)  
+[.add(relationship)](#addrelation)  
 
 #### Visual Objects
 [.bounds](#bounds)  
