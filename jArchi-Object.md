@@ -30,6 +30,9 @@
 [.add()](#add)  
 [.createFolder()](#createfolder)  
 
+#### View
+[.createObject()](#createobject)
+
 #### Visual Objects
 [.bounds](#bounds)  
 [.fillColor](#fillcolor)  
@@ -309,6 +312,25 @@ Example:
 ```js
 var folder = $(".folder.Business").first(); // Find folder called "Business" 
 folder.createFolder("Processes"); // Create a sub-folder called Processes
+```
+
+### View
+>Methods described in this section are are available only on Views - ArchiMate, Sketch and Canvas Views.
+
+#### .createObject()
+Create and return a new visual object of type with given bounds.
+
+`type` can be one of "note" or "group"
+
+```js
+createObject(type, x, y, width, height) 
+```
+
+Example:
+
+```js
+var note = archimateView.createObject("note", 10, 200, -1, -1);
+note.setText("This is a note.\n\nHello World!");
 ```
 
 ### Visual Objects
