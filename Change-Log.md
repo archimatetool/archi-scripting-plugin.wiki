@@ -1,15 +1,24 @@
+### Version 0.4.0 (beta 4) - August 9 2018
+- Add new examples to premium content
+- Add $.model.isAllowedRelationship(relationshipType, conceptType, conceptType)
+- Add createObject(type, x, y, width, height) function to View and View Objects
+- Add add(element, x, y, width, height) function to View and View Objects
+- Add add(relation, sourceDiagramComponent, targetDiagramComponent) to View
+- concept.setType(type) now copies documentation
+
+
 ### Version 0.3.0 (beta 3) - July 23 2018
 - Add new examples to premium content
-- Add Model#createArchimateView()
-- Add Model#createSketchView()
-- Add Model#createCanvasView()
+- Add model.createArchimateView(name)
+- Add model.createSketchView(name)
+- Add model.createCanvasView(name)
 - getType() now returns kebab-case class name
 - Relationship setSource() and setTarget() now updates all view instances of connections
-- Rename Model#addElement() and Model#addRelationship() to Model#createElement() and Model#createRelationship()
-- Added Folder#add(concept) and Folder#createFolder(name)
+- Rename model.addElement() and model.addRelationship() to model.createElement() and model.createRelationship()
+- Added folder.add(concept) and folder.createFolder(name)
 - Rename DiagramComponent#getDiagramModel() to DiagramComponent#getView()
 - Console.log() can print JavaScript map-type objects (example - "{x:10 y:20}")
-- Use a map of options (scale, margin) for $.model#renderViewAsBase64()
+- Use a map of options (scale, margin) for $.model.renderViewAsBase64(options)
 - Show script name in Undo/Redo menu
 - Scripts Manager sorts properly alphabetically on Linux
 
