@@ -9,4 +9,5 @@
   * [[jArchi Object]]
   * [[Model Functions]]
   * [[The Console, Dialogs and Other Utilities]]
+* [[Community shared scripts]]
 * [[Change Log|Change-Log]]
