@@ -213,9 +213,10 @@ collection.filter(function(object) {return someBoolean}) // collection of object
 ````
 
 #### .not()
-Remove elements from the set of matched elements.
+Remove elements from the set of matched elements. Objects to remove can come from another collection of be determined through a selector.
 ````js
 collection.not(selector) // => collection of concepts that don't match the selector
+collection.not(otherCollection) // => collection of concepts that are not in the passed collection
 ````
 
 #### .has()
