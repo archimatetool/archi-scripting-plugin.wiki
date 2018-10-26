@@ -34,9 +34,12 @@
 [.createObject()](#createobject)  
 [.add(element)](#addelement)  
 [.add(relationship)](#addrelationship)  
+[.viewpoint](#viewpoint)  
+[.isAllowedConceptForViewpoint()](#isAllowedConceptForViewpoint)  
 
 #### Visual Objects
 [.bounds](#bounds)  
+[.opacity](#opacity)  
 [.fillColor](#fillcolor)  
 [.fontColor](#fontcolor)  
 [.lineColor](#linecolor)  
@@ -371,6 +374,24 @@ var object2 = archimateView.add(role, 200, 10, -1, -1);
 var connection = archimateView.add(relationship, object1, object2);
 ```
 
+#### .viewpoint
+Create and return a new visual object referencing an ArchiMate relationship.
+
+`relationship` is an existing ArchiMate relationship.
+
+```js
+add(relationship, sourceDiagramComponent, targetDiagramComponent) 
+```
+
+Example:
+
+```js
+var object1 = archimateView.add(actor, 10, 10, -1, -1);
+var object2 = archimateView.add(role, 200, 10, -1, -1);
+var connection = archimateView.add(relationship, object1, object2);
+```
+
+
 ### Visual Objects
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
 >Colors are coded as hex triplet (red, green, blue) with a leading hash. For example red is coded as "#ff0000".
@@ -382,6 +403,13 @@ Get/set the bounds of a visual object (box). Setting width and height to -1 sets
 diagramObject.bounds = {x: 10, y: 10, width: 120, height: 55};
 diagramObject.bounds = {x: 10, y: 10, width: -1, height: -1};
 diagramObject.bounds = {x: 10, y: 10};
+```
+
+#### .opacity
+Get/set the opacity of a visual object (box). Does nothing on connections. Value range 0-255.
+
+```js
+diagramObject.opacity = 100; // Sets opacity to half
 ```
 
 #### .fillColor
