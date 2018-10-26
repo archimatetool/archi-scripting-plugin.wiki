@@ -1,3 +1,11 @@
+### Version 0.4.1 (beta 4) - October 26 2018
+- Calling exit() now exits gracefully with a message to console log
+- Add getOpacity() and setOpacity() to View Objects
+- setBounds() now returns self
+- Add setViewpoint(id) and getViewpoint() to ArchiMate Views
+- Add isAllowedConceptForViewpoint(conceptName) to ArchiMate Views
+
+
 ### Version 0.4.0 (beta 4) - August 9 2018
 - Add new examples to premium content
 - Add $.model.isAllowedRelationship(relationshipType, conceptType, conceptType)
