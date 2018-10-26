@@ -363,7 +363,7 @@ Create and return a new visual object referencing an ArchiMate relationship.
 `relationship` is an existing ArchiMate relationship.
 
 ```js
-add(relationship, sourceDiagramComponent, targetDiagramComponent) 
+add(relationship, sourceDiagramComponent, targetDiagramComponent); 
 ```
 
 Example:
@@ -375,20 +375,61 @@ var connection = archimateView.add(relationship, object1, object2);
 ```
 
 #### .viewpoint
-Create and return a new visual object referencing an ArchiMate relationship.
+Get/set the Viewpoint of an ArchiMate View.
 
-`relationship` is an existing ArchiMate relationship.
+Allowed viewpoint identifier strings that can be set:
 
-```js
-add(relationship, sourceDiagramComponent, targetDiagramComponent) 
 ```
+application_cooperation
+application_usage
+business_process_cooperation
+capability
+goal_realization
+implementation_deployment
+implementation_migration
+information_structure
+layered
+migration
+motivation
+organization
+outcome_realization
+physical
+product
+project
+requirements_realization
+resource
+service_realization
+stakeholder
+strategy
+technology
+technology_usage
+```
+
+Setting the viewpoint identifier to the empty string "" sets it to no viewpoint.
+
+The returned viewpoint JS object consists of the viewpoint ID and the human readable name.
 
 Example:
 
 ```js
-var object1 = archimateView.add(actor, 10, 10, -1, -1);
-var object2 = archimateView.add(role, 200, 10, -1, -1);
-var connection = archimateView.add(relationship, object1, object2);
+archimateView.viewpoint = "implementation_deployment";
+var vp = archimateView.viewpoint;
+var id = vp.id;
+var name = vp.name;
+```
+
+#### .isAllowedConceptForViewpoint()
+
+```js
+archimateView.isAllowedConceptForViewpoint(conceptName)
+```
+
+Return true if the given concept is allowed in the current Viewpoint of an ArchiMate View.
+
+Example:
+
+```js
+var isallowed = archimateView.isAllowedConceptForViewpoint("business-actor"));
 ```
 
 
