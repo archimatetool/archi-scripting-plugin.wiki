@@ -1,4 +1,4 @@
-### Version 0.4.1 (beta 4) - October 26 2018
+### Version 0.4.1 - October 26 2018
 - Calling exit() now exits gracefully with a message to console log
 - Add getOpacity() and setOpacity() to View Objects
 - setBounds() now returns self
@@ -6,7 +6,7 @@
 - Add isAllowedConceptForViewpoint(conceptName) to ArchiMate Views
 
 
-### Version 0.4.0 (beta 4) - August 9 2018
+### Version 0.4.0 - August 9 2018
 - Add new examples to premium content
 - Add $.model.isAllowedRelationship(relationshipType, conceptType, conceptType)
 - Add createObject(type, x, y, width, height) function to View and View Objects
@@ -15,7 +15,7 @@
 - concept.setType(type) now copies documentation
 
 
-### Version 0.3.0 (beta 3) - July 23 2018
+### Version 0.3.0 - July 23 2018
 - Add new examples to premium content
 - Add model.createArchimateView(name)
 - Add model.createSketchView(name)
@@ -31,7 +31,7 @@
 - Scripts Manager sorts properly alphabetically on Linux
 
 
-### Version 0.2.0 (beta 2) - July 12 2018
+### Version 0.2.0 - July 12 2018
 
 - Add new examples to premium content
 - Rename getArchimateConcept() to getConcept()
@@ -43,6 +43,6 @@
 - Fix drag and drop not working at top level in Scripts Manager
 
 
-### Version 0.1.0 (beta 1) - July 2 2018
+### Version 0.1.0 - July 2 2018
 
 - First beta release
