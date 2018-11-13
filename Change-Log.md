@@ -1,3 +1,7 @@
+### Under development
+- find() no longer returns connected relationships on diagram components
+
+
 ### Version 0.4.1 - October 26 2018
 - Calling exit() now exits gracefully with a message to console log
 - Add getOpacity() and setOpacity() to View Objects
