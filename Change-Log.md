@@ -1,5 +1,7 @@
-### Under development
+### Version 0.4.2 - February 01 201
 - find() no longer returns connected relationships on diagram components
+- Don't scale exported images x2 on hires screens
+- Fix exception on activating scripts menu if the user scripts directory does not exist
 
 
 ### Version 0.4.1 - October 26 2018
