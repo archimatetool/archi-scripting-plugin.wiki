@@ -1,4 +1,9 @@
-### Version 0.4.2 - February 01 201
+### Version 0.4.3 - February 12 2019
+- Don't show hidden files in Scripts Manager
+- Fix regression of exported images x2 on hires screens on Windows
+
+
+### Version 0.4.2 - February 01 2019
 - find() no longer returns connected relationships on diagram components
 - Don't scale exported images x2 on hires screens
 - Fix exception on activating scripts menu if the user scripts directory does not exist
