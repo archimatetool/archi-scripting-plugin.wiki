@@ -47,6 +47,7 @@
 [.fontSize](#fontsize)  
 [.fontName](#fontname)  
 [.fontStyle](#fontstyle)  
+[.concept](#concept)  
 [.view](#view)  
 
 ---
