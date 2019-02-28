@@ -30,7 +30,7 @@
 [.add()](#add)  
 [.createFolder()](#createfolder)  
 
-#### View
+#### View (Diagram)
 [.createObject()](#createobject)  
 [.add(element)](#addelement)  
 [.add(relationship)](#addrelationship)  
@@ -48,7 +48,7 @@
 [.fontName](#fontname)  
 [.fontStyle](#fontstyle)  
 [.concept](#concept)  
-[.view](#_view)  
+[.view](#view)  
 
 ---
 
@@ -320,7 +320,7 @@ var folder = $(".folder.Business").first(); // Find folder called "Business"
 folder.createFolder("Processes"); // Create a sub-folder called Processes
 ```
 
-### View
+### View (Diagram)
 >Methods described in this section are are available only on Views - ArchiMate, Sketch and Canvas Views.
 
 #### .createObject()
@@ -523,7 +523,7 @@ var concept = object.concept; // => given that object is a View Object, return t
 var concept = connection.concept; // => given that connection is a View Connection, return the related ArchiMate concept
 ```
 
-#### ._view
+#### .view
 Get the view that contains this visual object (box or connection).
 ```js
 var view = object.view; // => given that object is a View Object, return the containing View
