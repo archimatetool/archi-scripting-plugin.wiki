@@ -48,7 +48,7 @@
 [.fontName](#fontname)  
 [.fontStyle](#fontstyle)  
 [.concept](#concept)  
-[.view](#view)  
+[.view](#_view)  
 
 ---
 
@@ -523,7 +523,7 @@ var concept = object.concept; // => given that object is a View Object, return t
 var concept = connection.concept; // => given that connection is a View Connection, return the related ArchiMate concept
 ```
 
-#### .view
+#### ._view
 Get the view that contains this visual object (box or connection).
 ```js
 var view = object.view; // => given that object is a View Object, return the containing View
