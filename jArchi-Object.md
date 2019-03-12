@@ -38,6 +38,7 @@
 [.isAllowedConceptForViewpoint()](#isAllowedConceptForViewpoint)  
 
 #### Visual Objects
+[.add(element)](#addelement)  
 [.bounds](#bounds)  
 [.opacity](#opacity)  
 [.fillColor](#fillcolor)  
@@ -437,6 +438,21 @@ var isallowed = archimateView.isAllowedConceptForViewpoint("business-actor"));
 ### Visual Objects
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
 >Colors are coded as hex triplet (red, green, blue) with a leading hash. For example red is coded as "#ff0000".
+
+#### .add(element)
+Create and return a new nested visual object referencing an ArchiMate element with given bounds.
+
+`element` is an existing ArchiMate element.
+
+```js
+add(element, x, y, width, height) 
+```
+
+Example:
+
+```js
+var object= groupObject.add(businessActor, 10, 200, -1, -1);
+```
 
 #### .bounds
 Get/set the bounds of a visual object (box). Setting width and height to -1 sets default width and height. x, y, width and height are optional
