@@ -6,5 +6,5 @@
   * [[Model Functions]]
   * [[The Console, Dialogs and Other Utilities]]
 * [[Community shared scripts]]
-* [[Optimising-Your-Script-and-Runtime-Considerations]]
+* [[Optimising Your Script and Runtime Considerations]]
 * [[Change Log|Change-Log]]
