@@ -6,7 +6,7 @@ However, there are some things that can be done to alleviate the problem.
 
 ## Scripting
 
-- Avoid writing to the console too many times. Too many `console.log()`, `console.print()`, and `console.println()` commands can slow things down, especially if these are in a looped operation that is repeated many times.
+- Avoid writing to the console too many times. Too many `console.log()`, `console.print()`, and `console.println()` commands can slow things down, especially if these are in a looped operation that is repeated many times. In fact, closing the Console will speed things up if you write to it many times.
 
 
 ## Archi Setup
