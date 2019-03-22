@@ -1,3 +1,10 @@
+### Version 0.4.4 - March 22 2019
+- Add getPath() to ArchimateModelProxy
+- Add getters and setters for Access Type and Influence Strength
+- [Console] Add Scroll Lock option and add new Toolbar icons
+- Add option to refresh UI when running a script
+
+
 ### Version 0.4.3 - February 12 2019
 - Don't show hidden files in Scripts Manager
 - Fix regression of exported images x2 on hires screens on Windows
