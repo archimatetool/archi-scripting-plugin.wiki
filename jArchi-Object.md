@@ -18,6 +18,7 @@
 [.createArchimateView()](#createarchimateview)  
 [.createSketchView()](#createsketchview)  
 [.createCanvasView()](#createcanvasview)  
+[.getPath()](#getpath)  
 [.openInUI()](#openinui)  
 [.save()](#save)  
 [.setAsCurrent()](#setascurrent)  
