@@ -27,6 +27,10 @@
 [.source](#source)  
 [.target](#target)  
 
+#### Relationships
+[.accessType](#accesstype)  
+[.influenceStrength](#influencestrength)  
+
 #### Folder
 [.add()](#add)  
 [.createFolder()](#createfolder)  
