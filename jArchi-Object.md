@@ -300,6 +300,45 @@ object.target // => return the concept which is the target of the relationship
 object.target = aConcept // => set the target using a Concept 
 ```
 
+### Relationships
+>Attributes and methods described in this section are available only on ArchiMate Relationships
+
+#### .accessType
+Applies only to Access Relationships.
+
+Get/set the access type of an Access Relationship.
+
+Allowed types - "access", "read", "write", "readwrite"
+```js
+// Getters
+var type = relation.getAccessType();
+var type = relation.accessType;
+var type = selection.attr("access-type");
+
+// Setters
+relation.setAccessType("write");
+relation.accessType = "access";
+selection.attr("access-type", "readwrite");
+```
+
+#### .influenceStrength
+Applies only to Influence Relationships.
+
+Get/set the strength of an Influence Relationship.
+
+Any string is allowed.
+```js
+// Getters
+var strength = relation.getInfluenceStrength();
+var strength = relation.influenceStrength;
+var strength = selection.attr("influence-strength");
+
+// Setters
+relation.setInfluenceStrength("++");
+relation.influenceStrength = "++";
+selection.attr("influence-strength", "+++");
+```
+
 ### Folder
 >Attributes and methods described in this section are available only on Folders in the Models Tree
 
