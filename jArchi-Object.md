@@ -244,6 +244,12 @@ var view = model.createCanvasView("New Canvas View");
 var view2 = model.createCanvasView("Canvas View", myFolder);
 ````
 
+#### .getPath()
+Return the path to the file location of the model, or null if not saved.
+```js
+var filePath = model.getPath();
+```
+
 #### .openInUI()
 Open the model in the UI (Models Tree).
 ```js
