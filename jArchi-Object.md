@@ -117,6 +117,10 @@ folder.delete() // => A folder, with variable name, `folder`, is removed from th
 ```
 
 Note - a model cannot be deleted in this way.
+Note - an object that is a diagram connection cannot be deleted from the model in this way (it will just remove it from the diagram). To remove a diagram selected `object` you need to use .concept like this:
+```
+obj.concept.delete();
+```
 
 See also [[Creating and Deleting Objects]]
 
