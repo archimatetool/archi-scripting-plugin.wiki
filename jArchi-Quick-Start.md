@@ -9,7 +9,7 @@ This is a very brief introduction to jArchi to help you get going.
 **Note - the jArchi beta binary distribution is only available for Archi donators and contributors. Please read this [blog post](https://www.archimatetool.com/blog/2018/07/02/jarchi/).**
 
 #### Requirements
-jArchi requires Archi version 4.2 or later.
+jArchi requires Archi version 4.4 or later.
 
 #### Installation
 1. Once you have downloaded the jArchi plug-in zip file, run Archi in administrator mode (On Windows, right-click the Archi program file or shortcut and select "Run as Administrator"). On Mac and Linux you may not need to do this if you have write access permission to Archi's installation.
