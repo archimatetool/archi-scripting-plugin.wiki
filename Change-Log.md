@@ -1,3 +1,10 @@
+### Version 0.4.5 - April 16 2019
+- Fix setOpacity() not put on Undo/Redo Command Stack (regression in 0.4.4)
+- Set the current active part on startup if available
+- CurrentModel throws exception if model is null in UI (this is better than a NPE)
+- Console View moves Caret to end of text
+
+
 ### Version 0.4.4 - March 22 2019
 - Add getPath() to ArchimateModelProxy
 - Add getters and setters for Access Type and Influence Strength
