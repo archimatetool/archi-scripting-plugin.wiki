@@ -22,7 +22,7 @@ Please note that the example scripts are only available in the download version.
 
 From the Scripts Manager click the "Restore Example Scripts" button. Example jArchi scripts will be copied to the Scripts Manager in an "examples" folder.
 
-![restore_examples](https://user-images.githubusercontent.com/600504/42989706-8ed55c80-8bf8-11e8-9bc5-ff91e1665851.png)
+![restore_examples](https://user-images.githubusercontent.com/600504/57181605-ea307880-6e8d-11e9-90ef-05a16b10e2db.png)
 
 You can run each script by double-clicking it or clicking the "Run Script" button.
 
@@ -40,6 +40,12 @@ To run a script you can either press the "Run Script" button in the Scripts Mana
 
 ## Organise your Scripts
 You can add new folders and files in the Scripts Manager as well as organising them with drag and drop. You can drag and drop files from the desktop to the Scripts Manager with the option to either copy them or link to them.
+
+## Scripts Manager Options
+### Refresh UI When Running Script
+This is a menu item under the local menu (the little triangle) in the Scripts Manager toolbar. Normally, when long running scripts are run the UI is not updated and, if you are writing to console.log("message"), you won't see the console update until the script has finished. Enabling this allows the UI to be periodically updated in the background and so messages are written to the console in real time. NOTE - As the whole of the Archi UI is updated do not perform any actions that might affect the running of the script.
+
+![option1](https://user-images.githubusercontent.com/600504/57181727-316b3900-6e8f-11e9-9cfe-a8d89356298f.png)
 
 ## The Scripts Console
 Script output messages and error messages can be seen in the Scripts Console. The Scripts Console can be toggled on or off by pressing the "Show Console" button in the Scripts Manager.
