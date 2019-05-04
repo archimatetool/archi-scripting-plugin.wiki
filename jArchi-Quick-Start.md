@@ -43,7 +43,9 @@ You can add new folders and files in the Scripts Manager as well as organising t
 
 ## Scripts Manager Options
 ### Refresh UI When Running Script
-This is a menu item under the local menu (the little triangle) in the Scripts Manager toolbar. Normally, when long running scripts are run the UI is not updated and, if you are writing to console.log("message"), you won't see the console update until the script has finished. Enabling this allows the UI to be periodically updated in the background and so messages are written to the console in real time. NOTE - As the whole of the Archi UI is updated as the script is run, the script will run slower.
+This is a menu item under the local menu (the little triangle) in the Scripts Manager toolbar. Normally, when long running scripts are run the UI is not updated and, if you are writing to console.log("message"), you won't see the console update until the script has finished. Enabling this allows the UI to be periodically updated in the background and so messages are written to the console in real time. Only
+
+NOTE - As the whole of the Archi UI is updated as the script is run, the script will run slower. Only enable this if you want to see console.log() messages in real-time on long-running scripts.
 
 ![option1](https://user-images.githubusercontent.com/600504/57181727-316b3900-6e8f-11e9-9cfe-a8d89356298f.png)
 
