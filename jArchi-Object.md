@@ -55,7 +55,7 @@
 [.fontStyle](#fontstyle)  
 [.concept](#concept)  
 [.view](#view)  
-
+[.text](#text)  
 ---
 
 ### All Objects
@@ -598,4 +598,12 @@ Get the view that contains this visual object (box or connection).
 ```js
 var view = object.view; // => given that object is a View Object, return the containing View
 var view = connection.view; // => given that connection is a View Connection, return the containing View
+```
+
+#### .text
+Get/set the text for a Note object
+```js
+var note = archimateView.createObject("note", 10, 200, -1, -1);
+note.setText("This is a note.");
+console.log(note.text);
 ```
