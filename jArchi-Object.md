@@ -36,14 +36,15 @@
 [.createFolder()](#createfolder)  
 
 #### View (Diagram)
-[.createObject()](#createobject)  
 [.add(element)](#addelement)  
 [.add(relationship)](#addrelationship)  
+[.createObject()](#createobject)  
 [.viewpoint](#viewpoint)  
 [.isAllowedConceptForViewpoint()](#isAllowedConceptForViewpoint)  
 
 #### Visual Objects
 [.add(element)](#addelement)  
+[.createObject()](#createobject)  
 [.bounds](#bounds)  
 [.opacity](#opacity)  
 [.fillColor](#fillcolor)  
@@ -380,38 +381,49 @@ folder.createFolder("Processes"); // Create a sub-folder called Processes
 >Methods described in this section are are available only on Views - ArchiMate, Sketch and Canvas Views.
 
 #### .createObject()
-Create and return a new visual object of type with given bounds. This method can also be used on a Visual Object.
+Create and return a new visual object of type with given bounds.
 
 `type` can be one of "note" or "group"
 
+`autoNest` optional boolean parameter. If true the diagram object will be nested inside of any existing diagram object whose bounds surrounds the new object's bounds.
+
+Setting width or height to -1 uses the default width and height.
+
 ```js
-createObject(type, x, y, width, height) 
+createObject(type, x, y, width, height)
+createObject(type, x, y, width, height, autoNest) 
 ```
 
 Example:
 
 ```js
-var note = archimateView.createObject("note", 10, 200, -1, -1);
+var note = archimateView.createObject("note", 10, 200, 200, 100, true);
 note.setText("This is a note.\n\nHello World!");
 
-var note = visualObject.createObject("note", 10, 200, -1, -1);
+var group = archimateView.createObject("group", 10, 200, -1, -1);
 ```
 
 #### .add(element)
-Create and return a new visual object referencing an ArchiMate element with given bounds. This method can also be used on a Visual Object.
+Create and return a new diagram object referencing an ArchiMate element with given bounds.
+
+This method only applies to ArchiMate Views.
 
 `element` is an existing ArchiMate element.
 
+`autoNest` optional boolean parameter. If true the diagram object will be nested inside of any existing diagram object whose bounds surrounds the new object's bounds.
+
+Setting width or height to -1 uses the default width and height.
+
 ```js
-add(element, x, y, width, height) 
+add(element, x, y, width, height)
+add(element, x, y, width, height, autoNest)
 ```
 
 Example:
 
 ```js
-var object= archimateView.add(businessActor, 10, 200, -1, -1);
-
-var object= groupObject.add(businessActor, 10, 200, -1, -1);
+var object= archimateView.add(businessActor, 10, 200, 150, 75);
+var object= archimateView.add(businessRole, 10, 200, -1, -1, true);
 ```
 
 #### .add(relationship)
@@ -420,14 +432,14 @@ Create and return a new visual object referencing an ArchiMate relationship.
 `relationship` is an existing ArchiMate relationship.
 
 ```js
-add(relationship, sourceDiagramComponent, targetDiagramComponent); 
+add(relationship, sourceDiagramComponent, targetDiagramComponent)
 ```
 
 Example:
 
 ```js
-var object1 = archimateView.add(actor, 10, 10, -1, -1);
-var object2 = archimateView.add(role, 200, 10, -1, -1);
+var object1 = archimateView.add(actor, 10, 10, 150, 70);
+var object2 = archimateView.add(role, 200, 10, 150, 70);
 var connection = archimateView.add(relationship, object1, object2);
 ```
 
@@ -499,6 +511,8 @@ Create and return a new nested visual object referencing an ArchiMate element wi
 
 `element` is an existing ArchiMate element.
 
+Setting width or height to -1 uses the default width and height.
+
 ```js
 add(element, x, y, width, height) 
 ```
@@ -507,6 +521,25 @@ Example:
 
 ```js
 var object= groupObject.add(businessActor, 10, 200, -1, -1);
+var object= groupObject.add(businessRole, 10, 200, 50, 70);
+```
+
+#### .createObject()
+Create and return a new visual object of type with given bounds.
+
+`type` can be one of "note" or "group"
+
+Setting width or height to -1 uses the default width and height.
+
+```js
+createObject(type, x, y, width, height)
+```
+
+Example:
+
+```js
+var group = archimateView.createObject("group", 10, 200, -1, -1); // Create top-level Group
+var note = group.createObject("note", 10, 10, 150, 70); // Add a Note in this Group
 ```
 
 #### .bounds
@@ -604,7 +637,7 @@ var view = connection.view; // => given that connection is a View Connection, re
 #### .text
 Get/set the text for a Note object
 ```js
-var note = archimateView.createObject("note", 10, 200, -1, -1);
+var note = archimateView.createObject("note", 10, 200, 150, 200);
 note.setText("This is a note.");
 console.log(note.text);
 ```
