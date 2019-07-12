@@ -1,3 +1,13 @@
+### Version 0.5.0 - July 12 2019
+- Add autoNest boolean option to ArchimateDiagramModelProxy.add(element, x, y, width, height, autoNest)
+- Add autoNest boolean option to DiagramModelProxy.createObject(type, x, y, width, height, autoNest)
+- Add Add Relative Bendpoints API to Connections
+- Allow selector of id # on model and add diagram object selectors
+- Improve EObjectProxyCollection methods' speed by using a LinkedHashSet
+- Ensure that source and target diagram components belong to the correct parent diagram model
+- Compare file names in menu and file viewer so that they are in alphabetical order on Mac
+- Improve the speed of script Undo/Redo if the Models Tree is open
+
 ### Version 0.4.5 - April 16 2019
 - Fix setOpacity() not put on Undo/Redo Command Stack (regression in 0.4.4)
 - Set the current active part on startup if available
