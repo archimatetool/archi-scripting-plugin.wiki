@@ -23,11 +23,9 @@
 [.save()](#save)  
 [.setAsCurrent()](#setascurrent)  
 
-#### Relationships & Connections
+#### Relationships
 [.source](#source)  
 [.target](#target)  
-
-#### Relationships
 [.accessType](#accesstype)  
 [.influenceStrength](#influencestrength)  
 
@@ -43,14 +41,13 @@
 [.isAllowedConceptForViewpoint()](#isAllowedConceptForViewpoint)  
 
 #### Visual Objects
-[.add(element)](#addelement)  
-[.createObject()](#createobject)  
+[.add(element)](#addelement2)  
+[.createObject()](#createobject2)  
 [.bounds](#bounds)  
 [.opacity](#opacity)  
 [.fillColor](#fillcolor)  
 [.fontColor](#fontcolor)  
 [.lineColor](#linecolor)  
-[.lineWidth](#linewidth)  
 [.fontSize](#fontsize)  
 [.fontName](#fontname)  
 [.fontStyle](#fontstyle)  
@@ -58,12 +55,23 @@
 [.view](#view)  
 [.text](#text)  
 
+#### Visual Connections
+[.source](#source2)  
+[.target](#target2)  
+[.lineWidth](#linewidth)  
+[.relativeBendpoints](#relativebendpoints)  
+[.addRelativeBendpoint()](#addrelativebendpoint)  
+[.deleteAllBendpoints()](#deleteallbendpoints)  
+[.deleteBendpoint()](#deletebendpoint)  
+
+
+
 ---
 
 ### All Objects
 >Attributes and methods described in this section are available on all jArchi Object instances
 
-#### .id
+#### .id 
 Get object's id. This attribute is read-only.
 ```js
 object.id // => AttributeValue
@@ -289,25 +297,22 @@ var myModel = model.load("path/test.archimate");
 myModel.setAsCurrent();
 ```
 
-### Relationships & Connections
->Attributes and methods described in this section are available only on ArchiMate Relationships and Diagram Connections
+### Relationships
+>Attributes and methods described in this section are available only on ArchiMate Relationships
 
 #### .source
 Get/set the source of an ArchiMate Relationship.
 ```js
-object.source // => return the concept which is the source of the relationship
-object.source = aConcept // => set the source using a Concept
+relation.source // => return the concept which is the source of the relationship
+relation.source = aConcept // => set the source using a Concept
 ```
 
 #### .target
 Get/set the target of an ArchiMate Relationship.
 ```js
-object.target // => return the concept which is the target of the relationship
-object.target = aConcept // => set the target using a Concept 
+relation.target // => return the concept which is the target of the relationship
+relation.target = aConcept // => set the target using a Concept 
 ```
-
-### Relationships
->Attributes and methods described in this section are available only on ArchiMate Relationships
 
 #### .accessType
 Applies only to Access Relationships.
@@ -506,7 +511,7 @@ var isallowed = archimateView.isAllowedConceptForViewpoint("business-actor"));
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
 >Colors are coded as hex triplet (red, green, blue) with a leading hash. For example red is coded as "#ff0000".
 
-#### .add(element)
+#### <a id="addelement2"></a> .add(element)
 Create and return a new nested visual object referencing an ArchiMate element with given bounds.
 
 `element` is an existing ArchiMate element.
@@ -524,7 +529,7 @@ var object= groupObject.add(businessActor, 10, 200, -1, -1);
 var object= groupObject.add(businessRole, 10, 200, 50, 70);
 ```
 
-#### .createObject()
+#### <a id="createobject2"/></a> .createObject()
 Create and return a new visual object of type with given bounds.
 
 `type` can be one of "note" or "group"
@@ -585,21 +590,11 @@ diagramObject.lineColor = "#00ff00"; // Sets line color to green
 diagramObject.lineColor = null; // Sets line color to default color.
 ```
 
-#### .lineWidth
-Get/set the connection line width. Has no effect on objects (boxes).
-
-```js
-diagramConnection.lineWidth = 1; // Sets line width to normal
-diagramConnection.lineWidth = 2; // Sets line width to medium
-diagramConnection.lineWidth = 3; // Sets line width to heavy
-```
-
 #### .fontSize
 Get/set the font size (height).
 
 ```js
 diagramObject.fontSize = 12;
-
 ```
 
 #### .fontName
@@ -607,7 +602,6 @@ Get/set the font name.
 
 ```js
 diagramObject.fontName= "Arial";
-
 ```
 
 #### .fontStyle
@@ -641,3 +635,104 @@ var note = archimateView.createObject("note", 10, 200, 150, 200);
 note.setText("This is a note.");
 console.log(note.text);
 ```
+
+### Visual Connections
+>Attributes and methods described in this section are available only on Diagram Connections
+
+#### <a id="source2"></a> .source
+Get the source of a Connection.
+```js
+connection.source // => return the diagram object/connection which is the source of the connection
+```
+
+#### <a id="target2"></a> .target
+Get the target of a Connection.
+```js
+connection.target // => return the diagram object/connection which is the target of the connection
+```
+
+#### .lineWidth
+Get/set the connection line width.
+
+```js
+connection.lineWidth = 1; // Sets line width to normal
+connection.lineWidth = 2; // Sets line width to medium
+connection.lineWidth = 3; // Sets line width to heavy
+```
+
+#### .relativeBendpoints
+
+Get the relative bendpoint positions of a connection.
+
+Returns an array list of bendpoints in this format:
+
+```
+endY:
+endX:
+startY:
+startX:
+```
+
+```js
+connection.relativeBendpoints
+```
+
+Example:
+
+```js
+var bendpoints = connection.getRelativeBendpoints();
+var bendpoints = connection.relativeBendpoints;
+```
+
+#### .addRelativeBendpoint()
+
+Add a bendpoint to a relative position on a connection at index position.
+
+```js
+connection.addRelativeBendpoint(bendpoint, index)
+```
+
+Example:
+
+```js
+// New bendpoint 1
+var bp1 = {
+    startX: 200,
+    startY: 200,
+    endX: 10,
+    endY: 10
+}
+
+// New bendpoint 2
+var bp2 = {
+    startX: 100,
+    startY: 100,
+    endX: 20,
+    endY: 30
+}
+
+// Select the first connection in an opened View
+var connection = selection.filter("relationship").first();
+
+// Add bendpoints at index positions
+connection.addRelativeBendpoint(bp1, 0);
+connection.addRelativeBendpoint(bp2, 1);
+```
+
+#### .deleteAllBendpoints()
+
+Delete all bendpoints on a connection.
+
+```js
+connection.deleteAllBendpoints()
+```
+
+#### .deleteBendpoint()
+
+Delete a bendpoint at index position on a connection.
+
+```js
+connection.deleteBendpoint(index)
+```
+
+Throws an `ArchiScriptException` if index position is out of bounds.
