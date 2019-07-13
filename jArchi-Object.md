@@ -77,6 +77,13 @@ Get object's id. This attribute is read-only.
 object.id // => AttributeValue
 ```
 
+Example:
+```js
+var objectID = diagramObject.id; // id of a visual diagram object
+var conceptID = diagramObject.concept.id; // id of the concept referenced by a visual diagram object
+var conceptID = businessActor.id;  // id of a concept
+```
+
 #### .type
 Get object's type (see [[jArchi Collection]] for a list of types). This attribute is writeable for ArchiMate concepts: changing its value will replace the concept itself and update all references. If setting the concept type would result in an illegal relationship, an exception is thrown.
 ```js
