@@ -1,6 +1,6 @@
-## Table of contents
+# Table of contents
 
-#### All Objects
+### All Objects
 [.id](#id)  
 [.type](#type)  
 [.name](#name)  
@@ -10,7 +10,7 @@
 [.delete()](#delete)  
 [.model](#model)  
 
-#### Model
+### Model
 [.purpose](#purpose)  
 [.copy()](#copy)  
 [.createElement()](#createelement)  
@@ -23,24 +23,24 @@
 [.save()](#save)  
 [.setAsCurrent()](#setascurrent)  
 
-#### Relationships
+### Relationships
 [.source](#source)  
 [.target](#target)  
 [.accessType](#accesstype)  
 [.influenceStrength](#influencestrength)  
 
-#### Folder
+### Folder
 [.add()](#add)  
 [.createFolder()](#createfolder)  
 
-#### View (Diagram)
+### View (Diagram)
 [.add(element)](#addelement)  
 [.add(relationship)](#addrelationship)  
 [.createObject()](#createobject)  
 [.viewpoint](#viewpoint)  
 [.isAllowedConceptForViewpoint()](#isAllowedConceptForViewpoint)  
 
-#### Visual Objects
+### Visual Objects
 [.add(element)](#addelement2)  
 [.createObject()](#createobject2)  
 [.bounds](#bounds)  
@@ -55,7 +55,7 @@
 [.view](#view)  
 [.text](#text)  
 
-#### Visual Connections
+### Visual Connections
 [.source](#source2)  
 [.target](#target2)  
 [.lineWidth](#linewidth)  
@@ -68,7 +68,7 @@
 
 ---
 
-### All Objects
+## All Objects
 >Attributes and methods described in this section are available on all jArchi Object instances
 
 #### .id 
@@ -141,7 +141,7 @@ var model = customer.model // => Returns the container model for `customer` obje
 var model = folder.model // => Returns the container model for `folder` object.
 ```
 
-### Model
+## Model
 >Attributes and methods described in this section are available on the model object
 
 #### .purpose
@@ -350,7 +350,7 @@ relation.influenceStrength = "++";
 selection.attr("influence-strength", "+++");
 ```
 
-### Folder
+## Folder
 >Attributes and methods described in this section are available only on Folders in the Models Tree
 
 #### .add()
@@ -382,7 +382,7 @@ var folder = $(".folder.Business").first(); // Find folder called "Business"
 folder.createFolder("Processes"); // Create a sub-folder called Processes
 ```
 
-### View (Diagram)
+## View (Diagram)
 >Methods described in this section are are available only on Views - ArchiMate, Sketch and Canvas Views.
 
 #### .createObject()
@@ -507,8 +507,9 @@ var isallowed = archimateView.isAllowedConceptForViewpoint("business-actor"));
 ```
 
 
-### Visual Objects
->Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject).
+## Visual Objects
+>Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject and DiagramModelConnection).
+
 >Colors are coded as hex triplet (red, green, blue) with a leading hash. For example red is coded as "#ff0000".
 
 #### <a id="addelement2"></a> .add(element)
@@ -529,7 +530,7 @@ var object= groupObject.add(businessActor, 10, 200, -1, -1);
 var object= groupObject.add(businessRole, 10, 200, 50, 70);
 ```
 
-#### <a id="createobject2"/></a> .createObject()
+#### <a id="createobject2"></a> .createObject()
 Create and return a new visual object of type with given bounds.
 
 `type` can be one of "note" or "group"
@@ -636,7 +637,7 @@ note.setText("This is a note.");
 console.log(note.text);
 ```
 
-### Visual Connections
+## Visual Connections
 >Attributes and methods described in this section are available only on Diagram Connections
 
 #### <a id="source2"></a> .source
