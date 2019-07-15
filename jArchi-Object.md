@@ -79,9 +79,9 @@ object.id // => AttributeValue
 
 Example:
 ```js
+var conceptID = businessActor.id;  // id of a concept
 var objectID = diagramObject.id; // id of a visual diagram object
 var conceptID = diagramObject.concept.id; // id of the concept referenced by a visual diagram object
-var conceptID = businessActor.id;  // id of a concept
 ```
 
 #### .type
