@@ -12,7 +12,7 @@ This is a very brief introduction to jArchi to help you get going.
 jArchi requires Archi version 4.4 or later.
 
 #### Installation
-1. Downloaded the jArchi plug-in zip file.
+1. Download the jArchi plug-in zip file.
 2. In Archi, select "Manage Plug-ins..." from the main Help menu. From the Plug-ins Manager window, select "Install New..." and select the zip file and then, when prompted, allow Archi to restart.
 3. If this is the first time you have installed the jArchi plug-in, the two tabs ("Scripts Manager" and "Scripts Console") will not be visible at first. You can either reveal the "Scripts Manager" tab from the "Tools" menu item or select _"Reset Window Layout"_ from the "Window" menu. We suggest the latter as the positioning of the Scripts Manager will default to a less than ideal position.
 
