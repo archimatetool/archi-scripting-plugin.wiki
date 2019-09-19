@@ -19,8 +19,8 @@
 ![archimodel](https://user-images.githubusercontent.com/5757396/40182518-e57ba268-59eb-11e8-9029-b6b43e9136e2.png)
 
 In Archi, a model is composed of several parts:
-* **ArchiMate model content** which contains all concepts (elements and relationships), automatically classified under "per layer" top-level folders, and then (optionnaly) user-defined sub-folders.
-* **Diagrams** that can be ArchiMate related (ArchiMate views) or not (Canvas and Sketch). Diagrams are stored on the "Views" top-level folder, and then (optionnaly) user-defined sub-folders.
+* **ArchiMate model content** which contains all concepts (elements and relationships), automatically classified under "per layer" top-level folders, and then (optionally) user-defined sub-folders.
+* **Diagrams** that can be ArchiMate related (ArchiMate views) or not (Canvas and Sketch). Diagrams are stored on the "Views" top-level folder, and then (optionally) user-defined sub-folders.
 * **Diagram content** is made of visual objects that can contain other objects and that can be linked to ArchiMate concepts (if the diagram is an ArchiMate view).
 
 **ArchiMate model content** (concepts and folders) and **Diagrams** (views and folders) share a common structure:
