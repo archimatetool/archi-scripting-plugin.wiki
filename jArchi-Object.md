@@ -23,6 +23,9 @@
 [.save()](#save)  
 [.setAsCurrent()](#setascurrent)  
 
+### Elements
+[.merge](#merge)  
+
 ### Relationships
 [.source](#source)  
 [.target](#target)  
@@ -54,6 +57,7 @@
 [.concept](#concept)  
 [.view](#view)  
 [.text](#text)  
+[.figureType](#figureType)  
 
 ### Visual Connections
 [.source](#source2)  
@@ -304,6 +308,23 @@ var myModel = model.load("path/test.archimate");
 myModel.setAsCurrent();
 ```
 
+### Elements
+>Attributes and methods described in this section are available only on ArchiMate Elements
+
+#### .merge()
+Merge this element and another element.
+
+```js
+element.merge(otherElement);
+```
+
+- Existing diagram instances of the other Archimate element will be replaced with this element
+- Elements have to be of the same type
+- Documentatation of the other element is appended to this element's documentation
+- Properites of the other element are appended to this element's properties
+- All source and target relationships of the other element are set to this element
+- The other element is not deleted
+
 ### Relationships
 >Attributes and methods described in this section are available only on ArchiMate Relationships
 
@@ -361,10 +382,12 @@ selection.attr("influence-strength", "+++");
 >Attributes and methods described in this section are available only on Folders in the Models Tree
 
 #### .add()
-Add a concept to a folder. If the concept already has a parent then the concept is moved to the folder.
+Add a concept, a view or a sub-folder to a folder. If the object already has a parent folder then the object is moved to the folder.
 
 ```js
 folder.add(concept);
+folder.add(view);
+folder.add(folder);
 ```
 
 Example:
@@ -637,11 +660,22 @@ var view = connection.view; // => given that connection is a View Connection, re
 ```
 
 #### .text
-Get/set the text for a Note object
+Get/set the text for a Note object.
 ```js
 var note = archimateView.createObject("note", 10, 200, 150, 200);
 note.setText("This is a note.");
 console.log(note.text);
+```
+
+#### .figureType
+Get/set the figure type for of a visual object (box). This applies to ArchiMate element diagram objects that support two different figure types.
+
+Permitted values are 0 and 1.
+```js
+var type = object.figureType();
+var type = object.figureType; 
+object.figureType = 1;
+object.setFigureType(0);
 ```
 
 ## Visual Connections
