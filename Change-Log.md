@@ -1,3 +1,14 @@
+### Version 0.6.0 - October 20 2019
+- Add API to merge concepts
+- Fix setting a Note's content not using the Command Stack
+- When setting new concept type diagram objects use figure type as set in Preferences
+- Allow to set and get ArchiMate Diagram Object figure type
+- FolderProxy#add() supports adding Concepts, Views and Folders
+- Check integrity of model when saving
+- Fix "class.name" selector for name containing dots
+- Add ArchimateModelProxy#children to allow access to first level folders
+- Some ES6 support (experimental)
+
 ### Version 0.5.0 - July 12 2019
 - Add autoNest boolean option to ArchimateDiagramModelProxy.add(element, x, y, width, height, autoNest)
 - Add autoNest boolean option to DiagramModelProxy.createObject(type, x, y, width, height, autoNest)
