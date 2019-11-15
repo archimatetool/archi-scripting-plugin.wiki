@@ -42,7 +42,7 @@ $("business-object") // => collection containing all Business Objects
 | resource         | business-actor         | application-component     | node                     | equipment            |
 | capability       | business-role          | application-collaboration | device                   | facility             |
 | course-of-action | business-collaboration | application-interface     | system-software          | distribution-network |
-|                  | business-interface     | application-function      | technology-collaboration | material             |
+| value-stream     | business-interface     | application-function      | technology-collaboration | material             |
 |                  | business-process       | application-process       | technology-interface     |                      |
 |                  | business-function      | application-interaction   | path                     |                      |
 |                  | business-interaction   | application-event         | communication-network    |                      |
