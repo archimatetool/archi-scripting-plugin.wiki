@@ -1,3 +1,10 @@
+### Version 0.7.0 - January 13 2020
+- Add model query functions - `$.model.isModelLoaded()` and `$.model.getLoadedModels()`
+- Add Association relationship directed attribute - `relation.setAssociationDirected(boolean)` and `relation.isAssociationDirected()`
+- Fix `DiagramModelObjectProxy.children()` and `DiagramModelProxy.children()` returning wrong class
+- Better folder icon
+- Add extension point for other languages that conform to JSR 223. Groovy and Ruby extensions are available as source in the jArchi GitHub repository but are unsupported
+
 ### Version 0.6.0 - October 20 2019
 - Add API to merge concepts
 - Fix setting a Note's content not using the Command Stack
@@ -80,10 +87,10 @@
 ### Version 0.2.0 - July 12 2018
 
 - Add new examples to premium content
-- Rename getArchimateConcept() to getConcept()
-- Add diagram object and connection get/set functions: fontColor, fontName, fontSize, fontStyle, lineColor, lineWidth, fillColor. These are now camel case and can be used in attr() functions.
+- Rename `getArchimateConcept()` to `getConcept()`
+- Add diagram object and connection get/set functions: fontColor, fontName, fontSize, fontStyle, lineColor, lineWidth, fillColor. These are now camel case and can be used in `attr()` functions.
 - Add set/get bounds function to view objects and use a JS object for x, y, width, height
-- Add $.model.renderViewAsBase64(view, format, options) function
+- Add `$.model.renderViewAsBase64(view, format, options)` function
 - Simplify Browser object API
 - Add options to prompt and file dialogs
 - Fix drag and drop not working at top level in Scripts Manager
