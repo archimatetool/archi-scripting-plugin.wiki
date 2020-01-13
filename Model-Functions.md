@@ -1,11 +1,12 @@
-The following functions work on the `$.model` global variable.
+#### The following functions work on the `$.model` global variable.
 
 ## Table of contents
 * [.create()](#create)
 * [.load()](#load)
 * [.isAllowedRelationship()](#isallowedrelationship)
 * [.renderViewAsBase64()](#renderviewasbase64)
-
+* [.isModelLoaded()](#isModelLoaded)
+* [.getLoadedModels()](#getLoadedModels)
 ---
 
 ## .create()
@@ -33,12 +34,12 @@ model.openInUI(); // Open it in the UI (Models Tree)
 Return true if a relationship type is allowed between two concepts
 
 ```js
-isAllowedRelationship(relationship-type, source-concept-type, target-concept-type)
+$.model.isAllowedRelationship(relationship-type, source-concept-type, target-concept-type)
 ```
 Example:
 
 ```js
-var isAllowed = isAllowedRelationship("assignment-relationship", "business-actor", "business-role")
+var isAllowed = $.model.isAllowedRelationship("assignment-relationship", "business-actor", "business-role")
 ```
 
 ## .renderViewAsBase64()
@@ -67,4 +68,31 @@ var view = ...; // A view reference
 var bytes = $.model.renderViewAsBase64(view, "PNG", {scale: 1, margin: 20}); // Get bytes
 // Write to file
 $.fs.writeFile("path/view.png", bytes, "BASE64");
+```
+
+## .isModelLoaded()
+
+Return true if a given model is loaded in the Models Tree. Does not apply when used from the Command Line.
+
+```js
+$.model.isModelLoaded(model)
+```
+Example:
+
+```js
+var model = ...; // A model reference
+var loadedinUI = $.model.isModelLoaded(model)
+```
+
+## .getLoadedModels()
+
+Returns a list of models that are loaded in the Models Tree. Does not apply when used from the Command Line.
+
+```js
+$.model.getLoadedModels()
+```
+Example:
+
+```js
+var loadedModelsList = $.model.getLoadedModels();
 ```
