@@ -1,5 +1,5 @@
 ### Version 0.7.0 - January 13 2020
-- Add model query functions - `$.model.isModelLoaded()` and `$.model.getLoadedModels()`
+- Add model query functions - `$.model.isModelLoaded(model)` and `$.model.getLoadedModels()`
 - Add Association relationship directed attribute - `relation.setAssociationDirected(boolean)` and `relation.isAssociationDirected()`
 - Fix `DiagramModelObjectProxy.children()` and `DiagramModelProxy.children()` returning wrong class
 - Better folder icon
