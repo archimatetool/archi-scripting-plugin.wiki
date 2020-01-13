@@ -31,6 +31,7 @@
 [.target](#target)  
 [.accessType](#accesstype)  
 [.influenceStrength](#influencestrength)  
+[.associationDirected](#associationDirected)  
 
 ### Folder
 [.add()](#add)  
@@ -377,6 +378,24 @@ relation.setInfluenceStrength("++");
 relation.influenceStrength = "++";
 selection.attr("influence-strength", "+++");
 ```
+
+#### .associationDirected
+Applies only to Association Relationships.
+
+Get/set the directed attribute of an Association Relationship.
+
+```js
+// Getters
+var isDirected = relation.isAssociationDirected();
+var isDirected = relation.associationDirected;
+var isDirected = selection.attr("association-directed");
+
+// Setters
+relation.setAssociationDirected(true);
+relation.associationDirected = true;
+selection.attr("association-directed", true);
+```
+
 
 ## Folder
 >Attributes and methods described in this section are available only on Folders in the Models Tree
