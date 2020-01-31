@@ -41,12 +41,14 @@
 [.add(element)](#addelement)  
 [.add(relationship)](#addrelationship)  
 [.createObject()](#createobject)  
+[.createViewReference()](#createviewreference)  
 [.viewpoint](#viewpoint)  
 [.isAllowedConceptForViewpoint()](#isAllowedConceptForViewpoint)  
 
 ### Visual Objects
 [.add(element)](#addelement2)  
 [.createObject()](#createobject2)  
+[.createViewReference()](#createviewreference2)  
 [.bounds](#bounds)  
 [.opacity](#opacity)  
 [.fillColor](#fillcolor)  
@@ -457,6 +459,25 @@ note.setText("This is a note.\n\nHello World!");
 var group = archimateView.createObject("group", 10, 200, -1, -1);
 ```
 
+#### .createViewReference()
+Create and return a new View reference object with given bounds.
+
+`view` is an existing View (diagram model)
+
+Setting width or height to -1 uses the default width and height.
+
+```js
+createViewReference(view, x, y, width, height)
+```
+
+Example:
+
+```js
+var view1 = $('view').get(0); // Choose first view in the model
+var view2 = $('view').get(1); // Choose next view in the model
+var viewRef = view1.createViewReference(view2, 10, 10, -1, -1); // Create and a view reference
+```
+
 #### .add(element)
 Create and return a new diagram object referencing an ArchiMate element with given bounds.
 
@@ -595,6 +616,25 @@ Example:
 ```js
 var group = archimateView.createObject("group", 10, 200, -1, -1); // Create top-level Group
 var note = group.createObject("note", 10, 10, 150, 70); // Add a Note in this Group
+```
+
+#### <a id="createviewreference2"></a> .createViewReference()
+Create and return a new View reference object with given bounds.
+
+`view` is an existing View (diagram model)
+
+Setting width or height to -1 uses the default width and height.
+
+```js
+createViewReference(view, x, y, width, height)
+```
+
+Example:
+
+```js
+var view1 = $('view').get(0); // Choose first view in the model
+var diagramElement = ...; // Get an element in another View
+var viewRef = diagramElement.createViewReference(view1, 10, 10, -1, -1); // Create and a view reference
 ```
 
 #### .bounds
