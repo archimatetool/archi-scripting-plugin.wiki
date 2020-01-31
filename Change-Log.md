@@ -1,3 +1,7 @@
+### Version 0.7.1 - January 31 2020
+- Add `DiagramModelProxy#createViewReference()` and `DiagramModelObjectProxy#createViewReference()`
+- Fix Nashorn message written to console
+
 ### Version 0.7.0 - January 13 2020
 - Add model query functions - `$.model.isModelLoaded(model)` and `$.model.getLoadedModels()`
 - Add Association relationship directed attribute - `relation.setAssociationDirected(boolean)` and `relation.isAssociationDirected()`
