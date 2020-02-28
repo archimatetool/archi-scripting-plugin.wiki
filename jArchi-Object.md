@@ -51,6 +51,7 @@
 [.createViewReference()](#createviewreference2)  
 [.bounds](#bounds)  
 [.opacity](#opacity)  
+[.outlineOpacity](#outlineopacity)  
 [.fillColor](#fillcolor)  
 [.fontColor](#fontcolor)  
 [.lineColor](#linecolor)  
@@ -70,7 +71,7 @@
 [.addRelativeBendpoint()](#addrelativebendpoint)  
 [.deleteAllBendpoints()](#deleteallbendpoints)  
 [.deleteBendpoint()](#deletebendpoint)  
-
+[.labelVisible](#labelvisible)  
 
 
 ---
@@ -653,6 +654,13 @@ Get/set the opacity of a visual object (box). Does nothing on connections. Value
 diagramObject.opacity = 100; // Sets opacity to half
 ```
 
+#### .outlineOpacity
+Get/set the outline opacity of a visual object (box). Does nothing on connections. Value range 0-255.
+
+```js
+diagramObject.outlineOpacity = 100; // Sets outline opacity to half
+```
+
 #### .fillColor
 Get/set the fill color. Does nothing on connections. Setting to null sets as user's default color.
 
@@ -833,7 +841,17 @@ connection.deleteAllBendpoints()
 Delete a bendpoint at index position on a connection.
 
 ```js
-connection.deleteBendpoint(index)
+connection.deleteBendpoint(index);
 ```
 
 Throws an `ArchiScriptException` if index position is out of bounds.
+
+
+#### .labelVisible
+
+Get/set the visibility of a connection label.
+
+```js
+connection.labelVisible = false;
+var isVisible = connection.labelVisible;
+```
