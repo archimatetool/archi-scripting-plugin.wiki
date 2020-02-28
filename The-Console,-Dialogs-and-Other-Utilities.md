@@ -77,9 +77,20 @@ __LINE__ contains the line number in which __LINE__ is used.
 
 # Other Features
 
-## ACLI arguments
+## getArgs()
+
 If you are running a jArchi script from the Archi Command Line Interface (ACLI) you may wish to provide additional command line arguments and retrieve these from jArchi. For example you can run a jArchi script like this:
 
 ```
+Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --script.runScript "MyScript.ajs" -myArg "HelloWord"
+```
 
+Then you can retrieve the user arguments in a jArchi script like this:
+
+```
+var args = getArgs();
+
+for(i = 0; i < args.length; i++) {
+    console.log(args[i]);
+}
 ```
