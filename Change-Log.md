@@ -1,3 +1,8 @@
+### Version 0.7.2 - February 28 2020
+- Add outlineOpacity to objects - `DiagramModelObjectProxy#setOutlineOpacity(int)`
+- Add labelVisible to connections - `DiagramModelConnectionProxy#setLabelVisible(boolean)`
+- Add `getArgs()` to retrieve command line arguments
+
 ### Version 0.7.1 - January 31 2020
 - Add `DiagramModelProxy#createViewReference()` and `DiagramModelObjectProxy#createViewReference()`
 - Fix Nashorn message written to console
@@ -21,8 +26,8 @@
 - Some ES6 support (experimental)
 
 ### Version 0.5.0 - July 12 2019
-- Add autoNest boolean option to ArchimateDiagramModelProxy.add(element, x, y, width, height, autoNest)
-- Add autoNest boolean option to DiagramModelProxy.createObject(type, x, y, width, height, autoNest)
+- Add autoNest boolean option to `ArchimateDiagramModelProxy.add(element, x, y, width, height, autoNest)`
+- Add autoNest boolean option to `DiagramModelProxy.createObject(type, x, y, width, height, autoNest)`
 - Add Add Relative Bendpoints API to Connections
 - Allow selector of id # on model and add diagram object selectors
 - Improve EObjectProxyCollection methods' speed by using a LinkedHashSet
@@ -31,14 +36,14 @@
 - Improve the speed of script Undo/Redo if the Models Tree is open
 
 ### Version 0.4.5 - April 16 2019
-- Fix setOpacity() not put on Undo/Redo Command Stack (regression in 0.4.4)
+- Fix `setOpacity()` not put on Undo/Redo Command Stack (regression in 0.4.4)
 - Set the current active part on startup if available
 - CurrentModel throws exception if model is null in UI (this is better than a NPE)
 - Console View moves Caret to end of text
 
 
 ### Version 0.4.4 - March 22 2019
-- Add getPath() to ArchimateModelProxy
+- Add `getPath()` to `ArchimateModelProxy`
 - Add getters and setters for Access Type and Influence Strength
 - [Console] Add Scroll Lock option and add new Toolbar icons
 - Add option to refresh UI when running a script
@@ -74,16 +79,16 @@
 
 ### Version 0.3.0 - July 23 2018
 - Add new examples to premium content
-- Add model.createArchimateView(name)
-- Add model.createSketchView(name)
-- Add model.createCanvasView(name)
-- getType() now returns kebab-case class name
-- Relationship setSource() and setTarget() now updates all view instances of connections
-- Rename model.addElement() and model.addRelationship() to model.createElement() and model.createRelationship()
-- Added folder.add(concept) and folder.createFolder(name)
-- Rename DiagramComponent#getDiagramModel() to DiagramComponent#getView()
+- Add `model.createArchimateView(name)`
+- Add `model.createSketchView(name)`
+- Add `model.createCanvasView(name)`
+- `getType()` now returns kebab-case class name
+- Relationship `setSource()` and `setTarget()` now updates all view instances of connections
+- Rename `model.addElement()` and `model.addRelationship()` to `model.createElement()` and `model.createRelationship()`
+- Added `folder.add(concept)` and `folder.createFolder(name)`
+- Rename `DiagramComponent#getDiagramModel()` to `DiagramComponent#getView()`
 - Console.log() can print JavaScript map-type objects (example - "{x:10 y:20}")
-- Use a map of options (scale, margin) for $.model.renderViewAsBase64(options)
+- Use a map of options (scale, margin) for `$.model.renderViewAsBase64(options)`
 - Show script name in Undo/Redo menu
 - Scripts Manager sorts properly alphabetically on Linux
 
