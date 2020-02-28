@@ -2,6 +2,7 @@
 * [The Console](#the-console)
 * [Prompt, Alert and File Dialogs](#prompt-alert-and-file-dialogs)
 * [Including Other Script Files](#including-other-script-files)
+* [Other Features](#other-features)
 
 ---
 # The Console
@@ -71,4 +72,14 @@ load(__DIR__ + "path/file.js")
 __DIR__ contains the absolute path of the directory containing the current script.
 __FILE__ contains the absolute path of current script.
 __LINE__ contains the line number in which __LINE__ is used.
+```
+
+
+# Other Features
+
+## ACLI arguments
+If you are running a jArchi script from the Archi Command Line Interface (ACLI) you may wish to provide additional command line arguments and retrieve these from jArchi. For example you can run a jArchi script like this:
+
+```
+
 ```
