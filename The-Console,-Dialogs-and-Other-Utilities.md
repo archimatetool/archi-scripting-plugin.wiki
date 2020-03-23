@@ -40,7 +40,7 @@ var name = window.prompt("Please enter your name", "Default Name");
 
 ## Prompt to open a file
 ```js
-var filePath = window.promptOpenFile({ title: "Open Model", filterExtensions: [ "*.archimate" ], "default.archimate" });
+var filePath = window.promptOpenFile({ title: "Open Model", filterExtensions: ["*.archimate", "default.archimate"] });
 ```
 
 ## Prompt to open a directory
@@ -50,7 +50,7 @@ var dirPath = window.promptOpenDirectory({ title: "Open Folder", "/defaultPath" 
 
 ## Prompt to save a file
 ```js
-var filePath = window.promptSaveFile({ title: "Save Model", filterExtensions: [ "*.archimate", "default.archimate" ] });
+var filePath = window.promptSaveFile({ title: "Save Model", filterExtensions: [ "*.archimate", "*.xml" ] });
 ```
 
 
