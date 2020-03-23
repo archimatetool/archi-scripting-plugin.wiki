@@ -50,7 +50,7 @@ var dirPath = window.promptOpenDirectory({ title: "Open Folder", "/defaultPath" 
 
 ## Prompt to save a file
 ```js
-var filePath = window.promptSaveFile({ title: "Save Model", filterExtensions: [ "*.archimate" ], "default.archimate" });
+var filePath = window.promptSaveFile({ title: "Save Model", filterExtensions: [ "*.archimate", "default.archimate" ] });
 ```
 
 
