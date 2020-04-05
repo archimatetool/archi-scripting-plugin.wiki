@@ -94,3 +94,14 @@ for(i = 0; i < args.length; i++) {
     console.log(args[i]);
 }
 ```
+
+## shell variable
+
+the current SWT Shell is available thru the `shell` variable
+
+```
+const TitleAreaDialog = Java.type("org.eclipse.jface.dialogs.TitleAreaDialog")
+const MyNewDialog= Java.extend(TitleAreaDialog)
+// Nashorn syntax!
+var dlg = new MyNewDialog(shell) {... override methods here ...}
+```
