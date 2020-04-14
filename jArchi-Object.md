@@ -416,7 +416,7 @@ Example:
 
 ```js
 var concept = ....; Reference to an existing concept
-var folder = $(".folder.My Folder").first(); // Find folder called "My Folder" 
+var folder = $("folder.My Folder").first(); // Find folder called "My Folder" 
 folder.add(concept); // Move the concept to this folder
 ```
 
@@ -430,7 +430,7 @@ folder.createFolder("New Folder");
 Example:
 
 ```js
-var folder = $(".folder.Business").first(); // Find folder called "Business" 
+var folder = $("folder.Business").first(); // Find folder called "Business" 
 folder.createFolder("Processes"); // Create a sub-folder called Processes
 ```
 
