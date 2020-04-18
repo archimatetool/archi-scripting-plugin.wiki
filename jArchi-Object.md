@@ -444,7 +444,7 @@ Create and return a new visual object of type with given bounds.
 
 `autoNest` optional boolean parameter. If true the diagram object will be nested inside of any existing diagram object whose bounds surrounds the new object's bounds.
 
-Setting width or height to -1 uses the default width and height.
+Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
 
 ```js
 createObject(type, x, y, width, height)
@@ -465,7 +465,7 @@ Create and return a new View reference object with given bounds.
 
 `view` is an existing View (diagram model)
 
-Setting width or height to -1 uses the default width and height.
+Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
 
 ```js
 createViewReference(view, x, y, width, height)
@@ -476,7 +476,7 @@ Example:
 ```js
 var view1 = $('view').get(0); // Choose first view in the model
 var view2 = $('view').get(1); // Choose next view in the model
-var viewRef = view1.createViewReference(view2, 10, 10, -1, -1); // Create and a view reference
+var viewRef = view1.createViewReference(view2, 10, 10, 200, 55); // Create and add a view reference
 ```
 
 #### .add(element)
@@ -488,7 +488,7 @@ This method only applies to ArchiMate Views.
 
 `autoNest` optional boolean parameter. If true the diagram object will be nested inside of any existing diagram object whose bounds surrounds the new object's bounds.
 
-Setting width or height to -1 uses the default width and height.
+Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
 
 ```js
 add(element, x, y, width, height)
@@ -588,7 +588,7 @@ Create and return a new nested visual object referencing an ArchiMate element wi
 
 `element` is an existing ArchiMate element.
 
-Setting width or height to -1 uses the default width and height.
+Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
 
 ```js
 add(element, x, y, width, height) 
@@ -606,7 +606,7 @@ Create and return a new visual object of type with given bounds.
 
 `type` can be one of "note" or "group"
 
-Setting width or height to -1 uses the default width and height.
+Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
 
 ```js
 createObject(type, x, y, width, height)
@@ -624,7 +624,7 @@ Create and return a new View reference object with given bounds.
 
 `view` is an existing View (diagram model)
 
-Setting width or height to -1 uses the default width and height.
+Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
 
 ```js
 createViewReference(view, x, y, width, height)
@@ -635,11 +635,14 @@ Example:
 ```js
 var view1 = $('view').get(0); // Choose first view in the model
 var diagramElement = ...; // Get an element in another View
-var viewRef = diagramElement.createViewReference(view1, 10, 10, -1, -1); // Create and a view reference
+var viewRef = diagramElement.createViewReference(view1, 10, 10, -1, -1); // Create and add a view reference
 ```
 
 #### .bounds
-Get/set the bounds of a visual object (box). Setting width and height to -1 sets default width and height. x, y, width and height are optional
+Get/set the bounds of a visual object (box).
+Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
+
+x, y, width and height are optional
 
 ```js
 diagramObject.bounds = {x: 10, y: 10, width: 120, height: 55};
