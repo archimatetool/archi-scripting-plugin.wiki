@@ -15,7 +15,7 @@ console.setText("Clear previous text and display this text");
 console.log("Hello World");
 console.log(object);
 console.log("One thing: ", object, another, ...);
-console.error(error);
+console.error(error); // will show the console and display the error in red
 console.clear();
 console.setTextColor(redValue, greenValue, blueValue);
 console.setDefaultTextColor();
