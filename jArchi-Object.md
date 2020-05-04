@@ -325,7 +325,7 @@ element.merge(otherElement);
 - Existing diagram instances of the other Archimate element will be replaced with this element
 - Elements have to be of the same type
 - Documentation of the other element is appended to this element's documentation
-- Properites of the other element are appended to this element's properties
+- Properties of the other element are appended to this element's properties
 - All source and target relationships of the other element are set to this element
 - The other element is not deleted
 
