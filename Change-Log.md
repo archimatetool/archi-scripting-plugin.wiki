@@ -18,7 +18,8 @@
 - Add function `getArgs()` to retrieve command line arguments
 
 ### Version 0.7.1 - January 31 2020
-- Add `DiagramModelProxy#createViewReference()` and `DiagramModelObjectProxy#createViewReference()`
+- Add `DiagramModelProxy#createViewReference()`
+- Add `DiagramModelObjectProxy#createViewReference()`
 - Fix Nashorn message written to console
 
 ### Version 0.7.0 - January 13 2020
