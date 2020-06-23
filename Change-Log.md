@@ -1,7 +1,21 @@
+### Version 0.8.0 - June 23 2020
+- Add `setTextAlignment()` and `setTextPosition()` methods for visual objects
+- Add `setBorderType()` for Note and Group objects
+- Add function `exec()` to execute system commands and programs
+- Allow setting of console font in Preferences -> Scripting -> Console Font
+- Use a monospaced font for Console by default
+- Add a content menu option in the Scripts Manager to not show a folder in Scripts context menus
+- Add `__SCRIPTS_DIR__` global for the scripts folder
+- Script exceptions are written to the console rather than Archi's `.log` file
+- Copy an object's Features on `ArchimateConceptProxy#setType()`
+- If setting width or height to -1 then use the values from user's preferences
+- Sort folders before files in Script context menus on Mac
+- The `exit()` function no longer reports the line number as this was incorrect
+
 ### Version 0.7.2 - February 28 2020
 - Add outlineOpacity to objects - `DiagramModelObjectProxy#setOutlineOpacity(int)`
 - Add labelVisible to connections - `DiagramModelConnectionProxy#setLabelVisible(boolean)`
-- Add `getArgs()` to retrieve command line arguments
+- Add function `getArgs()` to retrieve command line arguments
 
 ### Version 0.7.1 - January 31 2020
 - Add `DiagramModelProxy#createViewReference()` and `DiagramModelObjectProxy#createViewReference()`
