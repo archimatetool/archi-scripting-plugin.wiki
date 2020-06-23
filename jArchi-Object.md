@@ -1,25 +1,25 @@
 # Table of contents
 
 ### All Objects
-[.id](#id)  
-[.type](#type)  
-[.name](#name)  
+[.delete()](#delete)  
 [.documentation](#documentation)  
+[.id](#id)  
+[.model](#model)  
+[.name](#name)  
+[.type](#type)  
 [.prop()](#prop)  
 [.removeProp()](#removeprop)  
-[.delete()](#delete)  
-[.model](#model)  
 
 ### Model
-[.purpose](#purpose)  
 [.copy()](#copy)  
+[.createArchimateView()](#createarchimateview)  
+[.createCanvasView()](#createcanvasview)  
 [.createElement()](#createelement)  
 [.createRelationship()](#createrelationship)  
-[.createArchimateView()](#createarchimateview)  
 [.createSketchView()](#createsketchview)  
-[.createCanvasView()](#createcanvasview)  
 [.getPath()](#getpath)  
 [.openInUI()](#openinui)  
+[.purpose](#purpose)  
 [.save()](#save)  
 [.setAsCurrent()](#setascurrent)  
 
@@ -27,11 +27,11 @@
 [.merge](#merge)  
 
 ### Relationships
+[.accessType](#accesstype)  
+[.associationDirected](#associationDirected)  
+[.influenceStrength](#influencestrength)  
 [.source](#source)  
 [.target](#target)  
-[.accessType](#accesstype)  
-[.influenceStrength](#influencestrength)  
-[.associationDirected](#associationDirected)  
 
 ### Folder
 [.add()](#add)  
@@ -42,42 +42,67 @@
 [.add(relationship)](#addrelationship)  
 [.createObject()](#createobject)  
 [.createViewReference()](#createviewreference)  
-[.viewpoint](#viewpoint)  
 [.isAllowedConceptForViewpoint()](#isAllowedConceptForViewpoint)  
+[.viewpoint](#viewpoint)  
 
 ### Visual Objects
 [.add(element)](#addelement2)  
+[.bounds](#bounds)  
+[.borderType](#bordertype)  
+[.concept](#concept)  
 [.createObject()](#createobject2)  
 [.createViewReference()](#createviewreference2)  
-[.bounds](#bounds)  
-[.opacity](#opacity)  
-[.outlineOpacity](#outlineopacity)  
+[.figureType](#figuretype)  
 [.fillColor](#fillcolor)  
 [.fontColor](#fontcolor)  
-[.lineColor](#linecolor)  
-[.fontSize](#fontsize)  
 [.fontName](#fontname)  
+[.fontSize](#fontsize)  
 [.fontStyle](#fontstyle)  
-[.concept](#concept)  
-[.view](#view)  
+[.lineColor](#linecolor)  
+[.opacity](#opacity)  
+[.outlineOpacity](#outlineopacity)  
 [.text](#text)  
-[.figureType](#figureType)  
+[.textAlignment](#textalignment)  
+[.textPosition](#textposition)  
+[.view](#view)  
 
 ### Visual Connections
-[.source](#source2)  
-[.target](#target2)  
-[.lineWidth](#linewidth)  
-[.relativeBendpoints](#relativebendpoints)  
 [.addRelativeBendpoint()](#addrelativebendpoint)  
 [.deleteAllBendpoints()](#deleteallbendpoints)  
 [.deleteBendpoint()](#deletebendpoint)  
 [.labelVisible](#labelvisible)  
+[.lineWidth](#linewidth)  
+[.relativeBendpoints](#relativebendpoints)  
+[.source](#source2)  
+[.target](#target2)  
 
 
 ---
 
 ## All Objects
 >Attributes and methods described in this section are available on all jArchi Object instances
+
+#### .delete()
+Deletes an object.
+```js
+customer.delete() // => A Business Actor with variable name, `customer`, is removed from the model
+folder.delete() // => A folder, with variable name, `folder`, is removed from the model, as well as its contents
+```
+
+Note - a model cannot be deleted in this way.
+Note - an object that is a diagram connection cannot be deleted from the model in this way (it will just remove it from the diagram). To remove a diagram selected `object` you need to use .concept like this:
+```
+obj.concept.delete();
+```
+
+See also [[Creating and Deleting Objects]]
+
+#### .documentation
+Get/set object's documentation.
+```js
+object.documentation // => AttributeValue
+object.documentation = 'New documentation content'
+```
 
 #### .id 
 Get object's id. This attribute is read-only.
@@ -92,11 +117,11 @@ var objectID = diagramObject.id; // id of a visual diagram object
 var conceptID = diagramObject.concept.id; // id of the concept referenced by a visual diagram object
 ```
 
-#### .type
-Get object's type (see [[jArchi Collection]] for a list of types). This attribute is writeable for ArchiMate concepts: changing its value will replace the concept itself and update all references. If setting the concept type would result in an illegal relationship, an exception is thrown.
+#### .model
+Returns the container model for an object.
 ```js
-object.type // => Object's type
-object.type = 'business-process' // => change the nature of the ArchiMate concept to 'Business Process'
+var model = customer.model // => Returns the container model for `customer` object.
+var model = folder.model // => Returns the container model for `folder` object.
 ```
 
 #### .name
@@ -106,11 +131,11 @@ object.name // => AttributeValue
 object.name = 'New name'
 ```
 
-#### .documentation
-Get/set object's documentation.
+#### .type
+Get object's type (see [[jArchi Collection]] for a list of types). This attribute is writeable for ArchiMate concepts: changing its value will replace the concept itself and update all references. If setting the concept type would result in an illegal relationship, an exception is thrown.
 ```js
-object.documentation // => AttributeValue
-object.documentation = 'New documentation content'
+object.type // => Object's type
+object.type = 'business-process' // => change the nature of the ArchiMate concept to 'Business Process'
 ```
 
 #### .prop()
@@ -134,43 +159,56 @@ object.removeProp(propName) // => all instances of propName are removed
 object.removeProp(propName, propValue) // => properties are removed if value matches propValue
 ```
 
-#### .delete()
-Deletes an object.
-```js
-customer.delete() // => A Business Actor with variable name, `customer`, is removed from the model
-folder.delete() // => A folder, with variable name, `folder`, is removed from the model, as well as its contents
-```
-
-Note - a model cannot be deleted in this way.
-Note - an object that is a diagram connection cannot be deleted from the model in this way (it will just remove it from the diagram). To remove a diagram selected `object` you need to use .concept like this:
-```
-obj.concept.delete();
-```
-
-See also [[Creating and Deleting Objects]]
-
-#### .model
-Returns the container model for an object.
-```js
-var model = customer.model // => Returns the container model for `customer` object.
-var model = folder.model // => Returns the container model for `folder` object.
-```
-
 ## Model
 >Attributes and methods described in this section are available on the model object
-
-#### .purpose
-Get/set model's purpose (documentation).
-```js
-var purpose = object.purpose;
-object.purpose= 'New purpose content';
-```
 
 #### .copy()
 Returns a new reference to the model. Example:
 ```js
 var modelref = model.copy(); // => Copy a reference to the current model
 ```
+
+#### .createArchimateView()
+Create a new ArchiMate View in the model.
+
+Create and add a new view (to the default folder) in the model:
+
+````js
+model.createArchimateView(name);
+````
+
+Create and add a new view to a given folder in the model:
+
+````js
+model.createArchimateView(name, folder);
+````
+
+Examples:
+````js
+var view = model.createArchimateView("New Archimate View");
+var view2 = model.createArchimateView("Archimate View", myFolder);
+````
+
+#### .createCanvasView()
+Create a new Canvas View in the model.
+
+Create and add a new view (to the default folder) in the model:
+
+````js
+model.createCanvasView(name);
+````
+
+Create and add a new view to a given folder in the model:
+
+````js
+model.createCanvasView(name, folder);
+````
+
+Examples:
+````js
+var view = model.createCanvasView("New Canvas View");
+var view2 = model.createCanvasView("Canvas View", myFolder);
+````
 
 #### .createElement()
 Create and add a new element to its default folder in the model.
@@ -215,27 +253,6 @@ var role = model.createElement("business-role", "Cat");
 var relationship = model.createRelationship("assignment-relationship", "Assigned to", actor, role);
 ````
 
-#### .createArchimateView()
-Create a new ArchiMate View in the model.
-
-Create and add a new view (to the default folder) in the model:
-
-````js
-model.createArchimateView(name);
-````
-
-Create and add a new view to a given folder in the model:
-
-````js
-model.createArchimateView(name, folder);
-````
-
-Examples:
-````js
-var view = model.createArchimateView("New Archimate View");
-var view2 = model.createArchimateView("Archimate View", myFolder);
-````
-
 #### .createSketchView()
 Create a new Sketch View in the model.
 
@@ -257,27 +274,6 @@ var view = model.createSketchView("New Sketch View");
 var view2 = model.createSketchView("Sketch View", myFolder);
 ````
 
-#### .createCanvasView()
-Create a new Canvas View in the model.
-
-Create and add a new view (to the default folder) in the model:
-
-````js
-model.createCanvasView(name);
-````
-
-Create and add a new view to a given folder in the model:
-
-````js
-model.createCanvasView(name, folder);
-````
-
-Examples:
-````js
-var view = model.createCanvasView("New Canvas View");
-var view2 = model.createCanvasView("Canvas View", myFolder);
-````
-
 #### .getPath()
 Return the path to the file location of the model, or null if not saved.
 ```js
@@ -288,6 +284,13 @@ var filePath = model.getPath();
 Open the model in the UI (Models Tree).
 ```js
 model.openInUI();
+```
+
+#### .purpose
+Get/set model's purpose (documentation).
+```js
+var purpose = object.purpose;
+object.purpose= 'New purpose content';
 ```
 
 #### .save()
@@ -332,20 +335,6 @@ element.merge(otherElement);
 ### Relationships
 >Attributes and methods described in this section are available only on ArchiMate Relationships
 
-#### .source
-Get/set the source of an ArchiMate Relationship.
-```js
-relation.source // => return the concept which is the source of the relationship
-relation.source = aConcept // => set the source using a Concept
-```
-
-#### .target
-Get/set the target of an ArchiMate Relationship.
-```js
-relation.target // => return the concept which is the target of the relationship
-relation.target = aConcept // => set the target using a Concept 
-```
-
 #### .accessType
 Applies only to Access Relationships.
 
@@ -362,6 +351,23 @@ var type = selection.attr("access-type");
 relation.setAccessType("write");
 relation.accessType = "access";
 selection.attr("access-type", "readwrite");
+```
+
+#### .associationDirected
+Applies only to Association Relationships.
+
+Get/set the directed attribute of an Association Relationship.
+
+```js
+// Getters
+var isDirected = relation.isAssociationDirected();
+var isDirected = relation.associationDirected;
+var isDirected = selection.attr("association-directed");
+
+// Setters
+relation.setAssociationDirected(true);
+relation.associationDirected = true;
+selection.attr("association-directed", true);
 ```
 
 #### .influenceStrength
@@ -382,21 +388,18 @@ relation.influenceStrength = "++";
 selection.attr("influence-strength", "+++");
 ```
 
-#### .associationDirected
-Applies only to Association Relationships.
-
-Get/set the directed attribute of an Association Relationship.
-
+#### .source
+Get/set the source of an ArchiMate Relationship.
 ```js
-// Getters
-var isDirected = relation.isAssociationDirected();
-var isDirected = relation.associationDirected;
-var isDirected = selection.attr("association-directed");
+relation.source // => return the concept which is the source of the relationship
+relation.source = aConcept // => set the source using a Concept
+```
 
-// Setters
-relation.setAssociationDirected(true);
-relation.associationDirected = true;
-selection.attr("association-directed", true);
+#### .target
+Get/set the target of an ArchiMate Relationship.
+```js
+relation.target // => return the concept which is the target of the relationship
+relation.target = aConcept // => set the target using a Concept 
 ```
 
 
@@ -436,6 +439,46 @@ folder.createFolder("Processes"); // Create a sub-folder called Processes
 
 ## View (Diagram)
 >Methods described in this section are are available only on Views - ArchiMate, Sketch and Canvas Views.
+
+#### .add(element)
+Create and return a new diagram object referencing an ArchiMate element with given bounds.
+
+This method only applies to ArchiMate Views.
+
+`element` is an existing ArchiMate element.
+
+`autoNest` optional boolean parameter. If true the diagram object will be nested inside of any existing diagram object whose bounds surrounds the new object's bounds.
+
+Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
+
+```js
+add(element, x, y, width, height)
+add(element, x, y, width, height, autoNest)
+```
+
+Example:
+
+```js
+var object= archimateView.add(businessActor, 10, 200, 150, 75);
+var object= archimateView.add(businessRole, 10, 200, -1, -1, true);
+```
+
+#### .add(relationship)
+Create and return a new visual object referencing an ArchiMate relationship.
+
+`relationship` is an existing ArchiMate relationship.
+
+```js
+add(relationship, sourceDiagramComponent, targetDiagramComponent)
+```
+
+Example:
+
+```js
+var object1 = archimateView.add(actor, 10, 10, 150, 70);
+var object2 = archimateView.add(role, 200, 10, 150, 70);
+var connection = archimateView.add(relationship, object1, object2);
+```
 
 #### .createObject()
 Create and return a new visual object of type with given bounds.
@@ -479,45 +522,20 @@ var view2 = $('view').get(1); // Choose next view in the model
 var viewRef = view1.createViewReference(view2, 10, 10, 200, 55); // Create and add a view reference
 ```
 
-#### .add(element)
-Create and return a new diagram object referencing an ArchiMate element with given bounds.
-
-This method only applies to ArchiMate Views.
-
-`element` is an existing ArchiMate element.
-
-`autoNest` optional boolean parameter. If true the diagram object will be nested inside of any existing diagram object whose bounds surrounds the new object's bounds.
-
-Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
+#### .isAllowedConceptForViewpoint()
 
 ```js
-add(element, x, y, width, height)
-add(element, x, y, width, height, autoNest)
+archimateView.isAllowedConceptForViewpoint(conceptName)
 ```
+
+Return true if the given concept is allowed in the current Viewpoint of an ArchiMate View.
 
 Example:
 
 ```js
-var object= archimateView.add(businessActor, 10, 200, 150, 75);
-var object= archimateView.add(businessRole, 10, 200, -1, -1, true);
+var isallowed = archimateView.isAllowedConceptForViewpoint("business-actor"));
 ```
 
-#### .add(relationship)
-Create and return a new visual object referencing an ArchiMate relationship.
-
-`relationship` is an existing ArchiMate relationship.
-
-```js
-add(relationship, sourceDiagramComponent, targetDiagramComponent)
-```
-
-Example:
-
-```js
-var object1 = archimateView.add(actor, 10, 10, 150, 70);
-var object2 = archimateView.add(role, 200, 10, 150, 70);
-var connection = archimateView.add(relationship, object1, object2);
-```
 
 #### .viewpoint
 Get/set the Viewpoint of an ArchiMate View.
@@ -563,21 +581,6 @@ var id = vp.id;
 var name = vp.name;
 ```
 
-#### .isAllowedConceptForViewpoint()
-
-```js
-archimateView.isAllowedConceptForViewpoint(conceptName)
-```
-
-Return true if the given concept is allowed in the current Viewpoint of an ArchiMate View.
-
-Example:
-
-```js
-var isallowed = archimateView.isAllowedConceptForViewpoint("business-actor"));
-```
-
-
 ## Visual Objects
 >Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject and DiagramModelConnection).
 
@@ -599,6 +602,52 @@ Example:
 ```js
 var object= groupObject.add(businessActor, 10, 200, -1, -1);
 var object= groupObject.add(businessRole, 10, 200, 50, 70);
+```
+
+#### .borderType
+Get/set the border type for Note and Group objects.
+
+Allowed values for Notes are defined as constants:
+
+```
+BORDER.DOGEAR (value of 0)
+BORDER.RECTANGLE (value of 1)
+BORDER.NONE (value of 2)
+```
+
+```js
+note.borderType = BORDER.DOGEAR;
+```
+
+Allowed values for Groups are defined as constants:
+
+```
+BORDER.TABBED (value of 0)
+BORDER.RECTANGLE (value of 1)
+```
+
+```js
+group.borderType = BORDER.TABBED;
+```
+
+
+#### .bounds
+Get/set the bounds of a visual object (box).
+Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
+
+x, y, width and height are optional
+
+```js
+diagramObject.bounds = {x: 10, y: 10, width: 120, height: 55};
+diagramObject.bounds = {x: 10, y: 10, width: -1, height: -1};
+diagramObject.bounds = {x: 10, y: 10};
+```
+
+#### .concept
+Get the ArchiMate concept related to a visual object (box or connection).
+```js
+var concept = object.concept; // => given that object is a View Object, return the related ArchiMate concept
+var concept = connection.concept; // => given that connection is a View Connection, return the related ArchiMate concept
 ```
 
 #### <a id="createobject2"></a> .createObject()
@@ -638,30 +687,15 @@ var diagramElement = ...; // Get an element in another View
 var viewRef = diagramElement.createViewReference(view1, 10, 10, -1, -1); // Create and add a view reference
 ```
 
-#### .bounds
-Get/set the bounds of a visual object (box).
-Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
+#### .figureType
+Get/set the figure type for of a visual object (box). This applies to ArchiMate element diagram objects that support two different figure types.
 
-x, y, width and height are optional
-
+Permitted values are 0 and 1.
 ```js
-diagramObject.bounds = {x: 10, y: 10, width: 120, height: 55};
-diagramObject.bounds = {x: 10, y: 10, width: -1, height: -1};
-diagramObject.bounds = {x: 10, y: 10};
-```
-
-#### .opacity
-Get/set the opacity of a visual object (box). Does nothing on connections. Value range 0-255.
-
-```js
-diagramObject.opacity = 100; // Sets opacity to half
-```
-
-#### .outlineOpacity
-Get/set the outline opacity of a visual object (box). Does nothing on connections. Value range 0-255.
-
-```js
-diagramObject.outlineOpacity = 100; // Sets outline opacity to half
+var type = object.figureType();
+var type = object.figureType; 
+object.figureType = 1;
+object.setFigureType(0);
 ```
 
 #### .fillColor
@@ -682,13 +716,11 @@ diagramObject.fontColor = "#00ff00"; // Sets font color to green
 diagramObject.fontColor = null; // Sets font color to default color.
 ```
 
-#### .lineColor
-Get/set the line color of a visual object (box or connection). If preference for line color derived from fill color is set, this has no effect. A null value sets to default.
+#### .fontName
+Get/set the font name.
 
 ```js
-diagramObject.lineColor = "#ff0000"; // Sets line color to red
-diagramObject.lineColor = "#00ff00"; // Sets line color to green
-diagramObject.lineColor = null; // Sets line color to default color.
+diagramObject.fontName= "Arial";
 ```
 
 #### .fontSize
@@ -696,13 +728,6 @@ Get/set the font size (height).
 
 ```js
 diagramObject.fontSize = 12;
-```
-
-#### .fontName
-Get/set the font name.
-
-```js
-diagramObject.fontName= "Arial";
 ```
 
 #### .fontStyle
@@ -715,18 +740,27 @@ diagramObject.fontStyle = "italic";
 diagramObject.fontStyle = "bolditalic";
 ```
 
-#### .concept
-Get the ArchiMate concept related to a visual object (box or connection).
+#### .lineColor
+Get/set the line color of a visual object (box or connection). If preference for line color derived from fill color is set, this has no effect. A null value sets to default.
+
 ```js
-var concept = object.concept; // => given that object is a View Object, return the related ArchiMate concept
-var concept = connection.concept; // => given that connection is a View Connection, return the related ArchiMate concept
+diagramObject.lineColor = "#ff0000"; // Sets line color to red
+diagramObject.lineColor = "#00ff00"; // Sets line color to green
+diagramObject.lineColor = null; // Sets line color to default color.
 ```
 
-#### .view
-Get the view that contains this visual object (box or connection).
+#### .opacity
+Get/set the opacity of a visual object (box). Does nothing on connections. Value range 0-255.
+
 ```js
-var view = object.view; // => given that object is a View Object, return the containing View
-var view = connection.view; // => given that connection is a View Connection, return the containing View
+diagramObject.opacity = 100; // Sets opacity to half
+```
+
+#### .outlineOpacity
+Get/set the outline opacity of a visual object (box). Does nothing on connections. Value range 0-255.
+
+```js
+diagramObject.outlineOpacity = 100; // Sets outline opacity to half
 ```
 
 #### .text
@@ -737,64 +771,45 @@ note.setText("This is a note.");
 console.log(note.text);
 ```
 
-#### .figureType
-Get/set the figure type for of a visual object (box). This applies to ArchiMate element diagram objects that support two different figure types.
+#### .textAlignment
+Get/set the text alignment for a visual object.
 
-Permitted values are 0 and 1.
+Allowed values are defined as constants:
+
+```
+TEXT_ALIGNMENT.LEFT (value of 1)
+TEXT_ALIGNMENT.CENTER (value of 2)
+TEXT_ALIGNMENT.RIGHT (value of 4)
+```
+
 ```js
-var type = object.figureType();
-var type = object.figureType; 
-object.figureType = 1;
-object.setFigureType(0);
+diagramObject.textAlignment = TEXT_ALIGNMENT.LEFT;
+```
+
+#### .textPosition
+Get/set the text position for a visual object.
+
+Allowed values are defined as constants:
+
+```
+TEXT_POSITION.TOP (value of 0)
+TEXT_POSITION.CENTER (value of 1)
+TEXT_POSITION.BOTTOM (value of 2)
+```
+
+```js
+diagramObject.textPosition = TEXT_POSITION.CENTER;
+```
+
+#### .view
+Get the view that contains this visual object (box or connection).
+```js
+var view = object.view; // => given that object is a View Object, return the containing View
+var view = connection.view; // => given that connection is a View Connection, return the containing View
 ```
 
 ## Visual Connections
 >Attributes and methods described in this section are available only on Diagram Connections
-
-#### <a id="source2"></a> .source
-Get the source of a Connection.
-```js
-connection.source // => return the diagram object/connection which is the source of the connection
-```
-
-#### <a id="target2"></a> .target
-Get the target of a Connection.
-```js
-connection.target // => return the diagram object/connection which is the target of the connection
-```
-
-#### .lineWidth
-Get/set the connection line width.
-
-```js
-connection.lineWidth = 1; // Sets line width to normal
-connection.lineWidth = 2; // Sets line width to medium
-connection.lineWidth = 3; // Sets line width to heavy
-```
-
-#### .relativeBendpoints
-
-Get the relative bendpoint positions of a connection.
-
-Returns an array list of bendpoints in this format:
-
-```
-endY:
-endX:
-startY:
-startX:
-```
-
-```js
-connection.relativeBendpoints
-```
-
-Example:
-
-```js
-var bendpoints = connection.getRelativeBendpoints();
-var bendpoints = connection.relativeBendpoints;
-```
 
 #### .addRelativeBendpoint()
 
@@ -849,7 +864,6 @@ connection.deleteBendpoint(index);
 
 Throws an `ArchiScriptException` if index position is out of bounds.
 
-
 #### .labelVisible
 
 Get/set the visibility of a connection label.
@@ -857,4 +871,49 @@ Get/set the visibility of a connection label.
 ```js
 connection.labelVisible = false;
 var isVisible = connection.labelVisible;
+```
+
+#### .lineWidth
+Get/set the connection line width.
+
+```js
+connection.lineWidth = 1; // Sets line width to normal
+connection.lineWidth = 2; // Sets line width to medium
+connection.lineWidth = 3; // Sets line width to heavy
+```
+
+#### .relativeBendpoints
+
+Get the relative bendpoint positions of a connection.
+
+Returns an array list of bendpoints in this format:
+
+```
+endY:
+endX:
+startY:
+startX:
+```
+
+```js
+connection.relativeBendpoints
+```
+
+Example:
+
+```js
+var bendpoints = connection.getRelativeBendpoints();
+var bendpoints = connection.relativeBendpoints;
+```
+
+#### <a id="source2"></a> .source
+Get the source of a Connection.
+```js
+connection.source // => return the diagram object/connection which is the source of the connection
+```
+
+#### <a id="target2"></a> .target
+Get the target of a Connection.
+```js
+connection.target // => return the diagram object/connection which is the target of the connection
 ```
