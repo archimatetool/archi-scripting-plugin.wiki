@@ -6,6 +6,16 @@
 
 ---
 # The Console
+The Console displays various messages and errors. Open the Console from the Scripts Manager sub-menu ("Show Console").
+
+There are various options in the Console sub-menus:
+
+- Clear Console
+- Scroll Lock
+- Word Wrap
+
+The Console's font can be set in Preferences - > Scripting -> Console Font.
+
 Output can be sent to jArchi's Console window using the following functions:
 
 ```js
@@ -68,10 +78,12 @@ There is no support for relative locations, so the following format is used:
 ```js
 load(__DIR__ + "path/file.js")
 ```
+
 ```
 __DIR__ contains the absolute path of the directory containing the current script.
 __FILE__ contains the absolute path of current script.
 __LINE__ contains the line number in which __LINE__ is used.
+__SCRIPTS_DIR__ contains the absolute path of the user's scripts directory as set in preferences.
 ```
 
 
@@ -87,7 +99,7 @@ Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --scr
 
 Then you can retrieve the user arguments in a jArchi script like this:
 
-```
+```js
 var args = getArgs();
 
 for(i = 0; i < args.length; i++) {
@@ -95,13 +107,24 @@ for(i = 0; i < args.length; i++) {
 }
 ```
 
+## exec()
+
+Execute a system command or program. Function arguments can be multiple.
+
+Examples:
+
+```js
+exec("notepad.exe", "newfile.txt");
+exec("notepad.exe");
+```
+
 ## shell variable
 
-the current SWT Shell is available thru the `shell` variable
+The current SWT Shell is available thru the `shell` variable
 
-```
+```js
 const TitleAreaDialog = Java.type("org.eclipse.jface.dialogs.TitleAreaDialog")
 const MyNewDialog= Java.extend(TitleAreaDialog)
-// Nashorn syntax!
+// Nashorn syntax
 var dlg = new MyNewDialog(shell) {... override methods here ...}
 ```
