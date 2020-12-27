@@ -1,3 +1,14 @@
+### Version 1.0.0 - TBD
+- Add a preference to use GraalVM (see https://github.com/archimatetool/archi-scripting-plugin/issues/85)
+- Add API to set and get Junction types (`ArchimateElementProxy#setJunctionType()`)
+- Add API for label expressions
+- Add API to merge relationships
+- Add `DiagramModelReferenceProxy` class to access `DiagramModelReferenceProxy#getRefView()` for referenced View
+- Add nested option to `createViewReference()` (see https://github.com/archimatetool/archi-scripting-plugin/issues/81)
+- Change `note` to `diagram-model-note` and `group` to `diagram-model-group`
+- Ignore case on `ArchimateRelationshipProxy#setAccessType()` values
+- [PreferencePage] Initialise font to current font in font chooser dialog
+
 ### Version 0.8.0 - June 23 2020
 - Add `setTextAlignment()` and `setTextPosition()` methods for visual objects
 - Add `setBorderType()` for Note and Group objects
