@@ -15,7 +15,7 @@
 - Add function `exec()` to execute system commands and programs
 - Allow setting of console font in Preferences -> Scripting -> Console Font
 - Use a monospaced font for Console by default
-- Add a content menu option in the Scripts Manager to not show a folder in Scripts context menus
+- Add a context menu option in the Scripts Manager to not show a folder in Scripts context menus
 - Add `__SCRIPTS_DIR__` global for the scripts folder
 - Script exceptions are written to the console rather than Archi's `.log` file
 - Copy an object's Features on `ArchimateConceptProxy#setType()`
