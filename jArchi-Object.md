@@ -24,18 +24,22 @@
 [.setAsCurrent()](#setascurrent)  
 
 ### Elements
+[.junctionType](#junctiontype)  
 [.merge](#merge)  
 
 ### Relationships
 [.accessType](#accesstype)  
 [.associationDirected](#associationDirected)  
 [.influenceStrength](#influencestrength)  
+[.merge](#merge2)  
 [.source](#source)  
 [.target](#target)  
 
 ### Folder
 [.add()](#add)  
 [.createFolder()](#createfolder)  
+[.labelExpression](#labelexpression)  
+[.labelValue](#labelvalue)  
 
 ### View (Diagram)
 [.add(element)](#addelement)  
@@ -58,9 +62,12 @@
 [.fontName](#fontname)  
 [.fontSize](#fontsize)  
 [.fontStyle](#fontstyle)  
+[.labelExpression](#labelexpression)  
+[.labelValue](#labelvalue)  
 [.lineColor](#linecolor)  
 [.opacity](#opacity)  
 [.outlineOpacity](#outlineopacity)  
+[.refView](#refview)  
 [.text](#text)  
 [.textAlignment](#textalignment)  
 [.textPosition](#textposition)  
@@ -318,6 +325,25 @@ myModel.setAsCurrent();
 ### Elements
 >Attributes and methods described in this section are available only on ArchiMate Elements
 
+#### .junctionType
+Applies only to Junctions.
+
+Get/set the type of a Junction.
+
+Allowed types - "and", "or"
+
+```js
+// Getters
+var type = junction.getJunctionType();
+var type = junction.junctionType;
+var type = junction.attr("junction-type");
+
+// Setters
+junction.setJunctionType("and");
+junction.junctionType = "and";
+junction.attr("junction-type", "or");
+```
+
 #### .merge()
 Merge this element and another element.
 
@@ -325,7 +351,7 @@ Merge this element and another element.
 element.merge(otherElement);
 ```
 
-- Existing diagram instances of the other Archimate element will be replaced with this element
+- Existing diagram instances of the other ArchiMate element will be replaced with this element
 - Elements have to be of the same type
 - Documentation of the other element is appended to this element's documentation
 - Properties of the other element are appended to this element's properties
@@ -387,6 +413,20 @@ relation.setInfluenceStrength("++");
 relation.influenceStrength = "++";
 selection.attr("influence-strength", "+++");
 ```
+
+#### <a id="merge2"></a> .merge()
+Merge this relationship and another relationship.
+
+```js
+element.merge(otherRelationship);
+```
+
+- Existing diagram instances of the other ArchiMate relationship will be replaced with this relationship
+- Relationships have to be of the same type
+- Documentation of the other relationship is appended to this relationship's documentation
+- Properties of the other relationship are appended to this relationship's properties
+- All source and target relationships of the other relationship are set to this relationship
+- The other relationship is not deleted
 
 #### .source
 Get/set the source of an ArchiMate Relationship.
@@ -483,7 +523,7 @@ var connection = archimateView.add(relationship, object1, object2);
 #### .createObject()
 Create and return a new visual object of type with given bounds.
 
-`type` can be one of "note" or "group"
+`type` can be one of `diagram-model-note` (or `note`) or `diagram-model-group` (or `group`)
 
 `autoNest` optional boolean parameter. If true the diagram object will be nested inside of any existing diagram object whose bounds surrounds the new object's bounds.
 
@@ -497,10 +537,10 @@ createObject(type, x, y, width, height, autoNest)
 Example:
 
 ```js
-var note = archimateView.createObject("note", 10, 200, 200, 100, true);
+var note = archimateView.createObject("diagram-model-note", 10, 200, 200, 100, true);
 note.setText("This is a note.\n\nHello World!");
 
-var group = archimateView.createObject("group", 10, 200, -1, -1);
+var group = archimateView.createObject("diagram-model-group", 10, 200, -1, -1);
 ```
 
 #### .createViewReference()
@@ -508,10 +548,13 @@ Create and return a new View reference object with given bounds.
 
 `view` is an existing View (diagram model)
 
+`autoNest` optional boolean parameter. If true the diagram object will be nested inside of any existing diagram object whose bounds surrounds the new object's bounds.
+
 Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
 
 ```js
 createViewReference(view, x, y, width, height)
+createViewReference(view, x, y, width, height, autoNest)
 ```
 
 Example:
@@ -740,6 +783,30 @@ diagramObject.fontStyle = "italic";
 diagramObject.fontStyle = "bolditalic";
 ```
 
+#### .labelExpression
+Get/set the label expression of a visual object or folder.
+
+```js
+// Getters
+var expression = object.getLabelExpression();
+var expression = object.labelExpression;
+var expression = object.attr("label-expression");
+
+// Setters
+object.setLabelExpression("${name}");
+object.labelExpression = "${name}";
+object.attr("label-expression", "${name}");
+```
+
+#### .labelValue
+Returns the calculated value of a visual object or folder's label expression.
+
+```js
+var labelValue = object.getLabelValue();
+var labelValue = object.labelValue;
+var labelValue = object.attr("label-expression");
+```
+
 #### .lineColor
 Get/set the line color of a visual object (box or connection). If preference for line color derived from fill color is set, this has no effect. A null value sets to default.
 
@@ -761,6 +828,13 @@ Get/set the outline opacity of a visual object (box). Does nothing on connection
 
 ```js
 diagramObject.outlineOpacity = 100; // Sets outline opacity to half
+```
+
+#### .refview
+Get the referenced View of a View reference object. Applies only to a View reference object.
+
+```js
+var view = viewRef.getRefView();
 ```
 
 #### .text
