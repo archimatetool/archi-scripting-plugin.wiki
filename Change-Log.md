@@ -1,4 +1,4 @@
-### Version 1.0.0 - TBD
+### Version 1.0.0 - January 4 2021
 - Add a preference to use GraalVM (see https://github.com/archimatetool/archi-scripting-plugin/issues/85)
 - Add API to set and get Junction types (`ArchimateElementProxy#setJunctionType()`)
 - Add API for label expressions
@@ -80,7 +80,7 @@
 - Fix regression of exported images x2 on hires screens on Windows
 
 
-### Version 0.4.2 - February 01 2019
+### Version 0.4.2 - February 1 2019
 - find() no longer returns connected relationships on diagram components
 - Don't scale exported images x2 on hires screens
 - Fix exception on activating scripts menu if the user scripts directory does not exist
