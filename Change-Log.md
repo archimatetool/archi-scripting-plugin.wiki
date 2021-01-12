@@ -1,12 +1,16 @@
-### Version 1.0.1 - January 12 2021
-- Now works on Archi 4.7.1
-- Use a Graal ProxyObject for Java Map objects if using Graal JS Engine (support field accessors like `bounds.x` and `bounds['x']`)
-- Added Function 
-- Function `exec()` is now deprecated - use `$.child_process.exec()` instead
+### Version 1.1.0 - January 12 2021
+- Use a Graal ProxyObject for Java Map objects if using Graal JS Engine (in order to support field accessors like `bounds.x` and `bounds['x']`)
+- Added Function `$.process.engine` to return the class name of the current Script Engine
+- Added Function `$.process.platform` to return the current operating system
 - Function `getArgs()` is now deprecated - use `$.process.argv` instead
+- Function `exec()` is now deprecated - use `$.child_process.exec()` instead
+- Add API to set the value of a connection bendpoint `DiagramModelConnectionProxy#setRelativeBendpoint(values, index)`
 - Allow `__SCRIPTS_DIR__` global variable to work from ACLI
 - Check for null script engine
+- Console is optimised and add Console.log(obj) method for GraalVM
 - Catch NPEs in Console
+- Fix potential memory leaks
+- Now works on Archi 4.7.1 again
 
 
 ### Version 1.0.0 - January 4 2021
