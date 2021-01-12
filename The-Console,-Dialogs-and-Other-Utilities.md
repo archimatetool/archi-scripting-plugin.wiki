@@ -88,8 +88,7 @@ __SCRIPTS_DIR__ contains the absolute path of the user's scripts directory as se
 
 
 # Other Features
-
-## getArgs()
+## $.process.argv (was getArgs())
 
 If you are running a jArchi script from the Archi Command Line Interface (ACLI) you may wish to provide additional command line arguments and retrieve these from jArchi. For example you can run a jArchi script like this:
 
@@ -100,22 +99,38 @@ Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --scr
 Then you can retrieve the user arguments in a jArchi script like this:
 
 ```js
-var args = getArgs();
+var arguments = $.process.argv;
 
-for(i = 0; i < args.length; i++) {
-    console.log(args[i]);
+for(i = 0; i < arguments.length; i++) {
+    console.log(arguments[i]);
 }
 ```
 
-## exec()
+## $.child_process.exec() (was exec())
 
 Execute a system command or program. Function arguments can be multiple.
 
 Examples:
 
 ```js
-exec("notepad.exe", "newfile.txt");
-exec("notepad.exe");
+$.child_process.exec("notepad.exe", "newfile.txt");
+$.child_process.exec("notepad.exe");
+```
+
+## $.process.engine
+
+Returns the class name of the current Script Engine. Can be useful in scripts to determine with engine is being used in case of API differences.
+
+```js
+var engineName = $.process.engine;
+```
+
+## $.process.platform
+
+Returns the short name  of the current operating system.
+
+```js
+var platform = $.process.platform;
 ```
 
 ## shell variable
