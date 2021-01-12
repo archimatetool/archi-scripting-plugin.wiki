@@ -1,3 +1,14 @@
+### Version 1.0.1 - January 12 2021
+- Now works on Archi 4.7.1
+- Use a Graal ProxyObject for Java Map objects if using Graal JS Engine (support field accessors like `bounds.x` and `bounds['x']`)
+- Added Function 
+- Function `exec()` is now deprecated - use `$.child_process.exec()` instead
+- Function `getArgs()` is now deprecated - use `$.process.argv` instead
+- Allow `__SCRIPTS_DIR__` global variable to work from ACLI
+- Check for null script engine
+- Catch NPEs in Console
+
+
 ### Version 1.0.0 - January 4 2021
 - Add a preference to use GraalVM (see https://github.com/archimatetool/archi-scripting-plugin/issues/85)
 - Add API to set and get Junction types (`ArchimateElementProxy#setJunctionType()`)
