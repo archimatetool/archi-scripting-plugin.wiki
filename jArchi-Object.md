@@ -80,6 +80,7 @@
 [.labelVisible](#labelvisible)  
 [.lineWidth](#linewidth)  
 [.relativeBendpoints](#relativebendpoints)  
+[.setRelativeBendpoint](#setRelativeBendpoint)  
 [.source](#source2)  
 [.target](#target2)  
 
@@ -978,6 +979,33 @@ Example:
 ```js
 var bendpoints = connection.getRelativeBendpoints();
 var bendpoints = connection.relativeBendpoints;
+```
+
+#### .setRelativeBendpoint()
+
+Set a connection's existing bendpoint to a new position.
+
+```js
+connection.setRelativeBendpoint(bendpoint, index)
+```
+
+Example:
+
+```js
+// New bendpoint position
+var bp = {
+    startX: 200,
+    startY: 200,
+    endX: 10,
+    endY: 10
+}
+
+// Select a connection which has some bendpoints
+var connection = ...;
+
+// Set the bendpoint at index position 0 to new bendpoint
+// Will throw an exception if index is out of range
+connection.setRelativeBendpoint(bp, 0);
 ```
 
 #### <a id="source2"></a> .source
