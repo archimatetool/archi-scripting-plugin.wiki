@@ -1,7 +1,7 @@
 ### Version 1.1.0 - January 12 2021
 - Use a Graal ProxyObject for Java Map objects if using Graal JS Engine (in order to support field accessors like `bounds.x` and `bounds['x']`)
-- Added Function `$.process.engine` to return the class name of the current Script Engine
-- Added Function `$.process.platform` to return the current operating system
+- Added global`$.process.engine` to return the class name of the current Script Engine
+- Added global `$.process.platform` to return the current operating system
 - Function `getArgs()` is now deprecated - use `$.process.argv` instead
 - Function `exec()` is now deprecated - use `$.child_process.exec()` instead
 - Add API to set the value of a connection bendpoint `DiagramModelConnectionProxy#setRelativeBendpoint(values, index)`
