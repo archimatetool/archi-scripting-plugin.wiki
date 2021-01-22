@@ -1,1 +1,14 @@
 ### Including an external Java jar file or folder in the classpath
+
+See https://forum.archimatetool.com/index.php?topic=958.0 for the background.
+
+If you want to add a Java jar named `extension.jar` to the runtime classpath so that you can access its Java classes from a jArchi script
+
+#### Using the Nashorn Script Engine
+
+Add this to the `Archi.ini` file:
+
+```
+-Dnashorn.args=-cp /path/to/extension.jar
+```
+
