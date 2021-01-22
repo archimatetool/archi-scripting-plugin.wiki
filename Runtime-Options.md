@@ -1,4 +1,4 @@
-### Including an external Java jar file or folder in the classpath
+### Adding an external Java jar file to the classpath
 
 See https://forum.archimatetool.com/index.php?topic=958.0 for the background.
 
@@ -12,3 +12,10 @@ Add this to the `Archi.ini` file:
 -Dnashorn.args=-cp /path/to/extension.jar
 ```
 
+#### Using the GraalVM Script Engine
+
+Add this to the script file:
+
+```
+Java.addToClasspath("path_to/extension.jar");
+```
