@@ -19,3 +19,7 @@ Add this to the script file:
 ```
 Java.addToClasspath("path_to/extension.jar");
 ```
+
+#### Issues
+
+See this bug concerning using jar files: https://github.com/oracle/graaljs/issues/413
