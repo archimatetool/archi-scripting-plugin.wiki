@@ -38,6 +38,8 @@ Remember - a script will change your model. You can "Undo" a script at any time.
 ## Organise your Scripts
 You can add new folders and files in the Scripts Manager as well as organising them with drag and drop. You can drag and drop files from the desktop to the Scripts Manager with the option to either copy them or link to them.
 
+jArchi scripts and folders are shown in the right-click context menu when selecting objects in Archi's Models Tree and Views. Script folders can be hidden in the context menus by selecting the folder in the Scripts Manager, right-clicking, and selecting "Don't show in context menus". This can be reversed by selecting the folder in the Scripts Manager, right-clicking, and selecting "Show in context menus".
+
 ## Scripts Manager Options
 ### Refresh UI When Running Script
 This is a menu item under the local menu (the little triangle) in the Scripts Manager toolbar. Normally, when long running scripts are run the UI is not updated and, if you are writing to console.log("message"), you won't see the console update until the script has finished. Enabling this allows the UI to be periodically updated in the background and so messages are written to the console in real time.
