@@ -26,7 +26,6 @@ _Note that some scripts assume that you have an ArchiMate model selected in the 
 
 jArchi scripts have an *.ajs file extension.
 
-A good start is to select a model in the Models Tree and run the "Anonymize" script. Take a look at the model's names, documentation and properties. Click "Undo" in Archi to undo this action.
 
 ## Select your Script Editor
 As jArchi scripts are JavaScript you should set your preferred code editor in Archi's Preferences. This is found in the "Scripting" tab of Preferences. Set the path to your preferred editor. An example is "C:\Program Files\Microsoft VS Code\Code.exe". You can edit the script by pressing the "Edit" button.
