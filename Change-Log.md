@@ -1,3 +1,11 @@
+### Version 1.1.1 - August 18 2021
+- Add DiagramModelProxy#createDiagramConnection()
+- Add DiagramModelConnectionProxy#setTextPosition()
+- Add DiagramModelConnectionProxy#setStyle()
+- Add "Show Console" action in Tools menu and main toolbar
+- Catch exceptions for RunArchiScript.run() in order to display an error dialog
+- Simplify DnD operation in Scripts Tree
+
 ### Version 1.1.0 - January 12 2021
 - Use a Graal ProxyObject for Java Map objects if using Graal JS Engine (in order to support field accessors like `bounds.x` and `bounds['x']`)
 - Added global`$.process.engine` to return the class name of the current Script Engine
