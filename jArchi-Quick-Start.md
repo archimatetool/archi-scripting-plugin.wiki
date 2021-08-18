@@ -33,6 +33,8 @@ As jArchi scripts are JavaScript you should set your preferred code editor in Ar
 ## Running a Script
 To run a script you can either press the "Run Script" button in the Scripts Manager or select the script from the "Scripts" context menu (right-click) available in the Models Tree or in a diagram view.
 
+Remember - a script will change your model. You can "Undo" a script at any time.
+
 ## Organise your Scripts
 You can add new folders and files in the Scripts Manager as well as organising them with drag and drop. You can drag and drop files from the desktop to the Scripts Manager with the option to either copy them or link to them.
 
