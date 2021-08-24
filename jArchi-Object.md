@@ -713,6 +713,13 @@ diagramObject.bounds = {x: 10, y: 10, width: -1, height: -1};
 diagramObject.bounds = {x: 10, y: 10};
 ```
 
+```js
+var x = diagramObject.bounds.x;
+var y = diagramObject.bounds.y;
+var width = diagramObject.bounds.width;
+var height = diagramObject.bounds.height;
+```
+
 ### .concept
 Get the ArchiMate concept related to a visual object (box or connection).
 ```js
