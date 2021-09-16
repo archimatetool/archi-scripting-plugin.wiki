@@ -55,7 +55,7 @@ var filePath = window.promptOpenFile({ title: "Open Model", filterExtensions: ["
 
 ## Prompt to open a directory
 ```js
-var dirPath = window.promptOpenDirectory({ title: "Open Folder", "/defaultPath" });
+var dirPath = window.promptOpenDirectory({ title: "Open Folder", filterPath: "/defaultPath" });
 ```
 
 ## Prompt to save a file
