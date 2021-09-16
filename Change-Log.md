@@ -1,9 +1,22 @@
+### Version 1.2 - Coming soon...
+- Minimum Archi 4.9 required
+- Add support for specializations/profiles/images
+- Add API to render a View as SVG/SVG String/PDF and add functions to save images directly to file
+- Add`setGradient/getGradient` for diagram objects
+- Add `$.process.release` for Archi and jArchi version numbers
+- Ensure parent folder is written on file operations
+- Console - set tab width to 4 spaces
+- On exception print the first few lines of the stack trace in the console
+- Add "Convert to type" example scripts
+- Ampersands show in script context menus
+- Internal fixes and improvements
+
 ### Version 1.1.1 - August 18 2021
-- Add DiagramModelProxy#createDiagramConnection()
-- Add DiagramModelConnectionProxy#setTextPosition()
-- Add DiagramModelConnectionProxy#setStyle()
+- Add `DiagramModelProxy#createDiagramConnection()`
+- Add `DiagramModelConnectionProxy#setTextPosition()`
+- Add `DiagramModelConnectionProxy#setStyle()`
 - Add "Show Console" action in Tools menu and main toolbar
-- Catch exceptions for RunArchiScript.run() in order to display an error dialog
+- Catch exceptions for `RunArchiScript.run()` in order to display an error dialog
 - Simplify DnD operation in Scripts Tree
 
 ### Version 1.1.0 - January 12 2021
