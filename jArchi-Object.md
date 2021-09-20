@@ -535,7 +535,7 @@ createConnection(source, target);
 
 `target` - the target object
 
-Connections can not be created between ArchiMate objects.
+Connections can not be created between two ArchiMate objects.
 
 Example:
 
