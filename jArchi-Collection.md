@@ -23,6 +23,10 @@ This is the main selector method for jArchi. It returns an actionable collection
 ```js
 $(selector) // => collection
 $(collection) // => self
+````
+Note that you can easily wrap an object into a collection, which makes it possible to use collection-only methods on single objects.
+```js
+$(object) // => collection containing passed object
 ```
 
 #### Name Selector ("._name_")
