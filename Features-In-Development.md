@@ -14,7 +14,7 @@ Create a new specialization with the given name, concept type and image. If a sp
 
 `conceptType` - The concept type in kebab-case format.
 
-`image` - An image id previously stored from `model.createImage()`, or from a `Specialization` object returned from `model.getSpecializations()`, or `model.findSpecialization()`. Can be null for no image.
+`image` - An image object previously stored from `model.createImage()`, or from a `Specialization` object returned from `model.getSpecializations()`, or `model.findSpecialization()`. Can be null for no image.
 
 Returns a `Specialization` object containing the fields `name`, `conceptType`, and `image`
 
@@ -26,7 +26,8 @@ var specialization = model.createSpecialization("Oscar", "business-actor", image
 var name = specialization.name;
 var conceptType = specialization.type;
 var image = specialization.image;
-
+console.log("Image height: " + image.height);
+console.log("Image width: " + image.width);
 ```
 
 A `Specialization` object's properties can be set:
@@ -35,7 +36,6 @@ A `Specialization` object's properties can be set:
 specialization.name = "New Name";
 specialization.conceptType = "business-object";
 specialization.image = imageIDFromAnotherImage;
-
 ```
 
 If a `Specialization` object already exists with the given name and/or concept type these properties cannot be set.
@@ -51,7 +51,7 @@ Returns a list of all `Specialization` objects in the model. A `Specialization` 
 Example:
 
 ```js
- model.specializations.forEach(specialization => {
+model.specializations.forEach(specialization => {
     console.log(specialization.name);
     console.log(specialization.type);
     console.log(specialization.image);
@@ -78,15 +78,19 @@ var specialization = model.findSpecialization("Oscar", "business-actor";
 
 Load an image from file and store it in the model.
 
-Returns the id of the image which can used to assign to a specialization or visual object. If the image is already loaded in the model, its id is returned. Images are matched on content not name.
+Returns the image object which can used to assign to a specialization or visual object. If the image is already loaded in the model, it is returned. Images are matched on content not name.
 
-`filePath` The full file path and file name of the image
+An image object has fields `width` and `height`.
+
+`filePath` The full file path and file name of the image to load.
 
 Example:
 
 ```js
-selectedDiagramObject.image = model.createImage("cat.png");
-
+var image = model.createImage("cat.png");
+console.log("Image height: " + image.height);
+console.log("Image width: " + image.width);
+selectedDiagramObject.image = image;
 ```
 
 ### concept.specialization
@@ -278,5 +282,3 @@ Render a view to file image in PDF format
 `view` - The view to render
 
 `filePath` - The full file path and file name of the image
-
-
