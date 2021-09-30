@@ -35,7 +35,7 @@ A `Specialization` object's properties can be set:
 ```js
 specialization.name = "New Name";
 specialization.conceptType = "business-object";
-specialization.image = imageIDFromAnotherImage;
+specialization.image = imageFromAnotherImage;
 ```
 
 If a `Specialization` object already exists with the given name and/or concept type these properties cannot be set.
