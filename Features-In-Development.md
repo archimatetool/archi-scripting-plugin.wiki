@@ -2,7 +2,7 @@
 
 > Note - these features require Archi 4.9.0
 
-## Specialization Functions
+## Specialization Model Functions
 
 ### model.createSpecialization()
 
@@ -93,18 +93,17 @@ console.log("Image width: " + image.width);
 selectedDiagramObject.image = image;
 ```
 
-### concept.specialization
-
-Get/set the specialization name for a concept. Will create a new specialization with that name and concept type if it does not already exist. 
-
-```js
-concept.specialization = "My Specialization";
-var specializationName = concept.specialization;
-```
-
-
 
 ## Object Functions
+
+### .specialization
+
+Get/set the specialization name for an object or concept. Will create a new specialization with that name and concept type if it does not already exist. 
+
+```js
+object.specialization = "My Specialization";
+var specializationName = object.specialization;
+```
 
 ### .showIcon
 
