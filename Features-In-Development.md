@@ -8,7 +8,7 @@
 
 `model.createSpecialization(name, conceptType, image)`
 
-Create a new specialization with the given name, concept type and image. If a specialization of the same name and type already exists, that is returned.
+Create a new specialization with the given name, concept type and image. If a specialization of the same name and type already exists, an exception is thrown.
 
 `name` - The name of the specialization
 
@@ -21,8 +21,15 @@ Returns a `Specialization` object containing the fields `name`, `conceptType`, a
 Example:
 
 ```js
+// Create a new specialization with image for Business Actor called "Oscar"
 var image = model.createImage("cat.png");
 var specialization = model.createSpecialization("Oscar", "business-actor", image);
+
+// Set the specialization on a concept by using its name
+var businessActor = ...;
+businessActor.specialization = "Oscar";
+
+// We can get its properties
 var name = specialization.name;
 var conceptType = specialization.type;
 var image = specialization.image;
@@ -38,7 +45,7 @@ specialization.conceptType = "business-object";
 specialization.image = imageFromAnotherImage;
 ```
 
-If a `Specialization` object already exists with the given name and/or concept type these properties cannot be set.
+If a `Specialization` object already exists with the given name and/or concept type the `name` and `conceptType` properties cannot be set.
 
 A `Specialization` object can be deleted from the model with `specialization.delete()`. All concept references to the specialization are also deleted.
 
@@ -98,10 +105,11 @@ selectedDiagramObject.image = image;
 
 ### .specialization
 
-Get/set the specialization name for an object or concept. Will create a new specialization with that name and concept type if it does not already exist. 
+Get/set the specialization for an object or concept. The specialization should have been created first. 
 
 ```js
-object.specialization = "My Specialization";
+var specialization = model.createSpecialization("Oscar", "business-actor", image);
+object.specialization = "Oscar";
 var specializationName = object.specialization;
 ```
 
