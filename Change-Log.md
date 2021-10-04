@@ -6,7 +6,7 @@
 - Add `$.process.release` for Archi and jArchi version numbers
 - Ensure parent folder is written on file operations
 - Console - set tab width to 4 spaces
-- On exception print the first few lines of the stack trace in the console
+- On exception print the first few lines of the stack trace in the console if it is an internal error
 - Add "Convert to type" example scripts
 - Ampersands show in script context menus
 - Internal fixes and improvements
