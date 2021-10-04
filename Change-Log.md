@@ -9,7 +9,7 @@
 - On exception print the first few lines of the stack trace in the console if it is an internal error
 - Add "Convert to type" example scripts
 - Ampersands show in script context menus
-- Ensure Console output is re-directed on console.show() and console.hide()
+- Ensure system console output is re-directed on console.show() and console.hide()
 - Internal fixes and improvements
 
 ### Version 1.1.1 - August 18 2021
