@@ -6,6 +6,7 @@
 
 ### model.createSpecialization()
 
+`model.createSpecialization(name, conceptType)`
 `model.createSpecialization(name, conceptType, image)`
 
 Create a new specialization with the given name, concept type and image. If a specialization of the same name and type already exists, an exception is thrown.
@@ -14,7 +15,7 @@ Create a new specialization with the given name, concept type and image. If a sp
 
 `conceptType` - The concept type in kebab-case format.
 
-`image` - An image object previously stored from `model.createImage()`, or from a `Specialization` object returned from `model.getSpecializations()`, or `model.findSpecialization()`. Can be null for no image.
+`image` - An image object previously stored from `model.createImage()`, or from a `Specialization` object returned from `model.getSpecializations()`, or `model.findSpecialization()`. Can be omitted or null for no image.
 
 Returns a `Specialization` object containing the fields `name`, `conceptType`, and `image`
 
