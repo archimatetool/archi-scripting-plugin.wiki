@@ -7,6 +7,7 @@
 ### model.createSpecialization()
 
 `model.createSpecialization(name, conceptType)`
+
 `model.createSpecialization(name, conceptType, image)`
 
 Create a new specialization with the given name, concept type and image. If a specialization of the same name and type already exists, an exception is thrown.
