@@ -115,6 +115,8 @@ object.specialization = "Oscar";
 var specializationName = object.specialization;
 ```
 
+Note - a specialization is assigned to a concept by its name, not the `Specialization` object.
+
 ### .showIcon
 
 Get/set whether to show the small icon for an ArchiMate object or View Reference.
