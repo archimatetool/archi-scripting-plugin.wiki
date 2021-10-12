@@ -1,4 +1,4 @@
-### Version 1.2 - Coming soon...
+### Version 1.2 - October 12 2021
 - Minimum Archi 4.9 required
 - Add support for specializations/profiles/images
 - Add API to render a View as SVG/SVG String/PDF and add functions to save images directly to file
