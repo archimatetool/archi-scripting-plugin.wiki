@@ -88,6 +88,7 @@ __SCRIPTS_DIR__ contains the absolute path of the user's scripts directory as se
 
 
 # Other Features
+
 ## $.process.argv (was getArgs())
 
 If you are running a jArchi script from the Archi Command Line Interface (ACLI) you may wish to provide additional command line arguments and retrieve these from jArchi. For example you can run a jArchi script like this:
@@ -132,6 +133,39 @@ Returns the short name  of the current operating system.
 ```js
 var platform = $.process.platform;
 ```
+
+## $.process.release.archiName
+
+Returns the app name - `Archi`
+
+```js
+var name = $.process.release.archiName;
+```
+
+## $.process.release.archiVersion
+
+Returns the app version, for example `4.9.0.202109160630`
+
+```js
+var version = $.process.release.archiVersion;
+```
+
+## $.process.release.jArchiName 
+
+Returns the jArchi name - `Archi Scripting (jArchi)`
+
+```js
+var name = $.process.release.jArchiName;
+```
+
+## $.process.release.jArchiVersion
+
+Returns the jArchi version, for example `1.2.0.202109160630`
+
+```js
+var version = $.process.release.jArchiVersion;
+```
+
 
 ## shell variable
 
