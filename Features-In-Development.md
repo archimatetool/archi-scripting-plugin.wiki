@@ -1,6 +1,8 @@
-# Upcoming Features for jArchi 1.2
+# Features for jArchi 1.2
 
 > Note - these features require Archi 4.9.0
+
+> 12 October 2021 - the following texts have been added to the main wiki
 
 ## Specialization Model Functions
 
