@@ -1,8 +1,5 @@
 # jArchi Quick Start
-This is a very brief introduction to jArchi to help you get going.
-
-**As this is in the beta stage, please do not run jArchi scripts on models without a backup! Please experiment on test models.**
-
+> This is a very brief introduction to jArchi to help you get going.
 
 ## Install the jArchi plug-in
 
