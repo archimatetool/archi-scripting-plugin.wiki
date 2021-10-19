@@ -1038,7 +1038,7 @@ Returns the calculated value of a visual object or folder's label expression.
 ```js
 var labelValue = object.getLabelValue();
 var labelValue = object.labelValue;
-var labelValue = object.attr("label-expression");
+var labelValue = object.attr("label-value");
 ```
 
 ### .lineColor
