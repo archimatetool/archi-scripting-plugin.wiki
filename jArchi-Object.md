@@ -78,7 +78,7 @@
 [.lineColor](#linecolor)  
 [.opacity](#opacity)  
 [.outlineOpacity](#outlineopacity)  
-[.refView](#refview)  
+[.refView](#refView)  
 [.showIcon](#showIcon)  
 [.specialization](#specialization)  
 [.text](#text)  
@@ -1064,11 +1064,11 @@ Get/set the outline opacity of a visual object (box). Does nothing on connection
 diagramObject.outlineOpacity = 100; // Sets outline opacity to half
 ```
 
-### .refview
+### .refView
 Get the referenced View of a View reference object. Applies only to a View reference object.
 
 ```js
-var view = viewRef.getRefView();
+var view = viewRef.refView;
 ```
 
 ### .showIcon
