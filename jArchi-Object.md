@@ -547,7 +547,7 @@ selection.attr("influence-strength", "+++");
 Merge this relationship and another relationship.
 
 ```js
-element.merge(otherRelationship);
+relation.merge(otherRelation);
 ```
 
 - Existing diagram instances of the other ArchiMate relationship will be replaced with this relationship
