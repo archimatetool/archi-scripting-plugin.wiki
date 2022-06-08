@@ -1307,13 +1307,13 @@ Get/set the text position for a Connection.
 Allowed values are defined as constants:
 
 ```
-CONNECION_TEXT_POSITION.SOURCE (value of 0)
-CONNECION_TEXT_POSITION.MIDDLE (value of 1)
-CONNECION_TEXT_POSITION.TARGET (value of 2)
+CONNECTION_TEXT_POSITION.SOURCE (value of 0)
+CONNECTION_TEXT_POSITION.MIDDLE (value of 1)
+CONNECTION_TEXT_POSITION.TARGET (value of 2)
 ```
 
 Example:
 
 ```js
-connection.textPosition = CONNECION_TEXT_POSITION.TARGET;
+connection.textPosition = CONNECTION_TEXT_POSITION.TARGET;
 ```
