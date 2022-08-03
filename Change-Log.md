@@ -1,3 +1,11 @@
+### Version 1.2.1 - August 4 2022
+- Profile names are checked for case-insensitive
+- GraalVM is the default JS engine and Nashorn is now deprecated
+- It is possible to use a Java version greater than 11 and it won't complain about Nashorn not being present
+- jArchi now lazily loads as required
+- [Mac Silicon] Make Tree Item height the same as the Intel version
+- Fix typo in CONNECTION_TEXT_POSITION
+
 ### Version 1.2 - October 12 2021
 - Minimum Archi 4.9 required
 - Add support for specializations/profiles/images
