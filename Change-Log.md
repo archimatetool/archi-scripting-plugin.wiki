@@ -1,6 +1,6 @@
 ### Version 1.2.1 - August 4 2022
 - Profile names are checked for case-insensitive
-- GraalVM is the default JS engine and Nashorn is now deprecated
+- GraalVM is the default JS engine and Nashorn is now deprecated (although still present in Java 11)
 - It is possible to use a Java version greater than 11 and it won't complain about Nashorn not being present
 - jArchi now lazily loads as required
 - [Mac Silicon] Make Tree Item height the same as the Intel version
