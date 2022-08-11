@@ -1,4 +1,5 @@
-### Version 1.2.1 - Coming soon
+### Version 1.2.1 - August 11 2022
+- This version is required when using Archi 4.10 as previous versions of jArchi are not recognised due to a change in Eclipse 4.25
 - Profile names are checked for case-insensitive
 - GraalVM is the default JS engine and Nashorn is now deprecated (although still present in Java 11)
 - It is possible to use a Java version greater than 11 and it won't complain about Nashorn not being present
