@@ -1,3 +1,12 @@
+### Version 1.3 - November 4 2022
+- Update to GraalVM 22.2
+- No need to use a ProxyObject for HashMap with updated GraalVM
+- Dynamically load Nashorn if available
+- Build with dir structure instead of jar file
+- IMAGE_POSITION constants should use CENTER not CENTRE
+- Show more exception detail and error line numbers when a script fails
+- Escape apostrophes in file path when calling load('filepath')
+
 ### Version 1.2.1 - August 11 2022
 - This version is required when using Archi 4.10 as previous versions of jArchi are not recognised due to a change in Eclipse 4.25
 - Profile names are checked for case-insensitive
