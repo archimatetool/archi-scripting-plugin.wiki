@@ -1,3 +1,6 @@
+### Version 1.3.1 - November 4 2022
+- Fix class not found exception
+
 ### Version 1.3 - November 4 2022
 - Update to GraalVM 22.3
 - No need to use a ProxyObject for HashMap with updated GraalVM
