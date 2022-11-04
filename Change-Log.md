@@ -1,5 +1,5 @@
 ### Version 1.3 - November 4 2022
-- Update to GraalVM 22.2
+- Update to GraalVM 22.3
 - No need to use a ProxyObject for HashMap with updated GraalVM
 - Dynamically load Nashorn if available
 - Build with dir structure instead of jar file
