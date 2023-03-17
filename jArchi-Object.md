@@ -98,6 +98,7 @@
 [.specialization](#specialization)  
 [.style](#style)  
 [.target](#target2)  
+[.textAlignment](#textalignment2)  
 [.textPosition](#textposition2)  
 
 
@@ -1299,6 +1300,21 @@ Get the target of a Connection.
 
 ```js
 connection.target // => return the diagram object/connection which is the target of the connection
+```
+
+### <a id="textAlignment2"></a> .textAlignment
+Get/set the text alignment for a Connection.
+
+Allowed values are defined as constants:
+
+```
+TEXT_ALIGNMENT.LEFT (value of 1)
+TEXT_ALIGNMENT.CENTER (value of 2)
+TEXT_ALIGNMENT.RIGHT (value of 4)
+```
+
+```js
+diagramObject.textAlignment = TEXT_ALIGNMENT.LEFT;
 ```
 
 ### <a id="textPosition2"></a> .textPosition
