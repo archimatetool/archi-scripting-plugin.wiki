@@ -1302,7 +1302,7 @@ Get the target of a Connection.
 connection.target // => return the diagram object/connection which is the target of the connection
 ```
 
-### <a id="textAlignment2"></a> .textAlignment
+### <a id="textalignment2"></a> .textAlignment
 Get/set the text alignment for a Connection.
 
 Allowed values are defined as constants:
@@ -1317,7 +1317,7 @@ TEXT_ALIGNMENT.RIGHT (value of 4)
 connection.textAlignment = TEXT_ALIGNMENT.LEFT;
 ```
 
-### <a id="textPosition2"></a> .textPosition
+### <a id="textposition2"></a> .textPosition
 Get/set the text position for a Connection.
 
 Allowed values are defined as constants:
