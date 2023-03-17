@@ -1314,7 +1314,7 @@ TEXT_ALIGNMENT.RIGHT (value of 4)
 ```
 
 ```js
-diagramObject.textAlignment = TEXT_ALIGNMENT.LEFT;
+connection.textAlignment = TEXT_ALIGNMENT.LEFT;
 ```
 
 ### <a id="textPosition2"></a> .textPosition
