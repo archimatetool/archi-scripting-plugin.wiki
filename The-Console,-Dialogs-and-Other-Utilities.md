@@ -63,6 +63,11 @@ var dirPath = window.promptOpenDirectory({ title: "Open Folder", filterPath: "/d
 var filePath = window.promptSaveFile({ title: "Save Model", filterExtensions: [ "*.archimate", "*.xml" ] });
 ```
 
+## Prompt for a selection
+(Since jArchi 1.4)
+```js
+var selection = window.promptSelection("Choose selection", ["Option 1", "Option 2"] );
+```
 
 # Including Other Script Files
 
