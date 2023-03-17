@@ -1,3 +1,14 @@
+### Version 1.4 - (Not yet released)
+- Dependent on Archi 5 and Java 17
+- Add shortcut keys for scripts
+- Add a top level Scripts menu
+- Add window.promptSelection
+- Implement text alignment for connections
+- Check for possible null files list in Scripts Manager (for example Mac directory access not allowed)
+- Add basic contextual help support
+- Scripts Manager tree provides lexical label comparison based on locale (no more “état” at the end of the list)
+- Excel example script - add Specialization and tidy
+
 ### Version 1.3.1 - November 4 2022
 - Fix class not found exception
 
