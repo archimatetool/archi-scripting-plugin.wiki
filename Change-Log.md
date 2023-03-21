@@ -1,4 +1,4 @@
-### Version 1.4 - (Not yet released)
+### Version 1.4 - March 21 2023
 - Dependent on Archi 5 and Java 17
 - Add shortcut keys for scripts
 - Add a top level Scripts menu
