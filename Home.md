@@ -12,6 +12,7 @@
 * [[Community shared scripts]]
 * [[Runtime Options|Runtime-Options]]
 * [[Optimising Your Script and Runtime Considerations]]
+* [[Assigning Shortcut Keys to Scripts]]
 * [[Change Log|Change-Log]]
 * [[Features In Development]]
 * [[Developer Notes]]
