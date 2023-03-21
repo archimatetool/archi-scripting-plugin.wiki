@@ -11,4 +11,8 @@ Firstly you'll need to assign key bindings in the "Keys" preference page. Assign
 
 ### Assign a script to a key binding
 
-In the Scripts Manager, right-click on a script
+In the Scripts Manager, right-click on a script and select "Assign Shortcut Key" and choose one of the defined key bindings:
+
+![assign](https://user-images.githubusercontent.com/600504/226591563-ca42a74e-1333-48cb-8d91-fdada7aadce8.png)
+
+From here you can also un-assign a shortcut key.
