@@ -1,5 +1,5 @@
 ### Version 1.4 - March 21 2023
-- Dependent on Archi 5 and Java 17
+- Requires Archi 5 (and Java 17)
 - Add shortcut keys for scripts
 - Add a top level Scripts menu
 - Add window.promptSelection
