@@ -288,7 +288,7 @@ An image object has fields `width` and `height`.
 Example:
 
 ```js
-var image = model.createImage("cat.png");
+var image = model.createImage("path_to/cat.png");
 console.log("Image height: " + image.height);
 console.log("Image width: " + image.width);
 selectedDiagramObject.image = image;
