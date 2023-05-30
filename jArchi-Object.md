@@ -669,7 +669,7 @@ Example:
 var selectedView = $('view').get(0); // Get first view in the model
 var note = selectedView.createObject("diagram-model-note", 10, 200, -1, -1); // Add a note
 var group = selectedView.createObject("diagram-model-group", 10, 300, -1, -1); // Add a group
-var connection = view.createConnection(note, group); // Create and add a connection
+var connection = selectedView.createConnection(note, group); // Create and add a connection
 connection.name = "My Connection"; // Give it a name
 ```
 
