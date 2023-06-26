@@ -2,6 +2,12 @@
 
 https://github.com/archi-contribs/jarchi-community-script-pack
 
+### jarchi-lib
+
+Collection of jArchi scripts curated and developed by Robert Chevallier.
+
+https://github.com/rchevallier/jarchi-lib
+
 ### Other Scripts
 
 [GitHub Gist](https://gist.github.com/) is simple way to share (and thus find) jArchi script. Just follow these conventions:
