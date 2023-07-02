@@ -17,4 +17,4 @@ Eclipse ships with `icu4j` (`com.ibm.icu_67.1.0.v20200706-1749.jar`) so we get t
 
 A useful link for dependencies:
 
-https://www.graalvm.org/22.1/reference-manual/js/RunOnJDK/
+https://www.graalvm.org/latest/reference-manual/js/RunOnJDK/
