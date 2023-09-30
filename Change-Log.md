@@ -1,3 +1,9 @@
+### Version 1.5 - Coming soon!
+- Add `setIconColor/getIconColor` for diagram objects
+- Add `openInUI` for Views
+- Implement Import Model into current model with `model#merge()`
+- Fix Relationship source and target not being set when adding a new relation, or setting a new relation type, and then doing undo followed by redo
+
 ### Version 1.4 - March 21 2023
 - Requires Archi 5 (and Java 17)
 - Add shortcut keys for scripts
