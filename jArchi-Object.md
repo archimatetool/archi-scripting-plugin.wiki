@@ -21,6 +21,7 @@
 [.createSpecialization()](#createSpecialization)  
 [.findSpecialization()](#findSpecialization)  
 [.getPath()](#getpath)  
+[.merge()](#merge)  
 [.openInUI()](#openinui)  
 [.purpose](#purpose)  
 [.save()](#save)  
@@ -54,6 +55,7 @@
 [.createObject()](#createobject)  
 [.createViewReference()](#createviewreference)  
 [.isAllowedConceptForViewpoint()](#isAllowedConceptForViewpoint)  
+[.openInUI()](#openInUI)  
 [.viewpoint](#viewpoint)  
 
 ## Visual Objects
@@ -69,6 +71,7 @@
 [.fontName](#fontname)  
 [.fontSize](#fontsize)  
 [.fontStyle](#fontstyle)  
+[.iconColor](#iconColor)  
 [.image](#image)  
 [.imageSource](#imageSource)  
 [.imagePosition](#imagePosition)  
@@ -399,6 +402,50 @@ var specialization = model.findSpecialization("Oscar", "business-actor";
 Return the path to the file location of the model, or null if not saved.
 ```js
 var filePath = model.getPath();
+```
+
+### .merge()
+Merge another model into this model. This is the equivalent of the "Import another model into the selected model" Archi action.
+
+`model.merge(filePath, update, updateAll)`  
+`model.merge(filePath, update, updateAll, messages)`
+
+Merge the model located at `filePath` into this model.
+
+`filePath` - path to the `*.archimate` model file  
+`update` - if true, update/replace target objects with source objects - sub-folders, concepts, folder structure, views  
+`updateAll` - if true update/replace model and top level folders' name, purpose, documentation and properties with source  
+`messages` - an optional empty array into which merge operation messages are stored
+
+Example:
+
+```js
+let messages = []; // List of messages returned by merge operation (optional)
+model.merge("pathToFile/mymodel.archimate", true, true, messages);
+messages.forEach(m => { // Print messages
+    console.log(m);
+});
+```
+
+`model.merge(anotherModel, update, updateAll)`  
+`model.merge(anotherModel, update, updateAll, messages)`
+
+Merge another model into this model.
+
+`anotherModel` - another model previously created or loaded in jArchi  
+`update` - if true, update/replace target objects with source objects - sub-folders, concepts, folder structure, views  
+`updateAll` - if true update/replace model and top level folders' name, purpose, documentation and properties with source  
+`messages` - an optional empty array into which merge operation messages are stored
+
+Example:
+
+```js
+let messages = []; // List of messages returned by merge operation (optional)
+let thatModel = $.model.load("pathToFile/mymodel.archimate");
+model.merge(thatModel, true, true, messages);
+messages.forEach(m => { // Print messages
+    console.log(m);
+});
 ```
 
 ### .openInUI()
@@ -732,6 +779,12 @@ Example:
 var isallowed = archimateView.isAllowedConceptForViewpoint("business-actor"));
 ```
 
+### .openInUI()
+Open the given View in the UI. If the View's model is not currently open in the UI, it is opened before the View is opened.
+
+```js
+theView.openInUI();
+```
 
 ### .viewpoint
 Get/set the Viewpoint of an ArchiMate View.
@@ -941,6 +994,17 @@ diagramObject.fontStyle = "normal";
 diagramObject.fontStyle = "bold";
 diagramObject.fontStyle = "italic";
 diagramObject.fontStyle = "bolditalic";
+```
+
+### .iconColor
+Get/set the color of the ArchiMate icon in the top-right corner.
+
+A null value or empty string sets to default color.
+
+```js
+diagramObject.iconColor = "#ff0000"; // Sets icon color to red
+diagramObject.iconColor = "#00ff00"; // Sets icon color to green
+diagramObject.iconColor = ""; // Sets icon color to default color.
 ```
 
 ### .image
