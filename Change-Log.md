@@ -1,4 +1,4 @@
-### Version 1.5 - Coming soon!
+### Version 1.5 - October 2 2023
 - Add `setIconColor/getIconColor` for diagram objects
 - Add `openInUI` for Views
 - Implement Import Model into current model with `model#merge()`
