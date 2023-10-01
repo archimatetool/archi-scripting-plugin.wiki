@@ -9,7 +9,7 @@
 - Requires Archi 5 (and Java 17)
 - Add shortcut keys for scripts
 - Add a top level Scripts menu
-- Add window.promptSelection
+- Add `window.promptSelection`
 - Implement text alignment for connections
 - Check for possible null files list in Scripts Manager (for example Mac directory access not allowed)
 - Add basic contextual help support
@@ -24,18 +24,18 @@
 - No need to use a ProxyObject for HashMap with updated GraalVM
 - Dynamically load Nashorn if available
 - Build with dir structure instead of jar file
-- IMAGE_POSITION constants should use CENTER not CENTRE
+- `IMAGE_POSITION` constants should use `CENTER` not `CENTRE`
 - Show more exception detail and error line numbers when a script fails
 - Escape apostrophes in file path when calling load('filepath')
 
 ### Version 1.2.1 - August 11 2022
 - This version is required when using Archi 4.10 as previous versions of jArchi are not recognised due to a change in Eclipse 4.25
 - Profile names are checked for case-insensitive
-- GraalVM is the default JS engine and Nashorn is now deprecated (although still present in Java 11)
+- GraalVM is the default JS engine and Nashorn is now deprecated (although still present)
 - It is possible to use a Java version greater than 11 and it won't complain about Nashorn not being present
 - jArchi now lazily loads as required
 - [Mac Silicon] Make Tree Item height the same as the Intel version
-- Fix typo in CONNECTION_TEXT_POSITION
+- Fix typo in `CONNECTION_TEXT_POSITION`
 
 ### Version 1.2 - October 12 2021
 - Minimum Archi 4.9 required
@@ -48,7 +48,7 @@
 - On exception print the first few lines of the stack trace in the console if it is an internal error
 - Add "Convert to type" example scripts
 - Ampersands show in script context menus
-- Ensure system console output is re-directed on console.show() and console.hide()
+- Ensure system console output is re-directed on `console.show()` and `console.hide()`
 - Internal fixes and improvements
 
 ### Version 1.1.1 - August 18 2021
