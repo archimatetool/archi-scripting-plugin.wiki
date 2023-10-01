@@ -1,4 +1,4 @@
-# Features for jArchi 1.5
+# Features for jArchi 1.6
 
 > Note - these features require Archi 5 or later
 
