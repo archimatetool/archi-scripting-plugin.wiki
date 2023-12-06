@@ -1011,23 +1011,26 @@ diagramObject.iconColor = ""; // Sets icon color to default color.
 
 Get/set the image for the object.
 
-The image will only display if the value of `.imageSource` is set to `IMAGE_SOURCE.CUSTOM`.
+If the object is an ArchiMate element, the image will only display if the value of `.imageSource` is set to `IMAGE_SOURCE.CUSTOM`.
 
 Example:
 
 ```js
-// Load an image and assign it
+// Load an image and assign it to an ArchiMate element
 object.imageSource = IMAGE_SOURCE.CUSTOM;
-object.image = model.createImage("cat.png");
+object.image = model.createImage("path_to/cat.png");
 
-// Use an image from another object in the same model
-object.imageSource = IMAGE_SOURCE.CUSTOM;
+// Use an image from another object in the same model and assign it to another object
+object.imageSource = IMAGE_SOURCE.CUSTOM; // Only needed if this is an ArchiMate object
 object.image = anotherObject.image;
+
+// Load an image and assign it to a Note or Group
+object.image = model.createImage("path_to/cat.png");
 ```
 
 ### .imageSource
 
-Get/set the type of image source.
+Get/set the type of image source type for ArchiMate elements. This does not apply to Notes and Groups.
 
 Allowed values are defined as constants:
 
@@ -1038,7 +1041,7 @@ IMAGE_SOURCE.CUSTOM (value of 1)
 
 Example:
 
-`diagramObject.imageSource = IMAGE_SOURCE.CUSTOM;`
+`archimateDiagramObject.imageSource = IMAGE_SOURCE.CUSTOM;`
 
 
 ### .imagePosition
