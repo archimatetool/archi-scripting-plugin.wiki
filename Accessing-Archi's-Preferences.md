@@ -101,7 +101,7 @@ else {
     console.log("Font is internal default");
 }
 
-/ Create a new FontData of font name, height, and style
+// Create a new FontData of font name, height, and style
 var newFontData = new FontDataClass('Arial', 12, 0);
 
 // Get the FontData string
