@@ -21,6 +21,9 @@ const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES
 ### Getting and setting the default ArchiMate figure color for a concept
 
 ```java
+// Get Archi's Preference Store
+const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES;
+
 // Get current ArchiMate figure fill color for a Business Actor
 console.log('Current Fill Color for Business Actor: ' + archiPrefs.getString('defaultFillColour_BusinessActor'));
 
