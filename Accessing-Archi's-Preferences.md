@@ -8,6 +8,14 @@ For a list of preference constants please refer to the [IPreferenceConstants](ht
 
 ## jArchi examples
 
+### Accessing the Archi Preference Store
+
+To access the Archi Preference Store we need to call
+
+```java
+const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').INSTANCE.preferenceStore;
+```
+
 ### Getting and setting the default ArchiMate figure width and height
 
 ```java
