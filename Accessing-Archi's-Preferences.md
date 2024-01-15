@@ -8,6 +8,25 @@ For a list of preference constants please refer to the [IPreferenceConstants](ht
 
 ## jArchi examples
 
+### Getting and setting the default ArchiMate figure width and height
+
+```java
+// Get Archi's Preference Store
+const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').INSTANCE.preferenceStore;
+
+// Get default ArchiMate figure width and height
+console.log('Default Width: ' + archiPrefs.getDefaultInt('defaultArchiMateFigureWidth'));
+console.log('Default Height: ' + archiPrefs.getDefaultInt('defaultArchiMateFigureHeight'));
+
+// Get current ArchiMate figure width and height
+console.log('Current Width: ' + archiPrefs.getInt('defaultArchiMateFigureWidth'));
+console.log('Current Height: ' + archiPrefs.getInt('defaultArchiMateFigureHeight'));
+
+// Set ArchiMate figure width and height
+archiPrefs.setValue('defaultArchiMateFigureWidth', 140);
+archiPrefs.setValue('defaultArchiMateFigureHeight', 60);
+```
+
 ### Getting and setting the default grid size
 
 ```java
@@ -15,19 +34,16 @@ For a list of preference constants please refer to the [IPreferenceConstants](ht
 const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').INSTANCE.preferenceStore;
 
 // Get default value of gridSize
-var defaultGridSize = archiPrefs.getDefaultInt('gridSize');
-console.log('default gridSize: ' + defaultGridSize);
+console.log('Default gridSize: ' + archiPrefs.getDefaultInt('gridSize'));
 
 // Get current value of gridSize
-var gridSize = archiPrefs.getInt('gridSize');
-console.log('gridSize: ' + gridSize);
+console.log('Current gridSize: ' + archiPrefs.getInt('gridSize'));
 
 // Set value of gridSize
 archiPrefs.setValue('gridSize', 16);
-console.log('gridSize: ' + archiPrefs.getInt('gridSize'));
 ```
 
-## Getting the default font name, height, and style for diagram objects
+### Getting the default font name, height, and style for diagram objects
 
 ```java
 // Get Archi's Preference Store
