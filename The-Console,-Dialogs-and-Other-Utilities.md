@@ -94,6 +94,22 @@ __SCRIPTS_DIR__ contains the absolute path of the user's scripts directory as se
 
 # Other Features
 
+## $.fs.writeFile
+
+ 
+
+Write data into a file.
+
+ 
+
+```js
+
+$.fs.writeFile("path/to/some/file", text, "UTF8");    // Store content of 'text' into 'file' using the character encoding specified ('UTF8' in this example)
+
+$.fs.writeFile("path/to/some/file", bytes, "BASE64"); // Store binary content (must be first base64 encoded) into file
+
+```
+
 ## $.process.argv (was getArgs())
 
 If you are running a jArchi script from the Archi Command Line Interface (ACLI) you may wish to provide additional command line arguments and retrieve these from jArchi. For example you can run a jArchi script like this:
