@@ -8,15 +8,15 @@ This page shows how to access Archi's internal Preference Store in order to quer
 
 For a list of preference constants please refer to the [IPreferenceConstants](https://github.com/archimatetool/archi/blob/master/com.archimatetool.editor/src/com/archimatetool/editor/preferences/IPreferenceConstants.java) class.
 
-## jArchi examples
+## Accessing the Archi Preference Store
 
-### Accessing the Archi Preference Store
-
-To access the Archi Preference Store we need to call
+To access the Archi Preference Store use the following jArchi code:
 
 ```java
 const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES;
 ```
+
+## jArchi examples
 
 ### Getting and setting the default ArchiMate figure color for a concept
 
@@ -82,18 +82,16 @@ archiPrefs.setToDefault('gridSize');
 // Get Archi's Preference Store
 const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES;
 
-// Load the string into a FontData object
+// Declare the Eclipse FontData class
 // See https://github.com/eclipse-platform/eclipse.platform.swt/blob/master/bundles/org.eclipse.swt/Eclipse%20SWT/gtk/org/eclipse/swt/graphics/FontData.java
 const FontDataClass = Java.type('org.eclipse.swt.graphics.FontData');
 
-// Default font for diagram objects
-// It's a long string so we need to load it into an Eclipse FontData object to get its parts
+// Get the default font string for diagram objects
 var defaultViewFont = archiPrefs.getString('defaultViewFont');
 
-var fontData = new FontDataClass(defaultViewFont);
-
-// It's a long string so we need to load it into an Eclipse FontData object to get its parts
+// If we have it...
 if(defaultViewFont) {
+    // It's a long string so we need to load it into an Eclipse FontData object to get its parts
     var fontData = new FontDataClass(defaultViewFont);
 
     // Then we can get name, height, and style
@@ -112,8 +110,7 @@ var newFontData = new FontDataClass('Arial', 12, 0);
 // Get the FontData string
 var fdString = newFontData.toString();
 
-// Set it to the default font in preferences
-// If Archi is running you need to restart
+// Set it to the default font in preferences (if Archi is running you need to restart)
 archiPrefs.setValue('defaultViewFont', fdString);
 
 // Set back to default value
