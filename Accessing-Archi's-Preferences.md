@@ -3,8 +3,7 @@
 This page shows how to access Archi's internal Preference Store in order to query and set various preferences.
 
 > [!CAUTION]
-> This is not an official API and some constants may change.
->
+> This is not an official API and some constants may change.   
 > Setting preferences to unsupported values may result in unknown behaviour.
 
 For a list of preference constants please refer to the [IPreferenceConstants](https://github.com/archimatetool/archi/blob/master/com.archimatetool.editor/src/com/archimatetool/editor/preferences/IPreferenceConstants.java) class.
