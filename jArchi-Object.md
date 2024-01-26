@@ -21,7 +21,7 @@
 [.createSpecialization()](#createSpecialization)  
 [.findSpecialization()](#findSpecialization)  
 [.getPath()](#getpath)  
-[.merge()](#merge)  
+[.merge()](#merge_model)  
 [.openInUI()](#openinui)  
 [.purpose](#purpose)  
 [.save()](#save)  
@@ -30,14 +30,14 @@
 
 ## Elements
 [.junctionType](#junctiontype)  
-[.merge](#merge)  
+[.merge](#merge_element)  
 [.specialization](#specialization)  
 
 ## Relationships
 [.accessType](#accesstype)  
 [.associationDirected](#associationDirected)  
 [.influenceStrength](#influencestrength)  
-[.merge](#merge2)  
+[.merge](#merge_relation)  
 [.source](#source)  
 [.specialization](#specialization)  
 [.target](#target)  
@@ -404,7 +404,7 @@ Return the path to the file location of the model, or null if not saved.
 var filePath = model.getPath();
 ```
 
-### .merge()
+### <a id="merge_model"></a> .merge()
 Merge another model into this model. This is the equivalent of the "Import another model into the selected model" Archi action.
 
 `model.merge(filePath, update, updateAll)`  
@@ -521,7 +521,7 @@ junction.junctionType = "and";
 junction.attr("junction-type", "or");
 ```
 
-### .merge()
+### <a id="merge_element"></a> .merge()
 Merge this element and another element.
 
 ```js
@@ -591,7 +591,7 @@ relation.influenceStrength = "++";
 selection.attr("influence-strength", "+++");
 ```
 
-### <a id="merge2"></a> .merge()
+### <a id="merge_relation"></a> .merge()
 Merge this relationship and another relationship.
 
 ```js
