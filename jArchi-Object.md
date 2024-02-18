@@ -881,7 +881,7 @@ group.borderType = BORDER.TABBED;
 
 
 ### .bounds
-Get/set the bounds of a visual object (box).
+Get/set the bounds of a visual object.
 Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
 
 x, y, width and height are optional
@@ -900,7 +900,7 @@ var height = diagramObject.bounds.height;
 ```
 
 ### .concept
-Get the ArchiMate concept related to a visual object (box or connection).
+Get the ArchiMate concept related to a visual object or connection.
 ```js
 var concept = object.concept; // => given that object is a View Object, return the related ArchiMate concept
 var concept = connection.concept; // => given that connection is a View Connection, return the related ArchiMate concept
@@ -944,7 +944,7 @@ var viewRef = diagramElement.createViewReference(view1, 10, 10, -1, -1); // Crea
 ```
 
 ### .figureType
-Get/set the figure type for of a visual object (box). This applies to ArchiMate element diagram objects that support two different figure types.
+Get/set the figure type for of a visual object. This applies to ArchiMate element diagram objects that support two different figure types.
 
 Permitted values are 0 and 1.
 ```js
@@ -1110,7 +1110,7 @@ var labelValue = object.attr("label-value");
 ```
 
 ### .lineColor
-Get/set the line color of a visual object (box or connection). If preference for line color derived from fill color is set, this has no effect. A null value sets to default.
+Get/set the line color of a visual object or connection. If preference for line color derived from fill color is set, this has no effect. A null value sets to default.
 
 ```js
 diagramObject.lineColor = "#ff0000"; // Sets line color to red
@@ -1118,15 +1118,24 @@ diagramObject.lineColor = "#00ff00"; // Sets line color to green
 diagramObject.lineColor = null; // Sets line color to default color.
 ```
 
+### .lineWidth
+Get/set the line width of a visual object or connection.
+
+```js
+connection.lineWidth = 1; // Sets line width to normal
+connection.lineWidth = 2; // Sets line width to medium
+connection.lineWidth = 3; // Sets line width to heavy
+```
+
 ### .opacity
-Get/set the opacity of a visual object (box). Does nothing on connections. Value range 0-255.
+Get/set the opacity of a visual object. Does nothing on connections. Value range 0-255.
 
 ```js
 diagramObject.opacity = 100; // Sets opacity to half
 ```
 
 ### .outlineOpacity
-Get/set the outline opacity of a visual object (box). Does nothing on connections. Value range 0-255.
+Get/set the outline opacity of a visual object. Does nothing on connections. Value range 0-255.
 
 ```js
 diagramObject.outlineOpacity = 100; // Sets outline opacity to half
@@ -1195,7 +1204,7 @@ diagramObject.textPosition = TEXT_POSITION.CENTER;
 ```
 
 ### .view
-Get the view that contains this visual object (box or connection).
+Get the view that contains this visual object or connection.
 ```js
 var view = object.view; // => given that object is a View Object, return the containing View
 var view = connection.view; // => given that connection is a View Connection, return the containing View
@@ -1264,15 +1273,6 @@ Get/set the visibility of a connection label.
 ```js
 connection.labelVisible = false;
 var isVisible = connection.labelVisible;
-```
-
-### .lineWidth
-Get/set the connection line width.
-
-```js
-connection.lineWidth = 1; // Sets line width to normal
-connection.lineWidth = 2; // Sets line width to medium
-connection.lineWidth = 3; // Sets line width to heavy
 ```
 
 ### .relativeBendpoints
