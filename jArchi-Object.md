@@ -65,6 +65,7 @@
 [.concept](#concept)  
 [.createObject()](#createobject2)  
 [.createViewReference()](#createviewreference2)  
+[.deriveLineColor](#deriveLineColor)  
 [.figureType](#figuretype)  
 [.fillColor](#fillcolor)  
 [.fontColor](#fontcolor)  
@@ -97,18 +98,15 @@
 [.labelVisible](#labelvisible)  
 [.relativeBendpoints](#relativebendpoints)  
 [.setRelativeBendpoint](#setRelativeBendpoint)  
-[.source](#source2)  
-[.specialization](#specialization)  
+[.source](#sourceConnection)  
 [.style](#style)  
-[.target](#target2)  
-[.textAlignment](#textalignment2)  
-[.textPosition](#textposition2)  
+[.target](#targetConnection)  
 
 
 ---
 
 ## All Objects
->Attributes and methods described in this section are available on all jArchi Object instances
+> Attributes and methods described in this section are available on all jArchi Object instances
 
 ### .delete()
 Deletes an object.
@@ -500,7 +498,7 @@ model.specializations.forEach(specialization => {
 
 
 ## Elements
->Attributes and methods described in this section are available only on ArchiMate Elements
+> Attributes and methods described in this section are available only on ArchiMate Elements
 
 ### .junctionType
 Applies only to Junctions.
@@ -621,7 +619,7 @@ relation.target = aConcept // => set the target using a Concept
 
 
 ## Folder
->Attributes and methods described in this section are available only on Folders in the Models Tree
+> Attributes and methods described in this section are available only on Folders in the Models Tree
 
 ### .add()
 Add a concept, a view or a sub-folder to a folder. If the object already has a parent folder then the object is moved to the folder.
@@ -655,7 +653,7 @@ folder.createFolder("Processes"); // Create a sub-folder called Processes
 ```
 
 ## View (Diagram)
->Methods described in this section are are available only on Views - ArchiMate, Sketch and Canvas Views.
+> Methods described in this section are are available only on Views - ArchiMate, Sketch and Canvas Views.
 
 ### .add(element)
 Create and return a new diagram object referencing an ArchiMate element with given bounds.
@@ -831,9 +829,9 @@ var name = vp.name;
 ```
 
 ## Visual Objects
->Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject and DiagramModelConnection).
+> Attributes and methods described in this section are available only on [[Visual Objects|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject and DiagramModelConnection).
 
->Colors are coded as hex triplet (red, green, blue) with a leading hash. For example red is coded as "#ff0000".
+> Colors are coded as hex triplet (red, green, blue) with a leading hash. For example red is coded as "#ff0000".
 
 ### <a id="addelement2"></a> .add(element)
 Create and return a new nested visual object referencing an ArchiMate element with given bounds.
@@ -943,6 +941,16 @@ var diagramElement = ...; // Get an element in another View
 var viewRef = diagramElement.createViewReference(view1, 10, 10, -1, -1); // Create and add a view reference
 ```
 
+### .deriveLineColor
+Get/set whether to derive the line color from the fill color of a visual object.
+
+Example:
+
+```js
+diagramObject.deriveLineColor = true;
+diagramObject.deriveLineColor = false;
+```
+
 ### .figureType
 Get/set the figure type for of a visual object. This applies to ArchiMate element diagram objects that support two different figure types.
 
@@ -955,7 +963,7 @@ object.setFigureType(0);
 ```
 
 ### .fillColor
-Get/set the fill color. Does nothing on connections. Setting to null sets as user's default color.
+Get/set the fill color for a visual object. Does not apply to connections. Setting to null sets as user's default color.
 
 ```js
 diagramObject.fillColor = "#ff0000"; // Sets fill color to red
@@ -997,7 +1005,7 @@ diagramObject.fontStyle = "bolditalic";
 ```
 
 ### .iconColor
-Get/set the color of the ArchiMate icon in the top-right corner.
+Get/set the color of the ArchiMate icon in the top-right corner of an ArchiMate object.
 
 A null value or empty string sets to default color.
 
@@ -1009,7 +1017,7 @@ diagramObject.iconColor = ""; // Sets icon color to default color.
 
 ### .image
 
-Get/set the image for the object.
+Get/set the image for the visual object (does not apply to connections).
 
 If the object is an ArchiMate element, the image will only display if the value of `.imageSource` is set to `IMAGE_SOURCE.CUSTOM`.
 
@@ -1030,7 +1038,7 @@ object.image = model.createImage("path_to/cat.png");
 
 ### .imageSource
 
-Get/set the type of image source type for ArchiMate elements. This does not apply to Notes and Groups.
+Get/set the type of image source type for ArchiMate elements (does not apply to connections). This does not apply to Notes and Groups.
 
 Allowed values are defined as constants:
 
@@ -1046,7 +1054,7 @@ Example:
 
 ### .imagePosition
 
-Get/set the image position.
+Get/set the image position for visual object (does not apply to connections).
 
 Allowed values are defined as constants:
 
@@ -1069,7 +1077,7 @@ Example:
 
 ### .gradient
 
-Get/set the gradient for a visual object.
+Get/set the gradient for a visual object (does not apply to connections).
 
 Allowed values are defined as constants:
 
@@ -1086,7 +1094,7 @@ Example:
 `diagramObject.gradient = GRADIENT.TOP;`
 
 ### .labelExpression
-Get/set the label expression of a visual object or folder.
+Get/set the label expression of a visual object, connection, or folder.
 
 ```js
 // Getters
@@ -1101,7 +1109,7 @@ object.attr("label-expression", "${name}");
 ```
 
 ### .labelValue
-Returns the calculated value of a visual object or folder's label expression.
+Returns the calculated value of a visual object, connection, or folder's label expression.
 
 ```js
 var labelValue = object.getLabelValue();
@@ -1114,7 +1122,7 @@ Get/set the line color of a visual object or connection. If preference for line 
 
 ```js
 diagramObject.lineColor = "#ff0000"; // Sets line color to red
-diagramObject.lineColor = "#00ff00"; // Sets line color to green
+diagramConnection.lineColor = "#00ff00"; // Sets line color to green
 diagramObject.lineColor = null; // Sets line color to default color.
 ```
 
@@ -1174,7 +1182,7 @@ console.log(note.text);
 ```
 
 ### .textAlignment
-Get/set the text alignment for a visual object.
+Get/set the text alignment for a visual object or connection.
 
 Allowed values are defined as constants:
 
@@ -1186,12 +1194,13 @@ TEXT_ALIGNMENT.RIGHT (value of 4)
 
 ```js
 diagramObject.textAlignment = TEXT_ALIGNMENT.LEFT;
+connection.textAlignment = TEXT_ALIGNMENT.CENTER;
 ```
 
 ### .textPosition
-Get/set the text position for a visual object.
+Get/set the text position for a visual object or connection.
 
-Allowed values are defined as constants:
+Allowed values for objects are defined as constants:
 
 ```
 TEXT_POSITION.TOP (value of 0)
@@ -1203,6 +1212,20 @@ TEXT_POSITION.BOTTOM (value of 2)
 diagramObject.textPosition = TEXT_POSITION.CENTER;
 ```
 
+Allowed values for connections are defined as constants:
+
+```
+CONNECTION_TEXT_POSITION.SOURCE (value of 0)
+CONNECTION_TEXT_POSITION.MIDDLE (value of 1)
+CONNECTION_TEXT_POSITION.TARGET (value of 2)
+```
+
+Example:
+
+```js
+connection.textPosition = CONNECTION_TEXT_POSITION.TARGET;
+```
+
 ### .view
 Get the view that contains this visual object or connection.
 ```js
@@ -1211,7 +1234,7 @@ var view = connection.view; // => given that connection is a View Connection, re
 ```
 
 ## Visual Connections
->Attributes and methods described in this section are available only on Diagram Connections
+> Attributes and methods described in this section are available only on Diagram Connections
 
 ### .addRelativeBendpoint()
 
@@ -1326,7 +1349,7 @@ var connection = ...;
 connection.setRelativeBendpoint(bp, 0);
 ```
 
-### <a id="source2"></a> .source
+### <a id="sourceConnection"></a> .source
 Get the source of a Connection.
 
 ```js
@@ -1362,41 +1385,9 @@ connection.style = CONNECTION_STYLE.LINE_DASHED | CONNECTION_STYLE.ARROW_HOLLOW_
 ```
 
 
-### <a id="target2"></a> .target
+### <a id="targetConnection"></a> .target
 Get the target of a Connection.
 
 ```js
 connection.target // => return the diagram object/connection which is the target of the connection
-```
-
-### <a id="textalignment2"></a> .textAlignment
-Get/set the text alignment for a Connection.
-
-Allowed values are defined as constants:
-
-```
-TEXT_ALIGNMENT.LEFT (value of 1)
-TEXT_ALIGNMENT.CENTER (value of 2)
-TEXT_ALIGNMENT.RIGHT (value of 4)
-```
-
-```js
-connection.textAlignment = TEXT_ALIGNMENT.LEFT;
-```
-
-### <a id="textposition2"></a> .textPosition
-Get/set the text position for a Connection.
-
-Allowed values are defined as constants:
-
-```
-CONNECTION_TEXT_POSITION.SOURCE (value of 0)
-CONNECTION_TEXT_POSITION.MIDDLE (value of 1)
-CONNECTION_TEXT_POSITION.TARGET (value of 2)
-```
-
-Example:
-
-```js
-connection.textPosition = CONNECTION_TEXT_POSITION.TARGET;
 ```
