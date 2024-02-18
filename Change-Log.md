@@ -1,4 +1,4 @@
-### Version 1.6 - February 18 2024
+### Version 1.6 - February 19 2024
 - Requires Archi 5.2
 - Enable support for Node.js modules (see [here](https://github.com/archimatetool/archi-scripting-plugin/wiki/Using-Node.js-modules))
 - Add `setlineWidth/getLineWidth` for diagram objects
