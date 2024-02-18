@@ -1,3 +1,10 @@
+### Version 1.6 - February 18 2024
+- Requires Archi 5.2
+- Enable support for node.js modules (see here)
+- Add `setlineWidth/getLineWidth` for diagram objects
+- Add `setDeriveLineColor/getDeriveLineColor` for ArchiMate diagram objects
+- Internal fixes
+
 ### Version 1.5 - October 2 2023
 - Add `setIconColor/getIconColor` for diagram objects
 - Add `openInUI` for Views
