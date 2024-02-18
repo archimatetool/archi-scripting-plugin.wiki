@@ -10,6 +10,7 @@
 * [[Runtime Options|Runtime-Options]]
 * [[Optimising Your Script and Runtime Considerations]]
 * [[Assigning Shortcut Keys to Scripts]]
+* [[Using Node.js modules]]
 * [[Change Log|Change-Log]]
 * [[Features In Development]]
 * [[Developer Notes]]
