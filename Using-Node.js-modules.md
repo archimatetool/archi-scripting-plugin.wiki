@@ -11,8 +11,6 @@ You can reference a CommonJS file using `require` like this:
 
 ```js
 const myVar = require(__DIR__ + "module.js");
-
-const myVar = require('https://web-module.location');
 ```
 
 ### A simple example:
