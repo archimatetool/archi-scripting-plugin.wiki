@@ -6,6 +6,13 @@
 - Not all modules will work within Archi because Archi doesn't implement core/native/builtin (call them whatever you want) modules. A rule of thumb: the less dependencies a module has, the higher the chance it will be usable.
 - Archi doesn't come with npm, so if you want to reuse real Node.js modules, you will have either to install Node.js and npm on your workstation and make sure it downloads modules at the right place. You can also download modules manually (only doable for modules with no, or really few, dependencies)
 
+### Loading a CommonJS file in your script
+You can reference a CommonJS file using `require` like this:
+
+```js
+const varName = require(__DIR__ + "module.js");
+```
+
 ### A simple example:
 
 1. In your jArchi scripts folder create a sub-folder named `node_modules`. This is the parent folder for node modules.
