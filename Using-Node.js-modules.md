@@ -1,6 +1,9 @@
 # Using Node.js (CommonJS) modules in your jArchi script
 
-> Since jArchi 1.6 you can access your own modules or other CommonJS modules. There is an option in Preferences to enable/disable CommonJS support if you wish.
+> [!NOTE]
+> Since jArchi 1.6 you can access your own modules or other CommonJS modules. There is an option in Archi's Scripting Preferences to enable/disable CommonJS support if you wish.
+
+
 
 - By "Node.js" modules we mean CommonJS modules. So a module doesn't have to be specifically written for Node.js: as soon as it respects CommonJS specification, it should be usable.
 - Not all modules will work within Archi because Archi doesn't implement core/native/builtin (call them whatever you want) modules. A rule of thumb: the less dependencies a module has, the higher the chance it will be usable.
