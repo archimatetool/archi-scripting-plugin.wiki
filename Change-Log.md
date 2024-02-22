@@ -1,6 +1,9 @@
+### Version 1.6.1 - February 22 2024
+- Add a preference to enable/disable CommonJS support
+
 ### Version 1.6 - February 18 2024
 - Requires Archi 5.2
-- Enable support for Node.js modules (see [here](https://github.com/archimatetool/archi-scripting-plugin/wiki/Using-Node.js-modules))
+- Enable support for CommonJS / Node.js modules (see [here](https://github.com/archimatetool/archi-scripting-plugin/wiki/Using-Node.js-modules))
 - Add `setlineWidth/getLineWidth` for diagram objects
 - Add `setDeriveLineColor/getDeriveLineColor` for ArchiMate diagram objects
 - Internal fixes
