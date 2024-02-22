@@ -13,6 +13,18 @@ You can reference a CommonJS object using `require` like this:
 const myVar = require(__DIR__ + "module.js");
 ```
 
+This is different to the usual `load` command:
+
+```js
+load(__DIR__ + "file.js");
+```
+
+- `load()` works with local or remote content
+- `require()` works with local content only
+- `require("moduleName")` will look for a module stored under `node_modules/moduleName` (which is assumed to contain a CommonJS module, which can be as simple as a single index.js file or contain much more than that)
+- `require("Path/To/Some/File.js")` will load `File.js` assuming it is a "self contained" CommonJS module
+
+
 ### A simple example:
 
 1. In your jArchi scripts folder create a sub-folder named `node_modules`. This is the parent folder for node modules.
