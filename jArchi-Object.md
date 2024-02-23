@@ -7,7 +7,7 @@
 ## Elements
 [.junctionType](#junctiontype)  
 [.merge](#merge_element)  
-[.specialization](#specialization)  
+[[.specialization|ArchiMate-Objects#specialization]]  
 
 ## Relationships
 [.accessType](#accesstype)  
@@ -15,7 +15,7 @@
 [.influenceStrength](#influencestrength)  
 [.merge](#merge_relation)  
 [.source](#source)  
-[.specialization](#specialization)  
+[[.specialization|ArchiMate-Objects#specialization]]  
 [.target](#target)  
 
 ## Folder
