@@ -26,8 +26,6 @@ Note - an object that is a diagram connection cannot be deleted from the model i
 obj.concept.delete();
 ```
 
-See also [[Creating and Deleting Objects]]
-
 ### .documentation
 Get/set object's documentation.
 ```js
