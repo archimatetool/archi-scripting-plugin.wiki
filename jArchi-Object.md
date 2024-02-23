@@ -5,6 +5,7 @@
 [[Elements|Elements]]  
 [[Relationships|Relationships]]  
 [[Folder|Folder]]  
+[[Shared Methods|Shared-Methods]]  
 
 ## View (Diagram)
 [.add(element)](#addelement)  
