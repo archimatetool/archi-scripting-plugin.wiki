@@ -9,6 +9,7 @@
 [.relativeBendpoints](#relativebendpoints)  
 [.setRelativeBendpoint](#setRelativeBendpoint)  
 [.source](#sourceConnection)  
+[.specialization](#specialization)  
 [.style](#style)  
 [.target](#targetConnection)  
 
@@ -134,6 +135,8 @@ Get the source of a Connection.
 ```js
 connection.source // => return the diagram object/connection which is the source of the connection
 ```
+### .specialization
+See [[.specialization|Relationships#specialization]]
 
 ### .style
 Set the style of a non-ArchiMate Connection.
