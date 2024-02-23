@@ -4,7 +4,7 @@
 ## Contents
 [.junctionType](#junctiontype)  
 [.merge](#merge_element)  
-[[.specialization|ArchiMate-Objects#specialization]]  
+[.specialization](#specialization)  
 
 ---
 
@@ -41,3 +41,14 @@ element.merge(otherElement);
 - All source and target relationships of the other element are set to this element
 - The other element is not deleted
 
+### .specialization
+
+Get/set the specialization for an object or concept. The specialization should have been created first. 
+
+```js
+var specialization = model.createSpecialization("Oscar", "business-actor", image);
+object.specialization = "Oscar";
+var specializationName = object.specialization;
+```
+
+Note - a specialization is assigned to a concept by its name, not the `Specialization` object.
