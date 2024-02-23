@@ -6,6 +6,8 @@
 [[Relationships|Relationships]]  
 [[Folder|Folder]]  
 [[View|View]]  
+[[Visual Objects|Visual-Objects]]  
+[[Visual Connections|Visual-Connections]]  
 [[Shared Methods|Shared-Methods]]  
 
 ## Visual Objects
