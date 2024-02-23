@@ -1,4 +1,4 @@
-> [!NOTE]  
+> [!NOTE]
 > Attributes and methods described in this section are available on all jArchi Object instances
 
 ## Contents
