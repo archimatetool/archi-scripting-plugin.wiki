@@ -1,14 +1,6 @@
 # Table of contents
 
-## All Objects
-[.delete()](#delete)  
-[.documentation](#documentation)  
-[.id](#id)  
-[.model](#model)  
-[.name](#name)  
-[.type](#type)  
-[.prop()](#prop)  
-[.removeProp()](#removeprop)  
+### [[All Objects|All-Objects]]
 
 ## Model
 [.copy()](#copy)  
