@@ -28,3 +28,7 @@ object.attr("label-expression", "${name}");
 Applies to visual object, connection, and folder.
 
 Returns the calculated value of a visual object, connection, or folder's label expression.
+
+```js
+var value = object.labelValue;
+```
