@@ -43,7 +43,7 @@ element.merge(otherElement);
 
 ### .specialization
 
-Get/set the specialization for an object or concept. The specialization should have been created first. 
+Get/set the specialization for an element or visual object. The specialization should have been created first. See [[.createSpecialization()|Model#createspecialization]]
 
 ```js
 var specialization = model.createSpecialization("Oscar", "business-actor", image);
