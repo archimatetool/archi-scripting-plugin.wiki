@@ -4,8 +4,8 @@
 ## Contents
 [.add()](#add)  
 [.createFolder()](#createfolder)  
-[.labelExpression](#labelexpression)  
-[.labelValue](#labelvalue)  
+[[.labelExpression|Shared-Methods#labelexpression]]  
+[[.labelValue|Shared-Methods#labelValue]]  
 
 ---
 
