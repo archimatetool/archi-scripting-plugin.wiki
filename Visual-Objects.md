@@ -4,12 +4,12 @@
 > Colors are coded as hex triplet (red, green, blue) with a leading hash. For example red is coded as "#ff0000".
 
 ## Contents
-[.add(element)](#addelement2)  
+[.add(element)](#addelement)  
 [.bounds](#bounds)  
 [.borderType](#bordertype)  
 [.concept](#concept)  
-[.createObject()](#createobject2)  
-[.createViewReference()](#createviewreference2)  
+[.createObject()](#createobject)  
+[.createViewReference()](#createviewreference)  
 [.deriveLineColor](#deriveLineColor)  
 [.figureType](#figuretype)  
 [.fillColor](#fillcolor)  
@@ -37,7 +37,7 @@
 
 ---
 
-### <a id="addelement2"></a> .add(element)
+### <a id="addelement"></a> .add(element)
 Create and return a new nested visual object referencing an ArchiMate element with given bounds.
 
 `element` is an existing ArchiMate element.
@@ -108,7 +108,7 @@ var concept = object.concept; // => given that object is a View Object, return t
 var concept = connection.concept; // => given that connection is a View Connection, return the related ArchiMate concept
 ```
 
-### <a id="createobject2"></a> .createObject()
+### <a id="createobject"></a> .createObject()
 Create and return a new visual object of type with given bounds.
 
 `type` can be one of `diagram-model-note` (or `note`) or `diagram-model-group` (or `group`)
@@ -126,7 +126,7 @@ var group = selectedView.createObject("diagram-model-group", 10, 200, -1, -1); /
 var note = group.createObject("diagram-model-note", 10, 10, 150, 70); // Add a Note in this Group
 ```
 
-### <a id="createviewreference2"></a> .createViewReference()
+### <a id="createviewreference"></a> .createViewReference()
 Create and return a new View reference object with given bounds.
 
 `view` is an existing View (diagram model)
