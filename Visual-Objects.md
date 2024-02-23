@@ -298,22 +298,10 @@ Example:
 `diagramObject.gradient = GRADIENT.TOP;`
 
 ### .labelExpression
-Get/set the label expression of a visual object, connection, or folder.
-
-```js
-// Getters
-var expression = object.getLabelExpression();
-var expression = object.labelExpression;
-var expression = object.attr("label-expression");
-
-// Setters
-object.setLabelExpression("${name}");
-object.labelExpression = "${name}";
-object.attr("label-expression", "${name}");
-```
+See [[.labelExpression|Shared-Methods#labelexpression]]  
 
 ### .labelValue
-Returns the calculated value of a visual object, connection, or folder's label expression.
+See [[.labelValue|Shared-Methods#labelValue]]  
 
 ```js
 var labelValue = object.getLabelValue();
