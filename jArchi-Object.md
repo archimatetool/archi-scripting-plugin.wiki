@@ -5,6 +5,7 @@
 [[Elements|Elements]]  
 [[Relationships|Relationships]]  
 [[Folder|Folder]]  
+[[View (Diagram)|View]]  
 [[Shared Methods|Shared-Methods]]  
 
 ## View (Diagram)
