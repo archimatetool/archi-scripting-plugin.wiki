@@ -1,7 +1,7 @@
 # Table of contents
 
 [[All Objects|All-Objects]]  
-[[Model Objects|Model]]  
+[[Model|Model]]  
 [[Elements|Elements]]  
 [[Relationships|Relationships]]  
 [[Folder|Folder]]  
