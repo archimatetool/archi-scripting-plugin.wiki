@@ -1,6 +1,7 @@
 # Table of contents
 
-### [[All Objects|All-Objects]]
+[[All Objects|All-Objects]]  
+[[ArchiMate Objects|ArchiMate-Objects]]
 
 ## Model
 [.copy()](#copy)  
