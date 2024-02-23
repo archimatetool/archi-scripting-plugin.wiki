@@ -88,7 +88,7 @@ relation.source = aConcept // => set the source using a Concept
 
 ### .specialization
 
-Get/set the specialization for an object or concept. The specialization should have been created first. 
+Get/set the specialization for an object or concept. The specialization should have been created first. See [[.createSpecialization()|Model#createspecialization]]
 
 ```js
 var specialization = model.createSpecialization("Oscar", "business-actor", image);
