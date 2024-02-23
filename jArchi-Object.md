@@ -2,7 +2,7 @@
 
 [[All Objects|All-Objects]]  
 [[ArchiMate Objects|ArchiMate-Objects]]  
-[[Model|Model]]  
+[[Model Objects|Model]]  
 
 ## Elements
 [.junctionType](#junctiontype)  
