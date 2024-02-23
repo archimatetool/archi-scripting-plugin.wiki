@@ -1,7 +1,6 @@
 # Table of contents
 
 [[All Objects|All-Objects]]  
-[[ArchiMate Objects|ArchiMate-Objects]]  
 [[Model Objects|Model]]  
 [[Elements|Elements]]  
 
