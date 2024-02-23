@@ -30,6 +30,7 @@
 [.outlineOpacity](#outlineopacity)  
 [.refView](#refView)  
 [.showIcon](#showIcon)  
+[.specialization](#specialization)  
 [.text](#text)  
 [.textAlignment](#textalignment)  
 [.textPosition](#textposition)  
@@ -358,6 +359,8 @@ Example:
 
 `diagramObject.showIcon = SHOW_ICON.NEVER;`
 
+### .specialization
+See [[.specialization|Elements#specialization]]
 
 ### .text
 Get/set the text for a Note object.
