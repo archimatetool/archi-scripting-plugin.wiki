@@ -303,12 +303,6 @@ See [[.labelExpression|Shared-Methods#labelexpression]]
 ### .labelValue
 See [[.labelValue|Shared-Methods#labelValue]]  
 
-```js
-var labelValue = object.getLabelValue();
-var labelValue = object.labelValue;
-var labelValue = object.attr("label-value");
-```
-
 ### .lineColor
 Get/set the line color of a visual object or connection. If preference for line color derived from fill color is set, this has no effect. A null value sets to default.
 
