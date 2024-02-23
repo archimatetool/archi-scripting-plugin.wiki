@@ -4,7 +4,7 @@
 ## Contents
 [.junctionType](#junctiontype)  
 [.merge](#merge_element)  
-[.specialization](#specialization)  
+[[.specialization|ArchiMate-Objects#specialization]]  
 
 ---
 
