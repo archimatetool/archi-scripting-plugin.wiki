@@ -4,8 +4,8 @@
 ## Contents
 [.add()](#add)  
 [.createFolder()](#createfolder)  
-[[.labelExpression|Shared-Methods#labelexpression]]  
-[[.labelValue|Shared-Methods#labelValue]]  
+[.labelExpression()](#labelExpression)  
+[.labelValue()](#labelValue)  
 
 ---
 
@@ -40,3 +40,8 @@ var folder = $("folder.Business").first(); // Find folder called "Business"
 folder.createFolder("Processes"); // Create a sub-folder called Processes
 ```
 
+### .labelExpression
+See [[.labelExpression|Shared-Methods#labelexpression]]  
+
+### .labelValue
+See [[.labelValue|Shared-Methods#labelValue]]  
