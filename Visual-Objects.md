@@ -1,7 +1,8 @@
 > [!NOTE]
 > Attributes and methods described in this section are available only on [[Visual Objects and Connections|jArchi-API-Overview#anatomy-of-a-model-in-archi]] (i.e., boxes and connections that appear on a diagram and inherit from DiagramModelObject and DiagramModelConnection).
 >
-> Some attributes and methods apply only to Visual Objects, not Visual Connections 
+> Some attributes and methods apply only to Visual Objects, not Visual Connections
+>
 > Colors are coded as hex triplet (red, green, blue) with a leading hash. For example red is coded as "#ff0000".
 
 ## Contents
