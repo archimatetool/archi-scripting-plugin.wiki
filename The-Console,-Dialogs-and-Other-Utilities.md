@@ -115,8 +115,10 @@ $.fs.writeFile("path/to/some/file", bytes, "BASE64"); // Store binary content (m
 If you are running a jArchi script from the Archi Command Line Interface (ACLI) you may wish to provide additional command line arguments and retrieve these from jArchi. For example you can run a jArchi script like this:
 
 ```
-Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --script.runScript "MyScript.ajs" -myArg "HelloWord"
+Archi -application com.archimatetool.commandline.app -consoleLog -nosplash --script.runScript "MyScript.ajs" --myArg "HelloWord"
 ```
+
+Note that you can use a single hyphen or double hyphen. `-myArg "HelloWord"` or `--myArg "HelloWord"`
 
 Then you can retrieve the user arguments in a jArchi script like this:
 
