@@ -1,5 +1,4 @@
-> [!NOTE]
-> Content for jArchi Objects has been split into the following sub-sections:
+## Table of contents
 
 - [[All Objects|All-Objects]]  
 - [[Model|Model]]  
