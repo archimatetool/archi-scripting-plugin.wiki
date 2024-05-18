@@ -3,7 +3,7 @@
 
 ## Install the jArchi plug-in
 
-**Note - the jArchi beta binary distribution is only available for Archi donators and contributors. Please read this [blog post](https://www.archimatetool.com/blog/2018/07/02/jarchi/).**
+**Note - the jArchi binary distribution is only available for Archi donators and contributors. Please read this [blog post](https://www.archimatetool.com/blog/2018/07/02/jarchi/).**
 
 #### Installation
 1. Download the jArchi plug-in file.
