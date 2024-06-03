@@ -1,4 +1,4 @@
-> This feature requires jArchi 1.4 and Archi 5.
+> This feature requires jArchi 1.4 and Archi 5 or later.
 
 You can assign up to 10 shortcut keys to 10 jArchi scripts.
 
@@ -6,8 +6,7 @@ You can assign up to 10 shortcut keys to 10 jArchi scripts.
 
 Firstly you'll need to assign key bindings in the "Keys" preference page. Assign a unique key binding to one of the "Run Script (x)" slots:
 
-![keyprefs](https://user-images.githubusercontent.com/600504/226590710-bfabaf22-387a-457d-8e9a-b42cd0415433.png)
-
+![keys](https://github.com/archimatetool/archi-scripting-plugin/assets/600504/b5f3d0ec-c15d-45ee-adc4-8fdc5f2fe82c)
 
 ### Assign a script to a key binding
 
