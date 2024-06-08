@@ -142,10 +142,9 @@ collection.parent(selector) // => collection of parents that match the selector
 ````
 
 #### .parents()
-Get the ancestors of each object in the set of matched objects, optionally filtered by a selector.
+Get the ancestors of each object in the set of matched objects.
 ````js
 collection.parents() // => collection of ancestors
-collection.parents(selector) // => collection of ancestors that match the selector
 ````
 
 #### .viewRefs()
