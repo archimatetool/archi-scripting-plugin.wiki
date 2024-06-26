@@ -164,7 +164,7 @@ Create a new specialization with the given name, concept type and image. If a sp
 
 `name` - The name of the specialization
 
-`conceptType` - The concept type in kebab-case format.
+`type` - The concept type in kebab-case format.
 
 `image` - An image object previously stored from `model.createImage()`, or from a `Specialization` object returned from `model.getSpecializations()`, or `model.findSpecialization()`. Can be omitted or null for no image.
 
@@ -183,7 +183,7 @@ businessActor.specialization = "Oscar";
 
 // We can get its properties
 var name = specialization.name;
-var conceptType = specialization.type;
+var type = specialization.type;
 var image = specialization.image;
 console.log("Image height: " + image.height);
 console.log("Image width: " + image.width);
@@ -193,7 +193,7 @@ A `Specialization` object's properties can be set:
 
 ```js
 specialization.name = "New Name";
-specialization.conceptType = "business-object";
+specialization.type = "business-object";
 specialization.image = imageFromAnotherSpecialization;
 ```
 
