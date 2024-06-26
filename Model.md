@@ -156,9 +156,9 @@ var view2 = model.createSketchView("Sketch View", myFolder);
 
 ### .createSpecialization()
 
-`model.createSpecialization(name, conceptType)`
+`model.createSpecialization(name, type)`
 
-`model.createSpecialization(name, conceptType, image)`
+`model.createSpecialization(name, type, image)`
 
 Create a new specialization with the given name, concept type and image. If a specialization of the same name and type already exists, an exception is thrown.
 
