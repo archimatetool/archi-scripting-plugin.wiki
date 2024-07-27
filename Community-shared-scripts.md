@@ -10,7 +10,7 @@ https://github.com/rchevallier/jarchi-lib
 
 ### JArchi Scripts Collection
 
-Collection of jArchi scripts and resources curated and developed by Thomas Rohde
+Collection of jArchi scripts and resources curated and developed by Thomas Rohde.
 
 https://github.com/ThomasRohde/archi-scripts
 
