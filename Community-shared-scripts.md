@@ -8,6 +8,12 @@ Collection of jArchi scripts curated and developed by Robert Chevallier.
 
 https://github.com/rchevallier/jarchi-lib
 
+### JArchi Scripts Collection
+
+Collection of jArchi scripts and resources curated and developed by Thomas Rohde
+
+https://github.com/ThomasRohde/archi-scripts
+
 ### Other Scripts
 
 [GitHub Gist](https://gist.github.com/) is simple way to share (and thus find) jArchi script. Just follow these conventions:
