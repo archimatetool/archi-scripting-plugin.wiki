@@ -1,9 +1,9 @@
 ### Version 1.7 - October 9 2024
-- Increase number of shortcut key slots from 10 to 20
-- Add leading zero to key binding numbers in Key binding dialog
 - Add support for change of z-position of diagram model objects (see [#94](https://github.com/archimatetool/archi-scripting-plugin/issues/94))
 - SVG/PDF image export - Add a map of options for `setViewBox`, `textAsShapes`, `embedFonts` and `textOffsetWorkaround` and `viewBoxBounds` (see [#99](https://github.com/archimatetool/archi-scripting-plugin/issues/99) and [#130](https://github.com/archimatetool/archi-scripting-plugin/issues/130))
 - Add `collection#parents(selector)` (see [#133](https://github.com/archimatetool/archi-scripting-plugin/issues/133))
+- Increase number of shortcut key slots from 10 to 20
+- Add leading zero to key binding numbers in Key binding dialog
 - Show an error dialog if file/folder can't be renamed in Scripts Manager
 - Internal bug fixes and improvements
 
