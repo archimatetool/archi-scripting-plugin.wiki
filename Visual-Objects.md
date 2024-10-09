@@ -109,6 +109,8 @@ var height = diagramObject.bounds.height;
 ```
 
 ### <a id="bringForward"></a> .bringForward()
+_Since 1.7_
+
 Change the z-order of a visual object so that it is brought forward.
 
 ```js
@@ -116,6 +118,8 @@ diagramObject.bringForward();
 ```
 
 ### <a id="bringToFront"></a> .bringToFront()
+_Since 1.7_
+
 Change the z-order of a visual object so that it is brought to the front.
 
 ```js
@@ -298,6 +302,8 @@ Example:
 `diagramObject.imagePosition = IMAGE_POSITION.FILL;`
 
 ### .index
+_Since 1.7_
+
 Get/set the z-position index of a visual object. A value of `-1` is equivalent to "Bring to Front".
 
 ```js
@@ -378,6 +384,8 @@ var view = viewRef.refView;
 ```
 
 ### <a id="sendBackward"></a> .sendBackward()
+_Since 1.7_
+
 Change the z-order of a visual object so that it is sent backward.
 
 ```js
@@ -385,6 +393,8 @@ diagramObject.sendBackward();
 ```
 
 ### <a id="sendToBack"></a> .sendToBack()
+_Since 1.7_
+
 Change the z-order of a visual object so that it is sent to the back.
 
 ```js
