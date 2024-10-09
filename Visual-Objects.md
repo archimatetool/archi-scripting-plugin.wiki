@@ -7,8 +7,10 @@
 
 ## Contents
 [.add(element)](#addelement)  
-[.bounds](#bounds)  
 [.borderType](#bordertype)  
+[.bounds](#bounds)  
+[.bringForward()](#bringForward)  
+[.bringToFront()](#bringToFront)  
 [.concept](#concept)  
 [.createObject()](#createobject)  
 [.createViewReference()](#createviewreference)  
@@ -23,6 +25,7 @@
 [.image](#image)  
 [.imageSource](#imageSource)  
 [.imagePosition](#imagePosition)  
+[.index](#index)  
 [.gradient](#gradient)  
 [.labelExpression](#labelexpression)  
 [.labelValue](#labelvalue)  
@@ -31,6 +34,8 @@
 [.opacity](#opacity)  
 [.outlineOpacity](#outlineopacity)  
 [.refView](#refView)  
+[.sendBackward()](#sendBackward)  
+[.sendToBack()](#sendToBack)  
 [.showIcon](#showIcon)  
 [.specialization](#specialization)  
 [.text](#text)  
@@ -84,7 +89,6 @@ BORDER.RECTANGLE (value of 1)
 group.borderType = BORDER.TABBED;
 ```
 
-
 ### .bounds
 Get/set the bounds of a visual object.
 Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
@@ -102,6 +106,20 @@ var x = diagramObject.bounds.x;
 var y = diagramObject.bounds.y;
 var width = diagramObject.bounds.width;
 var height = diagramObject.bounds.height;
+```
+
+### <a id="bringForward"></a> .bringForward()
+Change the z-order of a visual object so that it is brought forward.
+
+```js
+diagramObject.bringForward();
+```
+
+### <a id="bringToFront"></a> .bringToFront()
+Change the z-order of a visual object so that it is brought to the front.
+
+```js
+diagramObject.bringToFront();
 ```
 
 ### .concept
@@ -223,7 +241,6 @@ diagramObject.iconColor = ""; // Sets icon color to default color.
 ```
 
 ### .image
-
 Get/set the image for the visual object (does not apply to connections).
 
 If the object is an ArchiMate element, the image will only display if the value of `.imageSource` is set to `IMAGE_SOURCE.CUSTOM`.
@@ -244,7 +261,6 @@ object.image = model.createImage("path_to/cat.png");
 ```
 
 ### .imageSource
-
 Get/set the type of image source type for ArchiMate elements (does not apply to connections). This does not apply to Notes and Groups.
 
 Allowed values are defined as constants:
@@ -260,7 +276,6 @@ Example:
 
 
 ### .imagePosition
-
 Get/set the image position for visual object (does not apply to connections).
 
 Allowed values are defined as constants:
@@ -282,8 +297,25 @@ Example:
 
 `diagramObject.imagePosition = IMAGE_POSITION.FILL;`
 
-### .gradient
+### .index
+Get/set the z-position index of a visual object. A value of `-1` is equivalent to "Bring to Front".
 
+```js
+// get current index position of object
+var indexPos = diagramObject.index;
+// set new index position
+diagramObject.index = 1;
+// this is equivalent to "Send to Back"
+diagramObject.index = 0;
+// this is equivalent to "Bring to Front"
+diagramObject.index = -1;
+// this is equivalent to "Send Backward"
+diagramObject.index--;
+// this is equivalent to "Bring Forward"
+diagramObject.index++; 
+```
+
+### .gradient
 Get/set the gradient for a visual object (does not apply to connections).
 
 Allowed values are defined as constants:
@@ -345,8 +377,21 @@ Get the referenced View of a View reference object. Applies only to a View refer
 var view = viewRef.refView;
 ```
 
-### .showIcon
+### <a id="sendBackward"></a> .sendBackward()
+Change the z-order of a visual object so that it is sent backward.
 
+```js
+diagramObject.sendBackward();
+```
+
+### <a id="sendToBack"></a> .sendToBack()
+Change the z-order of a visual object so that it is sent to the back.
+
+```js
+diagramObject.sendToBack();
+```
+
+### .showIcon
 Get/set whether to show the small icon for an ArchiMate object or View Reference.
 
 Allowed values are defined as constants:
