@@ -21,12 +21,12 @@
 [.fontName](#fontname)  
 [.fontSize](#fontsize)  
 [.fontStyle](#fontstyle)  
+[.gradient](#gradient)  
 [.iconColor](#iconColor)  
 [.image](#image)  
 [.imageSource](#imageSource)  
 [.imagePosition](#imagePosition)  
 [.index](#index)  
-[.gradient](#gradient)  
 [.labelExpression](#labelexpression)  
 [.labelValue](#labelvalue)  
 [.lineColor](#linecolor)  
@@ -233,6 +233,23 @@ diagramObject.fontStyle = "italic";
 diagramObject.fontStyle = "bolditalic";
 ```
 
+### .gradient
+Get/set the gradient for a visual object (does not apply to connections).
+
+Allowed values are defined as constants:
+
+```
+GRADIENT.NONE (value of -1)
+GRADIENT.TOP (value of 0)
+GRADIENT.LEFT (value of 1)
+GRADIENT.RIGHT (value of 2)
+GRADIENT.BOTTOM (value of 3)
+```
+
+Example:
+
+`diagramObject.gradient = GRADIENT.TOP;`
+
 ### .iconColor
 Get/set the color of the ArchiMate icon in the top-right corner of an ArchiMate object.
 
@@ -306,6 +323,8 @@ _Since 1.7_
 
 Get/set the z-position index of a visual object. A value of `-1` is equivalent to "Bring to Front".
 
+An exception is thrown if index is greater than the count of sibling objects.
+
 ```js
 // get current index position of object
 var indexPos = diagramObject.index;
@@ -320,23 +339,6 @@ diagramObject.index--;
 // this is equivalent to "Bring Forward"
 diagramObject.index++; 
 ```
-
-### .gradient
-Get/set the gradient for a visual object (does not apply to connections).
-
-Allowed values are defined as constants:
-
-```
-GRADIENT.NONE (value of -1)
-GRADIENT.TOP (value of 0)
-GRADIENT.LEFT (value of 1)
-GRADIENT.RIGHT (value of 2)
-GRADIENT.BOTTOM (value of 3)
-```
-
-Example:
-
-`diagramObject.gradient = GRADIENT.TOP;`
 
 ### .labelExpression
 See [[.labelExpression|Shared-Methods#labelexpression]]  
