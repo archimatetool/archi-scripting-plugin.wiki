@@ -1,6 +1,6 @@
 > This feature requires jArchi 1.4 and Archi 5 or later.
 
-You can assign up to 10 shortcut keys to 10 jArchi scripts.
+You can assign up to 10 shortcut keys to 10 jArchi scripts (20 in jArchi 1.7 and later)
 
 ### Assign key bindings
 
