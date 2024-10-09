@@ -1,4 +1,4 @@
-### Version 1.7.0 - October 9 2024
+### Version 1.7 - October 9 2024
 - Increase number of shortcut key slots from 10 to 20
 - Add leading zero to key binding numbers in Key binding dialog
 - Add support for change of z-position of diagram model objects (see [#94](https://github.com/archimatetool/archi-scripting-plugin/issues/94))
