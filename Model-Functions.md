@@ -193,7 +193,6 @@ Example:
 
 ```js
 var options = {setViewBox: false, viewBoxBounds: "0 0 1000 200", textAsShapes: false, embedFonts: true, textOffsetWorkaround: true};
-
 var svgString = $.model.renderViewAsSVGString(view, options);
 ```
 
@@ -221,5 +220,4 @@ Example:
 
 ```js
 var options = {setViewBox: false, viewBoxBounds: "0 0 1000 200", textAsShapes: false, embedFonts: true, textOffsetWorkaround: true};
-
 $.model.renderViewToSVG(view, "test.svg", options);
