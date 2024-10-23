@@ -359,9 +359,9 @@ diagramObject.lineColor = null; // Sets line color to default color.
 Get/set the line width of a visual object or connection.
 
 ```js
-connection.lineWidth = 1; // Sets line width to normal
-connection.lineWidth = 2; // Sets line width to medium
-connection.lineWidth = 3; // Sets line width to heavy
+diagramObject.lineWidth = 1; // Sets line width to normal
+diagramObject.lineWidth = 2; // Sets line width to medium
+diagramConnection.lineWidth = 3; // Sets line width to heavy
 ```
 
 ### .opacity
