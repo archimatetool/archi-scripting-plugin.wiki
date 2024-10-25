@@ -1,8 +1,8 @@
-## GraalVM
+## GraalVM Dependencies
 
 See https://github.com/archimatetool/archi-scripting-plugin/issues/85
 
-GraalVM dependencies:
+**GraalVM 22.3.0**
 
 |Jar |Maven |
 | ----------- | ----------- |
