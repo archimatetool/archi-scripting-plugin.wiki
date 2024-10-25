@@ -15,4 +15,4 @@ See https://github.com/archimatetool/archi-scripting-plugin/issues/85
 
 A useful link for dependencies:
 
-https://www.graalvm.org/latest/reference-manual/js/RunOnJDK/
+https://www.graalvm.org/22.2/reference-manual/js/RunOnJDK/
