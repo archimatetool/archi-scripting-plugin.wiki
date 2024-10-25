@@ -34,3 +34,50 @@ Versions of GraalVM from 23.1 and later have changed the jars and dependencies:
 |icu4j-24.1.1.jar|https://mvnrepository.com/artifact/org.graalvm.shadowed/icu4j|
 
 Note that GraalVM uses its own "shadowed" version of `icu4j`.
+
+### Dependency checking
+
+To determine dependencies use this `pom.xml` file and run `mvn dependency:tree`:
+
+<details>
+<summary>Click me</summary>
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>test</groupId>
+    <artifactId>test</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.graalvm.js</groupId>
+            <artifactId>js-scriptengine</artifactId>
+            <version>24.1.1</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.graalvm.js</groupId>
+            <artifactId>js-language</artifactId>
+            <version>24.1.1</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.graalvm.polyglot</groupId>
+            <artifactId>polyglot</artifactId>
+            <version>24.1.1</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.graalvm.truffle</groupId>
+            <artifactId>truffle-api</artifactId>
+            <version>24.1.1</version>
+        </dependency>
+    </dependencies>
+</project>
+```
+</details>
