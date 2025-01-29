@@ -17,21 +17,21 @@ A useful link for dependencies:
 
 https://www.graalvm.org/22.2/reference-manual/js/RunOnJDK/
 
-### GraalVM 24.1.1
+### GraalVM 24.1.2
 
 Versions of GraalVM from 23.1 and later have changed the jars and dependencies:
 
 |Jar|Maven|
 | - | - |
-|js-scriptengine-24.1.1.jar|https://mvnrepository.com/artifact/org.graalvm.js/js-scriptengine|
-|js-language-24.1.1.jar|https://mvnrepository.com/artifact/org.graalvm.js/js-language|
-|polyglot-24.1.1.jar|https://mvnrepository.com/artifact/org.graalvm.polyglot/polyglot|
-|truffle-api-24.1.1.jar|https://mvnrepository.com/artifact/org.graalvm.truffle/truffle-api|
-|regex-24.1.1.jar|https://mvnrepository.com/artifact/org.graalvm.regex/regex|
-|nativeimage-24.1.1.jar|https://mvnrepository.com/artifact/org.graalvm.sdk/nativeimage|
-|word-24.1.1.jar|https://mvnrepository.com/artifact/org.graalvm.sdk/word|
-|collections-24.1.1.jar|https://mvnrepository.com/artifact/org.graalvm.sdk/collections|
-|icu4j-24.1.1.jar|https://mvnrepository.com/artifact/org.graalvm.shadowed/icu4j|
+|js-scriptengine-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.js/js-scriptengine|
+|js-language-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.js/js-language|
+|polyglot-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.polyglot/polyglot|
+|truffle-api-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.truffle/truffle-api|
+|regex-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.regex/regex|
+|nativeimage-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.sdk/nativeimage|
+|word-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.sdk/word|
+|collections-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.sdk/collections|
+|icu4j-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.shadowed/icu4j|
 
 Note that GraalVM uses its own "shadowed" version of `icu4j`.
 
