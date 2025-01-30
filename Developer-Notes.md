@@ -57,25 +57,25 @@ To determine dependencies use this `pom.xml` file and run `mvn dependency:tree`:
         <dependency>
             <groupId>org.graalvm.js</groupId>
             <artifactId>js-scriptengine</artifactId>
-            <version>24.1.1</version>
+            <version>24.1.2</version>
         </dependency>
 
         <dependency>
             <groupId>org.graalvm.js</groupId>
             <artifactId>js-language</artifactId>
-            <version>24.1.1</version>
+            <version>24.1.2</version>
         </dependency>
 
         <dependency>
             <groupId>org.graalvm.polyglot</groupId>
             <artifactId>polyglot</artifactId>
-            <version>24.1.1</version>
+            <version>24.1.2</version>
         </dependency>
 
         <dependency>
             <groupId>org.graalvm.truffle</groupId>
             <artifactId>truffle-api</artifactId>
-            <version>24.1.1</version>
+            <version>24.1.2</version>
         </dependency>
     </dependencies>
 </project>
