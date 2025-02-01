@@ -7,6 +7,7 @@
 [.createConnection()](#createconnection)  
 [.createObject()](#createobject)  
 [.createViewReference()](#createviewreference)  
+[.duplicate()](#duplicate)  
 [.isAllowedConceptForViewpoint()](#isAllowedConceptForViewpoint)  
 [.openInUI()](#openInUI)  
 [.viewpoint](#viewpoint)  
@@ -119,6 +120,30 @@ Example:
 var view1 = $('view').get(0); // Get first view in the model
 var view2 = $('view').get(1); // Get next view in the model
 var viewRef = view1.createViewReference(view2, 10, 10, 200, 55); // Create and add a view reference
+```
+
+### .duplicate()
+_Since 1.8_
+
+Duplicate (copy) a View and place the duplicate in the same or a target folder.
+
+```js
+// Duplicate View into the same folder
+view.duplicate();
+// Duplicate View into the target folder
+view.duplicate(folder);
+```
+
+Note that the target folder must be in the main "Views" folder and in the same model.
+
+Example:
+
+```js
+// Create a new folder called "Copied" in the "Views" folder
+var viewsFolder = $("folder.Views").first();
+var newFolder = viewsFolder.createFolder("Copied");
+// Duplicate a given View into the new folder
+view.duplicate(newFolder);
 ```
 
 ### .isAllowedConceptForViewpoint()
