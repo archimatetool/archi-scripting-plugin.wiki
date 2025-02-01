@@ -2,14 +2,14 @@
 > Attributes and methods described in this section are available only on ArchiMate Elements
 
 ## Contents
-[.duplicate](#duplicate)  
+[.duplicate()](#duplicate)  
 [.junctionType](#junctiontype)  
 [.merge](#merge_element)  
 [.specialization](#specialization)  
 
 ---
 
-### .duplicate
+### .duplicate()
 _Since 1.8_
 
 Duplicate (copy) an element and place the duplicate in the same or a target folder.
