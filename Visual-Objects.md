@@ -14,6 +14,7 @@
 [.concept](#concept)  
 [.createObject()](#createobject)  
 [.createViewReference()](#createviewreference)  
+[.delete(false)](#delete)  
 [.deriveLineColor](#deriveLineColor)  
 [.figureType](#figuretype)  
 [.fillColor](#fillcolor)  
@@ -30,6 +31,7 @@
 [.labelExpression](#labelexpression)  
 [.labelValue](#labelvalue)  
 [.lineColor](#linecolor)  
+[.lineStyle](#linestyle)  
 [.lineWidth](#linewidth)  
 [.opacity](#opacity)  
 [.outlineOpacity](#outlineopacity)  
@@ -168,6 +170,19 @@ Example:
 var view1 = $('view').get(0); // Choose first view in the model
 var diagramElement = ...; // Get an element in another View
 var viewRef = diagramElement.createViewReference(view1, 10, 10, -1, -1); // Create and add a view reference
+```
+
+### <a id="delete"></a> .delete(false)
+_Since 1.8_
+
+Delete a visual object but keep its child objects. Child objects are reparented to the object's parent and maintain their relative sizes and positions.
+
+If the argument is set to `true` this is equivalent to calling [[delete()|All-Objects#delete]] on the object.
+
+Example:
+
+```js
+diagramObject.delete(false);
 ```
 
 ### .deriveLineColor
@@ -353,6 +368,25 @@ Get/set the line color of a visual object or connection. If preference for line 
 diagramObject.lineColor = "#ff0000"; // Sets line color to red
 diagramConnection.lineColor = "#00ff00"; // Sets line color to green
 diagramObject.lineColor = null; // Sets line color to default color.
+```
+
+### .lineStyle
+_Since 1.8_
+
+Get/set the line style of a visual object.
+
+```js
+var lineStyle = diagramObject.lineStyle;
+diagramObject.lineStyle = LINE_STYLE.DASHED;
+```
+
+Allowed values are defined as constants:
+
+```
+LINE_STYLE.SOLID (value of 0)
+LINE_STYLE.DASHED (value of 1)
+LINE_STYLE.DOTTED (value of 2)
+LINE_STYLE.NONE (value of 3)
 ```
 
 ### .lineWidth
