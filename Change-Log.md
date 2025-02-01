@@ -6,7 +6,7 @@
 - Add `delete(false)` function to diagram objects to delete the object and keep the object's children
 - Add `setlineStyle/getLineStyle` for diagram objects
 - Model#load(path) should call IEditorModelManager#load(file) if Workbench is not running (only affects running in ACLI)
-- Internal bug fixes and improvements
+- Internal fixes and improvements
 
 ### Version 1.7 - October 9 2024
 - Add support for change of z-position of diagram model objects (see [#94](https://github.com/archimatetool/archi-scripting-plugin/issues/94))
@@ -15,7 +15,7 @@
 - Increase number of shortcut key slots from 10 to 20
 - Add leading zero to key binding numbers in Key binding dialog
 - Show an error dialog if file/folder can't be renamed in Scripts Manager
-- Internal bug fixes and improvements
+- Internal fixes and improvements
 
 
 ### Version 1.6.1 - February 22 2024
