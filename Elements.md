@@ -26,7 +26,7 @@ Note that the target folder must be of the same type as the element and in the s
 Example:
 
 ```js
-// Create a new folder called "Test" in the "Business" folder
+// Create a new folder called "Copied" in the "Business" folder
 var businessFolder = $("folder.Business").first();
 var newFolder = businessFolder.createFolder("Copied");
 // Duplicate a given Business element into the new folder
