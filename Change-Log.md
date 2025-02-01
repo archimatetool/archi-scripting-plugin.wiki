@@ -1,3 +1,13 @@
+### Version 1.8 - February 3 2025
+- Requires Archi 5.5
+- Update to GraalVM 24.1.2
+- Throw exception if bounds of objects have width or height less than zero (-1 is allowed to indicate "default")
+- Add `duplicate` function for Elements and Views with option to duplicate these in another folder
+- Add `delete(false)` function to diagram objects to delete the object and keep the object's children
+- Add `setlineStyle/getLineStyle` for diagram objects
+- Model#load(path) should call IEditorModelManager#load(file) if Workbench is not running (only affects running in ACLI)
+- Internal bug fixes and improvements
+
 ### Version 1.7 - October 9 2024
 - Add support for change of z-position of diagram model objects (see [#94](https://github.com/archimatetool/archi-scripting-plugin/issues/94))
 - SVG/PDF image export - Add a map of options for `setViewBox`, `textAsShapes`, `embedFonts` and `textOffsetWorkaround` and `viewBoxBounds` (see [#99](https://github.com/archimatetool/archi-scripting-plugin/issues/99) and [#130](https://github.com/archimatetool/archi-scripting-plugin/issues/130))
