@@ -12,5 +12,4 @@
 * [[Assigning Shortcut Keys to Scripts]]
 * [[Using CommonJS and Node.js modules|Using Node.js modules]]
 * [[Change Log|Change-Log]]
-* [[Features In Development]]
 * [[Developer Notes]]
