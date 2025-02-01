@@ -2,11 +2,36 @@
 > Attributes and methods described in this section are available only on ArchiMate Elements
 
 ## Contents
+[.duplicate](#duplicate)  
 [.junctionType](#junctiontype)  
 [.merge](#merge_element)  
 [.specialization](#specialization)  
 
 ---
+
+### .duplicate
+_Since 1.8_
+
+Duplicate (copy) an element and place the duplicate in the same or a target folder.
+
+```js
+// Duplicate element into the same folder
+element.duplicate();
+// Duplicate element into the target folder
+element.duplicate(folder);
+```
+
+Note that the target folder must be of the same type as the element and in the same model.
+
+Example:
+
+```js
+// Create a new folder called "Test" in the "Business" folder
+var businessFolder = $("folder.Business").first();
+var newFolder = businessFolder.createFolder("Copied");
+// Duplicate a given Business element into the new folder
+businessElement.duplicate(newFolder);
+```
 
 ### .junctionType
 Applies only to Junctions.
@@ -44,6 +69,8 @@ element.merge(otherElement);
 ### .specialization
 
 Get/set the specialization for an element or visual object. The specialization should have been created first. See [[.createSpecialization()|Model#createspecialization]]
+
+Example:
 
 ```js
 var specialization = model.createSpecialization("Oscar", "business-actor", image);
