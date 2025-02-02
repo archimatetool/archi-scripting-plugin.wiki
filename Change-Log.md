@@ -6,7 +6,7 @@
 - Add `setlineStyle/getLineStyle` for diagram objects
 - Throw exception if bounds of objects have width or height less than zero (-1 is allowed to indicate "default")
 - Add `quit()` function to init.js and remove `exec()` and `getArgs()` deprecated functions
-- Model#load(path) should call IEditorModelManager#load(file) if Workbench is not running (only affects running in ACLI)
+- `Model#load(path)` should call internal IEditorModelManager#load(file) if Workbench is not running (only affects running in ACLI)
 - Internal fixes and improvements
 
 ### Version 1.7 - October 9 2024
