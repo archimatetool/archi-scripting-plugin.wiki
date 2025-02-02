@@ -110,7 +110,7 @@ $.fs.writeFile("path/to/some/file", bytes, "BASE64"); // Store binary content (m
 
 ```
 
-## $.process.argv (was getArgs())
+## $.process.argv
 
 If you are running a jArchi script from the Archi Command Line Interface (ACLI) you may wish to provide additional command line arguments and retrieve these from jArchi. For example you can run a jArchi script like this:
 
@@ -130,7 +130,7 @@ for(i = 0; i < arguments.length; i++) {
 }
 ```
 
-## $.child_process.exec() (was exec())
+## $.child_process.exec()
 
 Execute a system command or program. Function arguments can be multiple.
 
