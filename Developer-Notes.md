@@ -2,21 +2,6 @@
 
 See https://github.com/archimatetool/archi-scripting-plugin/issues/85
 
-### GraalVM 22.3.0
-
-|Jar|Maven|
-| - | - |
-|graal-sdk-22.3.0.jar|https://mvnrepository.com/artifact/org.graalvm.sdk/graal-sdk|
-|js-22.3.0.jar| https://mvnrepository.com/artifact/org.graalvm.js/js|
-|js-scriptengine-22.3.0.jar|https://mvnrepository.com/artifact/org.graalvm.js/js-scriptengine|
-|truffle-api-22.3.0.jar|https://mvnrepository.com/artifact/org.graalvm.truffle/truffle-api|
-|regex-22.3.0.jar|https://mvnrepository.com/artifact/org.graalvm.regex/regex|
-|icu4j-71.1|https://mvnrepository.com/artifact/com.ibm.icu/icu4j|
-
-A useful link for dependencies:
-
-https://www.graalvm.org/22.2/reference-manual/js/RunOnJDK/
-
 ### GraalVM 24.1.2
 
 Versions of GraalVM from 23.1 and later have changed the jars and dependencies:
@@ -81,3 +66,22 @@ To determine dependencies use this `pom.xml` file and run `mvn dependency:tree`:
 </project>
 ```
 </details>
+
+
+---
+
+
+### GraalVM 22.3.0
+
+|Jar|Maven|
+| - | - |
+|graal-sdk-22.3.0.jar|https://mvnrepository.com/artifact/org.graalvm.sdk/graal-sdk|
+|js-22.3.0.jar| https://mvnrepository.com/artifact/org.graalvm.js/js|
+|js-scriptengine-22.3.0.jar|https://mvnrepository.com/artifact/org.graalvm.js/js-scriptengine|
+|truffle-api-22.3.0.jar|https://mvnrepository.com/artifact/org.graalvm.truffle/truffle-api|
+|regex-22.3.0.jar|https://mvnrepository.com/artifact/org.graalvm.regex/regex|
+|icu4j-71.1|https://mvnrepository.com/artifact/com.ibm.icu/icu4j|
+
+A useful link for dependencies:
+
+https://www.graalvm.org/22.2/reference-manual/js/RunOnJDK/
