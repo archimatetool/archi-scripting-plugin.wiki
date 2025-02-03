@@ -5,7 +5,8 @@
 - Add `delete(false)` function to diagram objects to delete the object and keep the object's children
 - Add `setlineStyle/getLineStyle` for diagram objects
 - Throw exception if bounds of objects have width or height less than zero (-1 is allowed to indicate "default")
-- Add `quit()` function to init.js (same as `exit()`) and remove `exec()` and `getArgs()` deprecated functions
+- Add `quit()` function to init.js (same as `exit()`)
+- Remove `exec()` and `getArgs()` deprecated functions from init.js
 - `Model#load(path)` should call internal IEditorModelManager#load(file) if Workbench is not running (only affects running in ACLI)
 - Internal fixes and improvements
 
