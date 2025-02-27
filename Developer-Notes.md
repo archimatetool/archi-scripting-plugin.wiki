@@ -4,7 +4,7 @@ See https://github.com/archimatetool/archi-scripting-plugin/issues/85
 
 ### GraalVM 24.1.2
 
-Versions of GraalVM from 23.1 and later have changed the jars and dependencies:
+Versions of GraalVM from 23.1 and later have changed the jars and dependencies (note that GraalVM uses its own "shadowed" version of `icu4j`):
 
 |Jar|Maven|
 | - | - |
@@ -18,7 +18,13 @@ Versions of GraalVM from 23.1 and later have changed the jars and dependencies:
 |collections-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.sdk/collections|
 |icu4j-24.1.2.jar|https://mvnrepository.com/artifact/org.graalvm.shadowed/icu4j|
 
-Note that GraalVM uses its own "shadowed" version of `icu4j`.
+For the debugger and profiler:
+
+|Jar|Maven|
+| - | - |
+|chromeinspector-23.0.7.jar|https://mvnrepository.com/artifact/org.graalvm.tools/chromeinspector|
+|profiler-23.0.7.jar|https://mvnrepository.com/artifact/org.graalvm.tools/profiler|
+
 
 ### Dependency checking
 
