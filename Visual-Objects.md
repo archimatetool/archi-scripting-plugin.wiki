@@ -459,7 +459,8 @@ See [[.specialization|Elements#specialization]]
 Get/set the text for a Note object.
 ```js
 var note = archimateView.createObject("note", 10, 200, 150, 200);
-note.setText("This is a note.");
+note.text = "This is a note";
+// or note.setText("This is a note");
 console.log(note.text);
 ```
 
