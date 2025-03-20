@@ -10,4 +10,14 @@ The Chrome Debugger is an experimental option in Archi 1.x.x (TBD). It allows yo
 - jArchi version 1.x.x or later
 
 ## Enabling
+To enable debugging open Archi's Preferences/Settings and find the "Scripting" pane, then check "Enable Chrome Debugging". The default port is set to `9229`. You can change this if you like but this one should work for most cases.
 
+## Using the Debugger
+1. Ensure that Google Chrome or MS Edge is running
+1. Run an Archi script. A dialog box will appear with some explanation text and two buttons, "Continue" and "Debug".
+1. Press "Debug" to copy the debug URL to the clipboard and continue with the debug session. Press "Continue" to continue without debugging.
+1. If you press "Debug" a URL will be copied to the clipboard. Paste it into the address bar of Google Chrome or MS Edge
+1. Your debug and trace session should start and you can step over lines of code and set breakpoints
+
+> [!WARNING]
+If you don't get the steps above correct Archi will freeze and you will have to force quit!
