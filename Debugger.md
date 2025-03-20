@@ -20,4 +20,4 @@ To enable debugging open Archi's Preferences/Settings and find the "Scripting" p
 1. Your debug and trace session should start and you can step over lines of code and set breakpoints
 
 > [!WARNING]
-If you don't get the steps above correct Archi will freeze and you will have to force quit!
+If you don't follow the steps above correctly Archi will freeze and you will have to force quit!
