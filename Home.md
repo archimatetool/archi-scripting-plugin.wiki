@@ -15,5 +15,6 @@
 * [[Optimising Your Script and Runtime Considerations]]
 * [[Assigning Shortcut Keys to Scripts]]
 * [[Using CommonJS and Node.js modules|Using Node.js modules]]
+* [[Using the Chrome Debugger|Debugger]]
 * [[Change Log|Change-Log]]
 * [[Developer Notes]]
