@@ -3,14 +3,20 @@
 > [!CAUTION]
 > Using the Chrome Debugger is not supported and using it incorrectly can freeze Archi, requiring a force quit. Use at your own risk!
 
-The Chrome Debugger is an experimental option in Archi 1.x.x (TBD). It allows you to trace through the execution of your script one line at a time and to set breakpoints.
+The Chrome Debugger is an experimental option in Archi 1.x.x (TBD). It allows you to trace through the execution of your script one line at a time in a supported browser and to set breakpoints.
 
 ## Pre-requisites
+- Windows or Mac. Due to technical issues, Linux is not supported.
 - Google Chrome or MS Edge installed
+- Archi 5.5 or later
 - jArchi version 1.x.x or later
 
 ## Enabling
-To enable debugging open Archi's Preferences/Settings and find the "Scripting" pane, then check "Enable Chrome Debugging". The default port is set to `9229`. You can change this if you like but this one should work for most cases.
+To enable debugging open Archi's Preferences/Settings and find the "Scripting" pane, then check "Enable Chrome Debugging".
+
+The default port is set to `9229`. You can change this if you like but this one should work for most cases.
+
+Set the path to the Chrome/Edge browser application. On Mac this will ensure that the browser is automatically opened and the `devtools` URL is set to go. On Windows, this will simply open a new browser instance, you will have to manually paste the `devtools` URL into the address bar.
 
 ## Using the Debugger
 1. Ensure that Google Chrome or MS Edge is running
