@@ -27,6 +27,3 @@ Set the path to the Chrome/Edge browser application. On Mac this will ensure tha
 
 > [!WARNING]
 If you don't follow the steps above correctly Archi will freeze and you will have to force quit!
-
-> [!TIP]
-If you have started the Chrome debug session by pasting the `devtools` URL into the browser you can abort the session by closing the Browser tab.
