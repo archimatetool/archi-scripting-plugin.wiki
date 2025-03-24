@@ -12,6 +12,7 @@
 [.createSpecialization()](#createSpecialization)  
 [.findSpecialization()](#findSpecialization)  
 [.getPath()](#getpath)  
+[.isSet()](#isset)  
 [.merge()](#merge_model)  
 [.openInUI()](#openinui)  
 [.purpose](#purpose)  
@@ -217,6 +218,22 @@ var specialization = model.findSpecialization("Oscar", "business-actor";
 Return the path to the file location of the model, or null if not saved.
 ```js
 var filePath = model.getPath();
+```
+
+### .isSet()
+_Since 1.9_
+
+Return true if the "current model" is selected or set, false otherwise.
+
+Checking this avoids the exception `com.archimatetool.script.ArchiScriptException: Could not get the currently selected model. Select a model before running this script` when the current model is not selected or set.
+
+Example:
+
+```js
+if(!model.isSet()) {
+    console.log("Model is not selected!");
+    return;
+}
 ```
 
 ### <a id="merge_model"></a> .merge()
