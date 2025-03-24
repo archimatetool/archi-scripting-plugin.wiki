@@ -1,7 +1,7 @@
 # Using the Chrome Debugger to trace through your script
 
 > [!CAUTION]
-> The Chrome Debugger in jArchi should only be used if you know whatyou are doing. Using it incorrectly can freeze Archi, requiring a force quit. Use at your own risk!
+> The Chrome Debugger in jArchi should only be used if you know what you are doing. Using it incorrectly can freeze Archi, requiring a force quit. Use at your own risk!
 
 The Chrome Debugger is an experimental feature in Archi 1.9. It allows you to trace through the execution of your script one line at a time in a supported browser and to set breakpoints.
 
