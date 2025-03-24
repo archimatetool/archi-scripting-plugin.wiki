@@ -1,3 +1,7 @@
+### Version 1.9 - March 24 2025
+- Add option to use Chrome Debugger. See [here](https://github.com/archimatetool/archi-scripting-plugin/wiki/Debugger).
+- Add `model.isSet()` to check if a model is selected or set
+
 ### Version 1.8 - February 3 2025
 - Requires Archi 5.5
 - Update to GraalVM 24.1.2
