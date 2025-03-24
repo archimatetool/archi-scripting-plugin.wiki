@@ -3,13 +3,13 @@
 > [!CAUTION]
 > The Chrome Debugger in jArchi should only be used if you know whatyou are doing. Using it incorrectly can freeze Archi, requiring a force quit. Use at your own risk!
 
-The Chrome Debugger is an experimental feature in Archi 1.x.x (TBD). It allows you to trace through the execution of your script one line at a time in a supported browser and to set breakpoints.
+The Chrome Debugger is an experimental feature in Archi 1.9. It allows you to trace through the execution of your script one line at a time in a supported browser and to set breakpoints.
 
 ## Pre-requisites
 - Windows or Mac. Due to technical issues, Linux is not supported.
 - Google Chrome or MS Edge installed
 - Archi 5.5 or later
-- jArchi version 1.x.x or later
+- jArchi version 1.9 or later
 
 ## Enabling
 1. To enable debugging open Archi's Preferences/Settings and find the "Scripting" pane, then check "Enable Chrome Debugging".
