@@ -14,7 +14,7 @@ The Chrome Debugger is an experimental feature in Archi 1.9. It allows you to tr
 ## Enabling
 1. To enable debugging open Archi's Preferences/Settings and find the "Scripting" pane, then check "Enable Chrome Debugging".
 1. The default port is set to `9229`. You can change this if you like but this one should work for most cases.
-1. Set the path to the Chrome/Edge browser application. On Mac this will ensure that the browser is automatically opened and the `devtools` URL is set to go. On Windows, this will simply open a new browser instance, you will have to manually paste the `devtools` URL into the address bar.
+1. Set the path to the Chrome/Edge browser application. On Mac this will ensure that the browser is automatically opened and the `devtools://` URL is set to go. On Windows, this will simply open a new browser instance, you will have to manually paste the `devtools://` URL into the address bar.
 
 ## Using the Debugger
 1. Ensure that Google Chrome or MS Edge is running (if you've set the path to the browser in Preferences you don't need to do this)
