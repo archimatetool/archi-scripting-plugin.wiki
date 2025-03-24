@@ -7,7 +7,7 @@ The Chrome Debugger is an experimental feature in Archi 1.9. It allows you to tr
 
 ## Pre-requisites
 - Windows or Mac. Due to technical issues, Linux is not supported.
-- Google Chrome or MS Edge installed
+- A Chrome based browser such as Google Chrome or MS Edge installed
 - Archi 5.5 or later
 - jArchi version 1.9 or later
 
