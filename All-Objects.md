@@ -20,11 +20,11 @@ customer.delete() // => A Business Actor with variable name, `customer`, is remo
 folder.delete() // => A folder, with variable name, `folder`, is removed from the model, as well as its contents
 ```
 
-Note - a model cannot be deleted in this way.
-Note - an object that is a diagram connection cannot be deleted from the model in this way (it will just remove it from the diagram). To remove a diagram selected `object` you need to use .concept like this:
-```
-obj.concept.delete();
-```
+> [!NOTE]
+> Calling `delete` on a diagram connection or object will delete the visual object. If you want to delete the visual object and the underlying concept you need to call `delete` on the object's concept as follows:
+> ```
+> obj.concept.delete();
+> ```
 
 ### .documentation
 Get/set object's documentation.
@@ -34,7 +34,11 @@ object.documentation = 'New documentation content'
 ```
 
 ### .id 
-Get object's id. This attribute is read-only. You can not set your own identifier either here or when creating new objects in jArchi. As Archi automatically sets unique identifiers for new objects so too does jArchi. This avoids the problems associated with duplicates and collisions when merging models.
+Get object's id. This attribute is read-only.
+
+> [!NOTE]
+> You can not set your own identifier either here or when creating new objects in jArchi. As Archi automatically sets unique identifiers for new objects so too does jArchi. This avoids the problems associated with duplicates and collisions when merging models.
+
 ```js
 object.id // => AttributeValue
 ```
