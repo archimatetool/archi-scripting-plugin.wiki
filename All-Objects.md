@@ -34,7 +34,7 @@ object.documentation = 'New documentation content'
 ```
 
 ### .id 
-Get object's id. This attribute is read-only.
+Get object's id. This attribute is read-only. You can not set your own identifier either here or when creating new objects in jArchi. As Archi automatically sets unique identifiers for new objects so too does jArchi. This avoids the problems associated with duplicates and collisions when merging models.
 ```js
 object.id // => AttributeValue
 ```
