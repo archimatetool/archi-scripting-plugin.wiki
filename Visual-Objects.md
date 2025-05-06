@@ -71,7 +71,7 @@ _Since 1.10_
 
 Add an existing visual object to a parent visual object at position x, y. The x, y position is relative to the target parent object's bounds. This is effectively a "move" command. 
 
-`object` is an existing visual object in the same View as the target parent.
+`object` is an existing visual object in the same View as the target object but is a child of another visual object or the View itself.
 
 ```js
 add(object, x, y) 
