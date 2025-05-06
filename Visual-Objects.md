@@ -7,6 +7,7 @@
 
 ## Contents
 [.add(element)](#addelement)  
+[.add(object)](#addobject)  
 [.borderType](#bordertype)  
 [.bounds](#bounds)  
 [.bringForward()](#bringForward)  
@@ -63,6 +64,31 @@ Example:
 ```js
 var object= groupObject.add(businessActor, 10, 200, -1, -1);
 var object= groupObject.add(businessRole, 10, 200, 50, 70);
+```
+
+### <a id="addobject"></a> .add(object)
+_Since 1.10_
+
+Add an existing visual object to a parent visual object at position x, y. The x, y position is relative to the target parent object's bounds. This is effectively a "move" command. 
+
+`object` is an existing visual object in the same View as the target parent.
+
+```js
+add(object, x, y) 
+```
+
+Example:
+
+```js
+// Find a View in the current model
+var view = $("view").filter(".Default View").first();
+// Get a parent object in the View
+var parent = $(view).find(".Target Name").first();
+// Get the object to move
+var object = $(view).find(".Object Name").first();
+// Move it to new parent at x,y position relative to parent
+parent.add(object, 10, 30);
+
 ```
 
 ### .borderType
