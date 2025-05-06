@@ -1,4 +1,4 @@
-### Version 1.10 - TBD
+### Version 1.10 - May 6 2025
 - Add `add(object, x, y)` to Views and Diagram Object to move Diagram Object to a new parent
 - Default bounds width and height of -1 value in functions now uses default sizes for all diagram objects (Notes, Groups, Grouping)
 - Internal fixes and improvements
