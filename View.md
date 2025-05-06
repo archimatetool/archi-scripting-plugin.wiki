@@ -56,6 +56,8 @@ var connection = archimateView.add(relationship, object1, object2);
 ```
 
 ### <a id="addobject"></a> .add(object)
+_Since 1.10_
+
 Add an existing visual object to this View at position x, y. This is effectively a "move" command. 
 
 `object` is an existing visual object in the same View as the target but is a child of a visual object. For example, a visual object inside of a Group object.
