@@ -1,3 +1,8 @@
+### Version 1.10 - TBD
+- Add `add(object, x, y)` to Views and Diagram Object to move Diagram Object to anew parent
+- Default bounds width and height of -1 value in functions now uses default sizes for all diagram objects (Notes, Groups, Grouping)
+- Internal fixes and improvements
+
 ### Version 1.9 - March 24 2025
 - Add option to use Chrome Debugger. See [here](https://github.com/archimatetool/archi-scripting-plugin/wiki/Debugger).
 - Add `model.isSet()` to check if a model is selected or set
