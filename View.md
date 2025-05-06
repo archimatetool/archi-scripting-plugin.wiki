@@ -4,6 +4,7 @@
 ## Contents
 [.add(element)](#addelement)  
 [.add(relationship)](#addrelationship)  
+[.add(object)](#addobject)  
 [.createConnection()](#createconnection)  
 [.createObject()](#createobject)  
 [.createViewReference()](#createviewreference)  
@@ -52,6 +53,27 @@ Example:
 var object1 = archimateView.add(actor, 10, 10, 150, 70);
 var object2 = archimateView.add(role, 200, 10, 150, 70);
 var connection = archimateView.add(relationship, object1, object2);
+```
+
+### <a id="addobject"></a> .add(object)
+Add an existing visual object to this View at position x, y. This is effectively a "move" command. 
+
+`object` is an existing visual object in the same View as the target but is a child of a visual object. For example, a visual object inside of a Group object.
+
+```js
+add(object, x, y) 
+```
+
+Example:
+
+```js
+// Find a View in the current model
+var view = $("view").filter(".Default View").first();
+// Get the object to move. This is a child in another object.
+var object = $(view).find(".Object Name").first();
+// Move it to the View at x,y position
+view.add(object, 10, 30);
+
 ```
 
 ### .createConnection()
