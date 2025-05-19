@@ -32,7 +32,16 @@ $.model.getLoadedModels()
 Example:
 
 ```js
-var loadedModelsList = $.model.getLoadedModels();
+// Iterate through each model open in the Models Tree and set it as the "Current Model"
+$.model.getLoadedModels().forEach(m => {
+    // Set the model as the current model (referenced as "model")
+    m.setAsCurrent();
+    console.log("Model Name: " + model.name);
+    console.log("Current Model is set: " + model.isSet());
+    console.log("Current Model equals m: " + model.equals(m));
+});
+
+
 ```
 
 ## .isAllowedRelationship()
