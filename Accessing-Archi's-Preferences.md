@@ -18,7 +18,7 @@ const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES
 
 ## jArchi examples
 
-### Getting and setting the default ArchiMate figure color for a concept
+### Getting and setting the default ArchiMate figure fill color for a concept
 
 ```java
 // Get Archi's Preference Store
