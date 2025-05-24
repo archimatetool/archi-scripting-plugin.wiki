@@ -14,7 +14,7 @@
     * [[Shared Methods|Shared-Methods]]  
   * [[Model Functions]]
   * [[The Console, Dialogs and Other Utilities]]
-  * [[Accessing Archi's Preferences]]
+* [[Accessing Archi's Preferences]]
 * [[Community shared scripts]]
 * [[Runtime Options|Runtime-Options]]
 * [[Optimising Your Script and Runtime Considerations]]
