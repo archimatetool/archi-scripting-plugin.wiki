@@ -1,3 +1,8 @@
+### Version 1.10 - TBD
+- Return user's default fill color if value is null on `diagramObject.fillColor`
+- Support connection router type on Views
+- Add ellipsis to some menu items
+
 ### Version 1.10 - May 6 2025
 - Add `add(object, x, y)` to Views and Diagram Object to move Diagram Object to a new parent
 - Default bounds width and height of -1 value in functions now uses default sizes for all diagram objects (Notes, Groups, Grouping)
