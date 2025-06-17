@@ -13,6 +13,10 @@ For a list of preference constants please refer to the [IPreferenceConstants](ht
 To access the Archi Preference Store use the following jArchi code:
 
 ```java
+// Archi 5.6 and later
+const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').getInstance().getPreferenceStore();
+
+// Archi 5.5 and earlier
 const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES;
 ```
 
@@ -22,7 +26,7 @@ const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES
 
 ```java
 // Get Archi's Preference Store
-const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES;
+const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').getInstance().getPreferenceStore();
 
 // Get current ArchiMate figure fill color for a Business Actor
 console.log('Current Fill Color for Business Actor: ' + archiPrefs.getString('defaultFillColour_BusinessActor'));
@@ -38,7 +42,7 @@ archiPrefs.setToDefault('defaultFillColour_BusinessActor');
 
 ```java
 // Get Archi's Preference Store
-const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES;
+const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').getInstance().getPreferenceStore();
 
 // Get default ArchiMate figure width and height
 console.log('Default Width: ' + archiPrefs.getDefaultInt('defaultArchiMateFigureWidth'));
@@ -61,7 +65,7 @@ archiPrefs.setToDefault('defaultArchiMateFigureHeight');
 
 ```java
 // Get Archi's Preference Store
-const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES;
+const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').getInstance().getPreferenceStore();
 
 // Get default value of gridSize
 console.log('Default gridSize: ' + archiPrefs.getDefaultInt('gridSize'));
@@ -80,7 +84,7 @@ archiPrefs.setToDefault('gridSize');
 
 ```java
 // Get Archi's Preference Store
-const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').PREFERENCES;
+const archiPrefs = Java.type('com.archimatetool.editor.ArchiPlugin').getInstance().getPreferenceStore();
 
 // Declare the Eclipse FontData class
 // See https://github.com/eclipse-platform/eclipse.platform.swt/blob/master/bundles/org.eclipse.swt/Eclipse%20SWT/gtk/org/eclipse/swt/graphics/FontData.java
