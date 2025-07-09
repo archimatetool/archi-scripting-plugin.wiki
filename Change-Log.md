@@ -1,6 +1,7 @@
-### Version 1.10 - TBD
+### Version 1.11 - TBD
 - Return user's default fill color if value is null on `diagramObject.fillColor`
 - Support connection router type on Views
+- Fix ArchimateModelProxy#merge not using the update argument
 - Add ellipsis to some menu items
 
 ### Version 1.10 - May 6 2025
