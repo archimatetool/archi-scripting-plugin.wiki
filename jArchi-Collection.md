@@ -131,7 +131,7 @@ $("folder") // => collection
 
 
 ## Methods
-> These methods are available once you create a collection with `$(selector)` or `jArchi(selector)`.
+> These methods are available once you create a collection with `$(selector)` or `$(object)`.
 
 ### Traversing
 > These methods will 'traverse' the model structure which is made of folders and views. All of them return a new collection and don't mutate the original one.
