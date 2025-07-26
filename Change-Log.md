@@ -3,6 +3,7 @@
 - Support connection router type on Views
 - Fix ArchimateModelProxy#merge not using the update argument
 - Add ellipsis to some menu items
+- Optimise Scripts file viewer
 
 ### Version 1.10 - May 6 2025
 - Add `add(object, x, y)` to Views and Diagram Object to move Diagram Object to a new parent
