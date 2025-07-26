@@ -5,6 +5,7 @@
 [.add(element)](#addelement)  
 [.add(relationship)](#addrelationship)  
 [.add(object)](#addobject)  
+[.connectionRouter()](#connectionRouter)  
 [.createConnection()](#createconnection)  
 [.createObject()](#createobject)  
 [.createViewReference()](#createviewreference)  
@@ -76,6 +77,25 @@ var object = $(view).find(".Object Name").first();
 // Move it to the View at x,y position
 view.add(object, 10, 30);
 
+```
+
+### .connectionRouter
+_Since 1.11_
+
+Get/set the connection router of a View.
+
+Allowed values for are defined as constants:
+
+```
+CONNECTION_ROUTER.BENDPOINT (value of 0)
+CONNECTION_ROUTER.MANHATTAN (value of 1)
+```
+
+Example:
+
+```js
+view.connectionRouter = CONNECTION_ROUTER.MANHATTAN;
+routerValue = view.connectionRouter
 ```
 
 ### .createConnection()
