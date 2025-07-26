@@ -241,6 +241,8 @@ diagramObject.fillColor = "#00ff00"; // Sets fill color to green
 diagramObject.fillColor = null; // Sets fill color to default color.
 ```
 
+If the fill color is null, the user's default fill color will be returned (since version 1.11)
+
 ### .fontColor
 Get/set the font color. A null value sets to default.
 
