@@ -84,7 +84,7 @@ $("business-object") // => collection containing all Business Objects
 Select a single element with the given id.
 
 ```js
-$("#477") // => in Archisurance.archimate, 'Maintaining Customer Relations' Business Function
+$("#477") // => in Archisurance.archimate, collection containing 'Maintaining Customer Relations' Business Function
 ```
 
 #### All Selector ("*")
