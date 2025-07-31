@@ -85,6 +85,7 @@ Select a single element with the given id.
 
 ```js
 $("#477") // => in Archisurance.archimate, collection containing 'Maintaining Customer Relations' Business Function
+$("#id-1b40f79345454fe9757d10412984c1284") // => collection containing the object with this Id
 ```
 
 #### All Selector ("*")
