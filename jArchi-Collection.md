@@ -40,6 +40,7 @@ Select all objects with the given name.
 
 ```js
 $(".Phone") // => collection containing all objects having the name 'Phone'
+$("folder.folderName") // => collection containing all folders having the name 'folderName'
 ```
 
 #### Object Selector ("_type_")
