@@ -1,9 +1,11 @@
-### Version 1.11 - TBD
-- Return user's default fill color if value is null on `diagramObject.fillColor`
+### Version 1.11 - August 28 2025
+- Return user's default fill color for an object if its current value is null in `diagramObject.getFillColor()`
 - Support connection router type on Views
 - Fix `ArchimateModelProxy#merge` not using the update argument
+- ArchimateModelProxy#merge should call a lightweight load of model so it doesn't load silently into the Models Tree
 - Add ellipsis to some menu items
 - Optimise Scripts file viewer
+- Don't show Script name in Undo/Redo Command (to stop menu width expansion)
 
 ### Version 1.10 - May 6 2025
 - Add `add(object, x, y)` to Views and Diagram Object to move Diagram Object to a new parent
