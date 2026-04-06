@@ -1,3 +1,17 @@
+### Version 1.12 - April 7 2026
+- Requires Archi 5.8 or later and Java 21
+- Support for adding Legends to Views and View Objects
+- Preserve connection order on Undo when changing connection ends
+- Add a Properties section when a script has the focus and file preview (default is off in preferences)
+- Prevent Console view from taking focus when calling console.show()
+- In Scripts Manager Show linked files without extension and allow to DnD all linked files
+- `DiagramModelNoteProxy#setText` and `DiagramModelNoteProxy#setBorderType` now return self
+- Remove example change concept type scriptlets from examples as changing concept type is native to Archi now
+- "Change Concept Type" example script handles relationship changes
+- Internal fixes to `SelectorFilterFactory`
+- Internal - perform a command before adding it to the CommandStack in case an Exception is thrown
+- Internal - check RGB values are in 0-255 range in `Console#setTextColor`
+
 ### Version 1.11 - August 28 2025
 - Return user's default fill color for an object if its current value is null in `diagramObject.getFillColor()`
 - Support connection router type on Views
@@ -17,7 +31,7 @@
 - Add `model.isSet()` to check if a model is selected or set
 
 ### Version 1.8 - February 3 2025
-- Requires Archi 5.5
+- Requires Archi 5.5 or later
 - Update to GraalVM 24.1.2
 - Add `duplicate` function for Elements and Views with option to duplicate these in another folder
 - Add `delete(false)` function to diagram objects to delete the object and keep the object's children
@@ -42,7 +56,7 @@
 - Add a preference to enable/disable CommonJS support
 
 ### Version 1.6 - February 18 2024
-- Requires Archi 5.2
+- Requires Archi 5.2 or later
 - Enable support for CommonJS / Node.js modules (see [here](https://github.com/archimatetool/archi-scripting-plugin/wiki/Using-Node.js-modules))
 - Add `setlineWidth/getLineWidth` for diagram objects
 - Add `setDeriveLineColor/getDeriveLineColor` for ArchiMate diagram objects
@@ -56,7 +70,7 @@
 - Internal fixes and optimisations
 
 ### Version 1.4 - March 21 2023
-- Requires Archi 5 (and Java 17)
+- Requires Archi 5 (and Java 17) or later
 - Add shortcut keys for scripts
 - Add a top level Scripts menu
 - Add `window.promptSelection`
