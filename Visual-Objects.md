@@ -161,22 +161,48 @@ var concept = object.concept; // => given that object is a View Object, return t
 var concept = connection.concept; // => given that connection is a View Connection, return the related ArchiMate concept
 ```
 
-### <a id="createobject"></a> .createObject()
+### .createObject()
 Create and return a new visual object of type with given bounds.
 
-`type` can be one of `diagram-model-note` (or `note`) or `diagram-model-group` (or `group`)
+`type` can be one of `diagram-model-note`, `diagram-model-group` or `diagram-model-legend` (since 1.12)
+
+`autoNest` optional boolean parameter. If true the diagram object will be nested inside of any existing diagram object whose bounds surrounds the new object's bounds.
 
 Setting width or height to -1 uses the default width and height as set in Archi's Preferences.
 
 ```js
 createObject(type, x, y, width, height)
+createObject(type, x, y, width, height, autoNest)
 ```
+
+#### Legend options
+_Since 1.12_
+
+When creating a Legend with type `diagram-model-legend` the following options can be set:
+
+- `showElements` Whether or not to show Elements in the Legend. Values are `true`, `false`. The default is `true`.
+- `showRelations` Whether or not to show Relations in the Legend. Values are `true`, `false`. The default is `true`.
+- `showSpecializationElements` Whether or not to show Specialized Elements. Values are `true`, `false`. The default is `true`.
+- `showSpecializationRelations` Whether or not to show Specialized Relations. Values are `true`, `false`. The default is `true`.
+- `rows` Number of rows to display. Integer values between 1 and 100. The default is 15 or as set in user preferences.
+- `offset` Optional pixel offset to use between columns. Integer values between -200 and 200. The default is 0.
+- `color` Color scheme to use. 0 = no colors, 1 = core colors, 2 = user colors. Default is 1 or as set in user preferences. 
+- `sort` Sort scheme to use. 0 = sort by name, 1 = sort by category. Default is 1 or as set in user preferences. 
 
 Example:
 
 ```js
-var group = selectedView.createObject("diagram-model-group", 10, 200, -1, -1); // Create top-level Group
-var note = group.createObject("diagram-model-note", 10, 10, 150, 70); // Add a Note in this Group
+// Create a Note and set text
+var note = archimateView.createObject("diagram-model-note", 10, 200, 200, 100, true);
+note.setText("This is a note.\n\nHello World!");
+
+// Create a Group
+var group = archimateView.createObject("diagram-model-group", 10, 200, -1, -1);
+
+// Create a Legend and set options (since 1.12)
+var legend = view.createObject("diagram-model-legend", 10, 200, -1, -1);
+legend.options = {showElements: false, showSpecializationElements: false, rows: 10, offset: -20, color: 2, sort: 1};
+
 ```
 
 ### <a id="createviewreference"></a> .createViewReference()
