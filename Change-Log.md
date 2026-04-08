@@ -2,7 +2,7 @@
 - Requires Archi 5.8 or later and Java 21
 - Support for adding Legends to Views and View Objects
 - Preserve connection order on Undo when changing connection ends
-- Add a Properties section when a script has the focus and file preview (default is off in preferences)
+- Add a Properties section when a script has the focus and show a file preview (default is off in preferences)
 - Prevent Console view from taking focus when calling console.show()
 - In Scripts Manager Show linked files without extension and allow to DnD all linked files
 - `DiagramModelNoteProxy#setText` and `DiagramModelNoteProxy#setBorderType` now return self
